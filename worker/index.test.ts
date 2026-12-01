@@ -75,6 +75,16 @@ describe('routing (site.config.json rules)', () => {
     expect(headersFor(rules, new URL('https://domelayer.com/llms.txt'))['Content-Type']).toBe('text/plain; charset=utf-8')
     expect(headersFor(rules, new URL('https://domelayer.com/favicon.svg'))['Cache-Control']).toContain('max-age=3600')
   })
+
+  it('makes browsers revalidate /assets files instead of keeping them for a year', () => {
+    // /assets/* is served without the Worker, through the static _headers file, which applies the
+    // same header to a 404 as to a file it found. A year-long immutable rule there kept a deploy's
+    // brief 404s in browsers (2026-12-01), so these files are revalidated by ETag on every load.
+    const rules = siteConfig.headers as HeaderRule[]
+    const cache = headersFor(rules, new URL('https://domelayer.com/assets/entry.client-abc123.js'))['Cache-Control']
+    expect(cache).toBe('public, max-age=0, must-revalidate')
+    expect(cache).not.toContain('immutable')
+  })
 })
 
 describe('worker', () => {
@@ -169,8 +179,8 @@ describe('worker', () => {
   })
 
   it('never lets a missing bundle file be cached', async () => {
-    // During a deploy a new /assets file can 404 for a few seconds. The /assets rule says immutable
-    // for a year, which must not reach that 404, or browsers keep the error.
+    // During a deploy a new /assets file can 404 for a few seconds. No long cache rule may reach that
+    // 404, or browsers keep the error.
     const ASSETS = {
       fetch: vi.fn(async (input: Request | string) => {
         const { pathname } = new URL(typeof input === 'string' ? input : input.url)
