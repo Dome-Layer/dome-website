@@ -61,6 +61,7 @@ export default function DomePage() {
   const messages = useMessages()
   const t = messages.pages.dome
   const dashboardHref = useToolHref('governance.domelayer.com')
+  const openDataHref = useToolHref('opendata.domelayer.com')
   const tryHref = useTryHref()
   const demoHref = `${localizedHref('contact', locale)}?${DEMO_TOPIC_QUERY}`
 
@@ -141,6 +142,32 @@ export default function DomePage() {
           </div>
         </div>
       </MediaSplit>
+
+      <section aria-labelledby="open-data-heading" className="border-t border-[var(--color-border-subtle)] bg-[var(--color-bg-base)] py-20 md:py-24">
+        <div className="mx-auto grid max-w-[1280px] items-center gap-8 px-6 md:px-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
+          <div className="flex flex-col gap-5">
+            <Eyebrow>{t.openData.eyebrow}</Eyebrow>
+            <h2 id="open-data-heading" className="text-[32px] font-bold leading-[1.15] tracking-[-0.025em] md:text-[40px]">
+              {t.openData.heading}
+            </h2>
+            <p className="text-[17px] leading-[1.7] text-[var(--color-text-secondary)]">{t.openData.lead}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-5 lg:justify-end">
+            <a
+              href={openDataHref}
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-text-accent)] hover:underline"
+            >
+              {t.openData.open}
+            </a>
+            <Link
+              to={localizedHref('openData', locale)}
+              className="text-sm font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"
+            >
+              {t.openData.details}
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <FullBleedSection media="textureNetwork">
         <div className="flex flex-col gap-12 py-20 md:py-28">

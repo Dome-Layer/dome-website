@@ -22,7 +22,7 @@ export const de: Messages = {
     homeLabel: 'DOME, Startseite',
     tools: 'Tools',
     agentFlow: 'Agent Flow',
-    openData: 'Offene Daten',
+    openData: 'Open Data',
     dome: 'DOME',
     about: 'Über DOME',
     contact: 'Kontakt',
@@ -92,13 +92,11 @@ export const de: Messages = {
   },
   breadcrumbHome: 'Startseite',
   meta: {
-    openData: {
-      name: 'Register offene Daten',
-      title: 'Register offene Daten: was der Speicher enthält | DOME',
-      description:
-        'Quellen, Lizenzen, vorhandene datierte Fassungen und jeder Lauf, die fehlgeschlagenen eingeschlossen, des Speichers hinter DOME.',
-      ogDescription:
-        'Zehn öffentliche Quellen, jede datierte Fassung behalten und jeder Lauf im Protokoll, die fehlgeschlagenen eingeschlossen.',
+openData: {
+      name: 'Open Data',
+      title: 'Open Data: was sich in öffentlichen Daten bewegt, geprüft | DOME',
+      description: 'KI liest Zehntausende öffentliche Datenreihen von Zentralbanken, Weltbank und UN, beschreibt, was sich bewegt hat, und Code prüft jede Zahl.',
+      ogDescription: 'Was sich in den öffentlichen Daten der Welt bewegt hat, beschrieben von KI und Zahl für Zahl von Code geprüft.',
       imageAlt: 'Die DOME-Tools',
     },
     home: {
@@ -268,52 +266,122 @@ export const de: Messages = {
     },
   },
   pages: {
-    openData: {
-      hero: {
-        eyebrow: 'Offene Daten',
-        heading: 'Der Speicher führt sein eigenes Protokoll.',
-        lead: 'Ein Collector holt öffentliche Wirtschaftsdaten nach Zeitplan und behält jede datierte Fassung, sodass eine Zahl so nachgelesen werden kann, wie sie veröffentlicht wurde, und nicht so, wie sie später revidiert wurde. Diese Seite ist dieses Protokoll, veröffentlicht wie es ist.',
+openData: {
+      phase: 'Daten · Erkenntnis',
+      badge: 'Live · kostenlos, ohne Anmeldung',
+      tagline: 'Sehen Sie, was sich in den öffentlichen Daten der Welt bewegt hat, bevor jemand darüber schreibt.',
+      lead: 'Ein Collector liest Zentralbanken, die Weltbank, die UN und weitere Quellen nach festem Plan. KI durchsucht jede Reihe im Speicher nach dem, was ein Mensch übersehen würde, schreibt es auf, und Code prüft jede Zahl vor der Veröffentlichung.',
+      open: 'Dashboard öffnen',
+      howLink: 'So entsteht eine Erkenntnis',
+      shot: {
+        alt: 'Das Open-Data-Dashboard: Kennzahlen, die neuesten Erkenntnisse mit ihren Diagrammen und jeder Abruf der letzten 14 Tage.',
+        caption: 'Das Dashboard am 30. November 2026. Jede Zahl stammt aus dem Speicher.',
       },
-      note: 'Nur Metadaten: was wann gesammelt wurde. Zahlen aus den Daten selbst stehen hier nicht.',
-      totals: {
-        heading: 'Was der Speicher enthält',
-        sources: 'Quellen',
-        vintages: 'Datierte Fassungen',
-        series: 'Reihen',
-        rows: 'Zeilen in der neuesten Fassung',
-        objects: 'Gespeicherte Objekte',
-        asOf: 'Stand {time}',
+      why: {
+        eyebrow: 'Warum es das gibt',
+        heading: 'Zehntausende Reihen. Niemand liest sie alle.',
+        paragraphs: [
+          'Öffentliche Daten sind kostenlos und riesig, und genau das ist das Problem: Die Bewegung, die zählt, steckt in einer Währung unter Dutzenden, einem Rohstoff unter vielen, einer Revision unter Hunderten. Man prüft die wenigen Reihen, die man ohnehin verfolgt.',
+          'Open Data liest alles, jedes Mal, wenn es sich ändert, und zeigt nur, was einen Blick wert ist, mit den Belegen dazu.',
+        ],
+        outcomes: [
+          {
+            title: 'Es findet, was sich bewegt hat',
+            body: 'Rekorde, Brüche, Ausreißer und Revisionen, über jede Reihe im Speicher, jedes Mal, wenn eine Quelle veröffentlicht.',
+          },
+          {
+            title: 'Es legt seine Arbeit offen',
+            body: 'Jede Erkenntnis kommt mit ihrem Diagramm, den genauen Daten, die sie gelesen hat, und den Prüfungen, die sie bestanden hat. Nichts müssen Sie einfach glauben.',
+          },
+          {
+            title: 'Es bewahrt jede Version',
+            body: 'Nichts wird überschrieben, also lässt sich jede Zahl so zeigen, wie sie am Tag ihrer Veröffentlichung war.',
+          },
+        ],
       },
-      table: {
-        eyebrow: 'Alle Quellen',
-        heading: 'Was gesammelt wurde, und was fehlschlug.',
-        lead: 'Eine Quelle ist verspätet, wenn ihre neueste Fassung älter ist als der Abstand, den ihr Herausgeber einhält. Fehlgeschlagene Läufe bleiben im Protokoll: ein Protokoll, das nur die guten Wochen zeigte, wäre nichts wert.',
-        columns: {
-          source: 'Quelle',
-          cadence: 'Prüfung',
-          newest: 'Neueste Fassung',
-          vintages: 'Fassungen',
-          series: 'Reihen',
-          rows: 'Zeilen',
-          licence: 'Lizenz',
-          runs: 'Letzte Läufe',
-        },
+      found: {
+        eyebrow: 'Was es diese Woche gefunden hat',
+        heading: 'Drei Dinge, die Ihnen wahrscheinlich entgangen sind.',
+        lead: 'Sie ändern sich mit den Daten. Diese Seite zeigt die ersten drei; das Dashboard zeigt alle, jede mit ihrem Diagramm und ihren Belegen.',
+        checked: 'Zahlen an den Daten geprüft: {checked} von {total}',
+        evidence: 'Belege ansehen',
+        loading: 'Die neuesten Erkenntnisse werden gelesen.',
+        error: 'Die neuesten Erkenntnisse lassen sich gerade nicht lesen. Das Dashboard hat sie.',
+        english: 'Die Erkenntnisse sind auf Englisch verfasst, wie vorerst auch das Dashboard.',
       },
-      cadence: { daily: 'Täglich', weekly: 'Wöchentlich', monthly: 'Monatlich', yearly: 'Jährlich' },
-      status: {
-        fresh: 'Pünktlich',
-        stale: 'Verspätet',
-        never: 'Nie gesammelt',
-        collected: 'Gesammelt',
-        unchanged: 'Nichts Neues',
-        failed: 'Fehlgeschlagen',
+      how: {
+        eyebrow: 'So entsteht eine Erkenntnis',
+        heading: 'Die KI schreibt. Der Code prüft.',
+        lead: 'Ein Modell ist gut im Bemerken und Erklären, und schlecht in Rechnungen, die es nicht sieht. Deshalb rechnet es nie selbst, und nichts, was es schreibt, wird veröffentlicht, bevor die Zahlen belegt sind.',
+        stages: [
+          {
+            title: 'Sammeln',
+            body: 'Jede Quelle nach ihrem eigenen Plan. Jede neue Veröffentlichung ist eine datierte Version, nie überschrieben, mit einer Prüfsumme für jede Datei.',
+            who: 'Collector',
+          },
+          {
+            title: 'Alles durchsuchen',
+            body: 'Jede Reihe wird mit ihrer eigenen Vergangenheit und ihren Nachbarn verglichen: größte Bewegungen, Brüche, Rekorde, Revisionen zwischen Versionen.',
+            who: 'Code',
+          },
+          {
+            title: 'Die wenigen aufschreiben, die zählen',
+            body: 'Das Modell sieht nur die Vorauswahl und ihre Zahlen und beschreibt jede in einfachen Worten, auch wenn ein Muster keinen Beweis für eine Ursache liefert.',
+            who: 'Claude',
+          },
+          {
+            title: 'Jede Zahl belegen',
+            body: 'Jede Zahl im Text wird aus den Daten neu berechnet. Eine Abweichung, und die Erkenntnis fällt weg, statt von Hand korrigiert zu werden.',
+            who: 'Code',
+          },
+          {
+            title: 'Mit Belegen veröffentlichen',
+            body: 'Die Erkenntnis geht live mit dem, was sie gelesen hat, wer sie geschrieben hat und was geprüft wurde, und derselbe Eintrag bleibt als Governance-Ereignis erhalten.',
+            who: 'Governance',
+          },
+        ],
       },
-      licence: { commercial: 'Kommerzielle Nutzung', yes: 'ja', ask: 'beim Herausgeber erfragen', no: 'nein', shareAlike: 'Weitergabe unter gleichen Bedingungen' },
-      caveat: 'Ein Lauf, der nichts Neues fand, hinterließ vor dem {date} keine Zeile. Eine Lücke in der Historie vor diesem Datum bedeutet, dass es nichts zu sammeln gab, und nicht, dass ein Lauf fehlte.',
-      loading: 'Das Protokoll wird gelesen.',
-      error: 'Das Protokoll ist gerade nicht lesbar.',
-      raw: 'Dasselbe Protokoll als JSON',
-      code: 'Der Collector auf GitHub',
+      flagship: {
+        eyebrow: 'Die Kernansicht',
+        heading: 'Was Ihr Modell wirklich gesehen hat.',
+        lead: 'Statistiken werden jahrelang revidiert. Der Speicher bewahrt jede Version, die er sammelt, datiert und nie überschrieben, sodass das Dashboard eine Zahl zeigen kann, wie sie an einem beliebigen Tag stand, nicht nur, wie sie heute lautet. Für ein Modell in der Validierung ist das der Unterschied zwischen Beleg und Vermutung.',
+        link: 'Die ganze Argumentation, auf francescoprodomo.com (auf Englisch)',
+        stats: [
+          'wie erstmals veröffentlicht, 30. April 2008',
+          'Veröffentlichungen in Folge als Wachstum',
+          'wie es heute lautet',
+        ],
+        caption: 'Reales BIP-Wachstum der USA, erstes Quartal 2008, annualisiert. Quelle: US Bureau of Economic Analysis über ALFRED, gemeinfrei.',
+      },
+      record: {
+        eyebrow: 'Was jede Erkenntnis mitbringt',
+        heading: 'Eine KI-Aussage, die Sie prüfen können.',
+        lead: 'Jede Erkenntnis nennt die Datenversionen, die sie gelesen hat, und ihre Prüfsummen, das Modell, das sie geschrieben hat, und das Ergebnis jeder Prüfung. Ein Governance-Ereignis bewahrt denselben Eintrag, wie bei jedem DOME-Tool.',
+        caption: 'Der Eintrag einer echten Erkenntnis, der im November 2026 veröffentlichten Revision des US-BIP. Prüfsummen gekürzt.',
+      },
+      limits: {
+        eyebrow: 'Gut zu wissen',
+        heading: 'Was es nicht tut.',
+        items: [
+          {
+            title: 'Keine Beratung',
+            body: 'Erkenntnisse beschreiben die Daten. Sie sind keine Anlage- oder Finanzberatung, und ein Muster wird nie als Ursache dargestellt.',
+          },
+          {
+            title: 'Nur Daten, die es weitergeben darf',
+            body: 'Werte stammen aus Quellen, deren Lizenz das erlaubt, und werden so genannt, wie jede es verlangt. Die IWF-Quellen erscheinen nur als Anzahlen, bis der IWF zustimmt.',
+          },
+          {
+            title: 'Kein Download, keine API',
+            body: 'Der Speicher bleibt privat. Das Dashboard zeigt Diagramme und Erkenntnisse; es gibt die Datensätze nicht heraus.',
+          },
+        ],
+      },
+      closing: {
+        heading: 'Sehen Sie, was sich diese Woche bewegt hat.',
+        body: 'Kostenlos und offen, ohne Anmeldung.',
+        note: 'Das Dashboard ist vorerst auf Englisch; die anderen Sprachen der Website folgen.',
+      },
     },
     home: {
       hero: {
@@ -387,6 +455,13 @@ export const de: Messages = {
         heading: 'Governance Dashboard',
         lead: 'Ein Audit-Trail über alle Tools: jedes Ereignis, jeder Konfidenzwert und jede menschliche Entscheidung an einem Ort, mit PDF-Berichten für die interne Revision.',
         openDashboard: 'Dashboard öffnen',
+        details: 'So funktioniert es',
+      },
+      openData: {
+        eyebrow: 'Open Data',
+        heading: 'Was sich in öffentlichen Daten bewegt hat, Zahl für Zahl geprüft.',
+        lead: 'Ein öffentliches Dashboard neben den Tools: KI durchsucht Zehntausende Reihen von Zentralbanken und internationalen Organisationen, beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
+        open: 'Dashboard öffnen',
         details: 'So funktioniert es',
       },
       standards: {

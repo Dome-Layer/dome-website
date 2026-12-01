@@ -4,7 +4,7 @@ import { Eyebrow } from '../../components/ui/Eyebrow'
 import { localizedHref, type RouteId } from '../../i18n/routes'
 import { useLocale, useMessages } from '../../i18n/useLocale'
 
-/** In the order of the method, the dashboard and Agent Flow last. */
+/** In the order of the method, the dashboard and Agent Flow last, then the public Open Data dashboard. */
 const TOOLS: readonly RouteId[] = [
   'processAnalyzer',
   'llmCouncil',
@@ -12,6 +12,7 @@ const TOOLS: readonly RouteId[] = [
   'dataIntelligence',
   'governanceDashboard',
   'agentFlow',
+  'openData',
 ]
 
 /** The tools at a glance, beside the tablet picture; the link goes on to the tools page. */
