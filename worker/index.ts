@@ -42,9 +42,9 @@ function withSiteHeaders(response: Response, url: URL, env: Env): Response {
   for (const [key, value] of Object.entries(headersFor(headerRules, url))) {
     result.headers.set(key, value);
   }
-  // An error must never be cached. The rule for /assets/* marks responses immutable for a year, and
-  // a file that 404s for a few seconds while a deploy propagates would otherwise stay broken in every
-  // browser that asked for it then (2026-12-01: the home page lost its scripts and styles that way).
+  // An error must never be cached: a file that 404s for a few seconds while a deploy propagates would
+  // otherwise stay broken in every browser that asked for it then (2026-12-01: the home page lost its
+  // scripts and styles that way, under the old one-year immutable rule for /assets/*).
   if (result.status >= 400) {
     result.headers.set('Cache-Control', 'no-store');
   }
