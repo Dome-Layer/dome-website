@@ -13,7 +13,7 @@ export const en: Messages = {
     homeLabel: 'DOME home',
     tools: 'Tools',
     agentFlow: 'Agent Flow',
-    openData: 'Open data',
+    openData: 'Open Data',
     dome: 'DOME',
     about: 'About',
     contact: 'Contact',
@@ -78,13 +78,11 @@ export const en: Messages = {
   },
   breadcrumbHome: 'Home',
   meta: {
-    openData: {
-      name: 'Open data ledger',
-      title: 'Open data ledger: what the store holds | DOME',
-      description:
-        'Sources, licences, dated versions held and every collection run, failures included, for the store behind DOME.',
-      ogDescription:
-        'Ten public data sources, every dated version kept, and every run on the record, failures included.',
+openData: {
+      name: 'Open Data',
+      title: 'Open Data: what moved in public data, checked | DOME',
+      description: 'AI reads tens of thousands of public data series from central banks, the World Bank and the UN, writes up what moved, and code checks every figure it publishes.',
+      ogDescription: 'What moved in the world\'s public data, written up by AI and checked figure by figure by code.',
       imageAlt: 'The DOME tools',
     },
     home: {
@@ -256,52 +254,121 @@ export const en: Messages = {
     },
   },
   pages: {
-    openData: {
-      hero: {
-        eyebrow: 'Open data',
-        heading: 'The store keeps its own record.',
-        lead: 'A collector gathers public economic data on a schedule and keeps every dated version, so a figure can be read back exactly as it was published rather than as it was later revised. This page is its log, published as it stands.',
+openData: {
+      phase: 'Data · Insight',
+      badge: 'Live · free, no sign-in',
+      tagline: 'See what moved in the world\'s public data, before anyone writes about it.',
+      lead: 'A collector reads central banks, the World Bank, the UN and others on a schedule. AI scans every series in the store for what a person would miss, writes it up, and code checks every figure before it is published.',
+      open: 'Open the dashboard',
+      howLink: 'How an insight is made',
+      shot: {
+        alt: 'The Open Data dashboard: key figures, the latest insights with their charts, and every collection run of the last 14 days.',
+        caption: 'The dashboard as it stood on 30 November 2026. Every figure is from the store.',
       },
-      note: 'Metadata only: what was collected and when. No figures from the data itself are published here.',
-      totals: {
-        heading: 'What the store holds',
-        sources: 'Sources',
-        vintages: 'Dated versions',
-        series: 'Series',
-        rows: 'Rows in the newest version',
-        objects: 'Objects stored',
-        asOf: 'As of {time}',
+      why: {
+        eyebrow: 'Why it exists',
+        heading: 'Tens of thousands of series. Nobody reads them all.',
+        paragraphs: [
+          'Public data is free and enormous, and that is the problem: the move that matters sits in one currency among dozens, one commodity among scores, one revision among hundreds. People check the few series they already watch.',
+          'Open Data reads all of it every time it changes, and shows only what is worth a look, with the evidence attached.',
+        ],
+        outcomes: [
+          {
+            title: 'It finds what moved',
+            body: 'Records, breaks, outliers and revisions, across every series in the store, each time a source publishes.',
+          },
+          {
+            title: 'It shows its working',
+            body: 'Every insight comes with its chart, the exact data it read and the checks it passed. Nothing to take on trust.',
+          },
+          {
+            title: 'It keeps every version',
+            body: 'Nothing is overwritten, so any figure can be shown as it stood on the day it was published.',
+          },
+        ],
       },
-      table: {
-        eyebrow: 'Every source',
-        heading: 'What was collected, and what failed.',
-        lead: 'A source is late when its newest version is older than the gap its publisher keeps to. Failed runs stay on the record: a log that showed only the good weeks would be worth nothing.',
-        columns: {
-          source: 'Source',
-          cadence: 'Checked',
-          newest: 'Newest version',
-          vintages: 'Versions',
-          series: 'Series',
-          rows: 'Rows',
-          licence: 'Licence',
-          runs: 'Last runs',
-        },
+      found: {
+        eyebrow: 'What it found this week',
+        heading: 'Three things you probably did not see.',
+        lead: 'These change with the data. This page shows the top three; the dashboard shows every one with its chart and its evidence.',
+        checked: 'Figures checked against the data: {checked} of {total}',
+        evidence: 'See the evidence',
+        loading: 'Reading the latest insights.',
+        error: 'The latest insights could not be read just now. The dashboard has them.',
       },
-      cadence: { daily: 'Daily', weekly: 'Weekly', monthly: 'Monthly', yearly: 'Yearly' },
-      status: {
-        fresh: 'On time',
-        stale: 'Late',
-        never: 'Never collected',
-        collected: 'Collected',
-        unchanged: 'Nothing new',
-        failed: 'Failed',
+      how: {
+        eyebrow: 'How an insight is made',
+        heading: 'The AI writes. The code checks.',
+        lead: 'A model is good at noticing and explaining, and bad at arithmetic it cannot see. So it never does the sums, and nothing it writes is published until the numbers are proved.',
+        stages: [
+          {
+            title: 'Collect',
+            body: 'Each source on its own schedule. Every new release is a dated version, never overwritten, with a checksum for each file.',
+            who: 'Collector',
+          },
+          {
+            title: 'Scan everything',
+            body: 'Every series is compared with its own past and its neighbours: biggest moves, breaks, records, revisions between versions.',
+            who: 'Code',
+          },
+          {
+            title: 'Write the few that matter',
+            body: 'The model sees only the shortlist and its figures, and writes each one up in plain words, saying when a pattern is not proof of cause.',
+            who: 'Claude',
+          },
+          {
+            title: 'Prove every number',
+            body: 'Each figure in the text is recomputed from the data. One mismatch and the insight is dropped, not corrected by hand.',
+            who: 'Code',
+          },
+          {
+            title: 'Publish with the evidence',
+            body: 'The insight goes live with what it read, who wrote it and what was checked, and the same record is kept as a governance event.',
+            who: 'Governance',
+          },
+        ],
       },
-      licence: { commercial: 'Commercial use', yes: 'yes', ask: 'ask the publisher', no: 'no', shareAlike: 'Share-alike' },
-      caveat: 'A run that found nothing new left no entry before {date}. A gap in the history before that date means there was nothing to collect, not that a run was missed.',
-      loading: 'Reading the record.',
-      error: 'The record could not be read just now.',
-      raw: 'The same record as JSON',
-      code: 'The collector on GitHub',
+      flagship: {
+        eyebrow: 'The flagship view',
+        heading: 'What your model actually saw.',
+        lead: 'Statistics get revised for years. The store keeps every version it collects, dated and never overwritten, so the dashboard can show a figure as it stood on any day, not only as it reads now. For a model under validation, that is the difference between evidence and a guess.',
+        link: 'The argument in full, on francescoprodomo.com',
+        stats: [
+          'as first published, 30 April 2008',
+          'releases in a row as growth',
+          'as it reads today',
+        ],
+        caption: 'US real GDP growth, first quarter of 2008, annualised. Source: US Bureau of Economic Analysis through ALFRED, public domain.',
+      },
+      record: {
+        eyebrow: 'What every insight carries',
+        heading: 'An AI claim you can check.',
+        lead: 'Each insight names the data versions it read and their checksums, the model that wrote it, and the result of every check. A governance event keeps the same record, as every DOME tool does.',
+        caption: 'The record of a real insight, the US GDP revision published in November 2026. Checksums shortened.',
+      },
+      limits: {
+        eyebrow: 'Good to know',
+        heading: 'What it does not do.',
+        items: [
+          {
+            title: 'No advice',
+            body: 'Insights describe the data. They are not investment or financial advice, and a pattern is never presented as a cause.',
+          },
+          {
+            title: 'Only data it may republish',
+            body: 'Values come from sources whose licences allow it, credited as each asks. The IMF sources appear only as counts until the IMF agrees.',
+          },
+          {
+            title: 'No download, no API',
+            body: 'The store stays private. The dashboard shows charts and insights; it does not hand out the datasets.',
+          },
+        ],
+      },
+      closing: {
+        heading: 'See what moved this week.',
+        body: 'Free and open, no sign-in.',
+        note: 'English for now; the other site languages follow.',
+      },
     },
     home: {
       hero: {
@@ -375,6 +442,13 @@ export const en: Messages = {
         heading: 'Governance Dashboard',
         lead: 'One audit trail across every tool: each event, confidence score and human decision in one place, with PDF reports for internal audit.',
         openDashboard: 'Open the dashboard',
+        details: 'How it works',
+      },
+      openData: {
+        eyebrow: 'Open Data',
+        heading: 'What moved in public data, checked figure by figure.',
+        lead: 'A public dashboard beside the tools: AI scans tens of thousands of series from central banks and international bodies, writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
+        open: 'Open the dashboard',
         details: 'How it works',
       },
       standards: {

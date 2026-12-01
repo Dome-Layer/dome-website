@@ -20,7 +20,7 @@ export const nl: Messages = {
     homeLabel: 'DOME, home',
     tools: 'Tools',
     agentFlow: 'Agent Flow',
-    openData: 'Open data',
+    openData: 'Open Data',
     dome: 'DOME',
     about: 'Over DOME',
     contact: 'Contact',
@@ -90,13 +90,11 @@ export const nl: Messages = {
   },
   breadcrumbHome: 'Home',
   meta: {
-    openData: {
-      name: 'Register open data',
-      title: 'Register open data: wat de opslag bevat | DOME',
-      description:
-        'Bronnen, licenties, bewaarde gedateerde versies en elke run, mislukte runs inbegrepen, van de opslag achter DOME.',
-      ogDescription:
-        'Tien openbare bronnen, elke gedateerde versie bewaard en elke run in het logboek, mislukte runs inbegrepen.',
+openData: {
+      name: 'Open Data',
+      title: 'Open Data: wat er bewoog in openbare data, gecontroleerd | DOME',
+      description: 'AI leest tienduizenden openbare reeksen van centrale banken, Wereldbank en VN, beschrijft wat er bewoog, en code controleert elk gepubliceerd cijfer.',
+      ogDescription: 'Wat er bewoog in de openbare data van de wereld, beschreven door AI en cijfer voor cijfer gecontroleerd door code.',
       imageAlt: 'De DOME-tools',
     },
     home: {
@@ -266,52 +264,122 @@ export const nl: Messages = {
     },
   },
   pages: {
-    openData: {
-      hero: {
-        eyebrow: 'Open data',
-        heading: 'De opslag houdt zijn eigen logboek bij.',
-        lead: 'Een collector haalt volgens een schema openbare economische data op en bewaart elke gedateerde versie, zodat een cijfer teruggelezen kan worden zoals het gepubliceerd was en niet zoals het later is herzien. Deze pagina is dat logboek, gepubliceerd zoals het is.',
+openData: {
+      phase: 'Data · Inzicht',
+      badge: 'Live · gratis, zonder inloggen',
+      tagline: 'Zie wat er bewoog in de openbare data van de wereld, voordat iemand erover schrijft.',
+      lead: 'Een collector leest centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. AI scant elke reeks in de opslag op wat een mens zou missen, schrijft het op, en code controleert elk cijfer voordat het wordt gepubliceerd.',
+      open: 'Open het dashboard',
+      howLink: 'Zo ontstaat een inzicht',
+      shot: {
+        alt: 'Het Open Data-dashboard: kerncijfers, de nieuwste inzichten met hun grafieken en elke verzamelrun van de afgelopen 14 dagen.',
+        caption: 'Het dashboard zoals het er op 30 november 2026 uitzag. Elk cijfer komt uit de opslag.',
       },
-      note: 'Alleen metadata: wat er is opgehaald en wanneer. Cijfers uit de data zelf staan hier niet.',
-      totals: {
-        heading: 'Wat de opslag bevat',
-        sources: 'Bronnen',
-        vintages: 'Gedateerde versies',
-        series: 'Reeksen',
-        rows: 'Rijen in de nieuwste versie',
-        objects: 'Opgeslagen objecten',
-        asOf: 'Per {time}',
+      why: {
+        eyebrow: 'Waarom het bestaat',
+        heading: 'Tienduizenden reeksen. Niemand leest ze allemaal.',
+        paragraphs: [
+          'Openbare data is gratis en enorm, en dat is precies het probleem: de beweging die ertoe doet zit in één valuta van tientallen, één grondstof van vele, één herziening van honderden. Mensen kijken naar de paar reeksen die ze al volgen.',
+          'Open Data leest alles, elke keer dat het verandert, en laat alleen zien wat een blik waard is, met het bewijs erbij.',
+        ],
+        outcomes: [
+          {
+            title: 'Het vindt wat er bewoog',
+            body: 'Records, breuken, uitschieters en herzieningen, in elke reeks in de opslag, telkens als een bron publiceert.',
+          },
+          {
+            title: 'Het laat zijn werk zien',
+            body: 'Elk inzicht komt met zijn grafiek, de exacte data die het las en de controles die het doorstond. Niets hoeft u op goed vertrouwen aan te nemen.',
+          },
+          {
+            title: 'Het bewaart elke versie',
+            body: 'Niets wordt overschreven, dus elk cijfer kan worden getoond zoals het was op de dag van publicatie.',
+          },
+        ],
       },
-      table: {
-        eyebrow: 'Alle bronnen',
-        heading: 'Wat is opgehaald, en wat misging.',
-        lead: 'Een bron is te laat wanneer de nieuwste versie ouder is dan het interval dat de uitgever aanhoudt. Mislukte runs blijven in het logboek staan: een logboek met alleen de goede weken zou niets waard zijn.',
-        columns: {
-          source: 'Bron',
-          cadence: 'Controle',
-          newest: 'Nieuwste versie',
-          vintages: 'Versies',
-          series: 'Reeksen',
-          rows: 'Rijen',
-          licence: 'Licentie',
-          runs: 'Laatste runs',
-        },
+      found: {
+        eyebrow: 'Wat het deze week vond',
+        heading: 'Drie dingen die u waarschijnlijk niet zag.',
+        lead: 'Deze veranderen met de data. Deze pagina toont de eerste drie; het dashboard toont ze allemaal, elk met zijn grafiek en zijn bewijs.',
+        checked: 'Cijfers gecontroleerd tegen de data: {checked} van {total}',
+        evidence: 'Bekijk het bewijs',
+        loading: 'De nieuwste inzichten worden gelezen.',
+        error: 'De nieuwste inzichten zijn nu niet te lezen. Het dashboard heeft ze.',
+        english: 'De inzichten zijn in het Engels geschreven, net als het dashboard voorlopig.',
       },
-      cadence: { daily: 'Dagelijks', weekly: 'Wekelijks', monthly: 'Maandelijks', yearly: 'Jaarlijks' },
-      status: {
-        fresh: 'Op tijd',
-        stale: 'Te laat',
-        never: 'Nooit opgehaald',
-        collected: 'Opgehaald',
-        unchanged: 'Niets nieuws',
-        failed: 'Mislukt',
+      how: {
+        eyebrow: 'Zo ontstaat een inzicht',
+        heading: 'De AI schrijft. De code controleert.',
+        lead: 'Een model is goed in opmerken en uitleggen, en slecht in rekenwerk dat het niet ziet. Dus rekent het nooit zelf, en niets wat het schrijft wordt gepubliceerd voordat de getallen bewezen zijn.',
+        stages: [
+          {
+            title: 'Verzamelen',
+            body: 'Elke bron volgens zijn eigen schema. Elke nieuwe release is een gedateerde versie, nooit overschreven, met een checksum per bestand.',
+            who: 'Collector',
+          },
+          {
+            title: 'Alles scannen',
+            body: 'Elke reeks wordt vergeleken met haar eigen verleden en haar buren: grootste bewegingen, breuken, records, herzieningen tussen versies.',
+            who: 'Code',
+          },
+          {
+            title: 'De paar die ertoe doen opschrijven',
+            body: 'Het model ziet alleen de shortlist en de cijfers ervan, en beschrijft elk in gewone taal, met de vermelding wanneer een patroon geen bewijs van oorzaak is.',
+            who: 'Claude',
+          },
+          {
+            title: 'Elk getal bewijzen',
+            body: 'Elk cijfer in de tekst wordt opnieuw berekend uit de data. Eén afwijking en het inzicht vervalt, het wordt niet met de hand verbeterd.',
+            who: 'Code',
+          },
+          {
+            title: 'Publiceren met het bewijs',
+            body: 'Het inzicht gaat live met wat het las, wie het schreef en wat er werd gecontroleerd, en hetzelfde verslag blijft bewaard als governance-event.',
+            who: 'Governance',
+          },
+        ],
       },
-      licence: { commercial: 'Commercieel gebruik', yes: 'ja', ask: 'navragen bij de uitgever', no: 'nee', shareAlike: 'Gelijk delen' },
-      caveat: 'Een run die niets nieuws vond, liet voor {date} geen regel achter. Een gat in de geschiedenis van voor die datum betekent dat er niets te halen was, niet dat een run is overgeslagen.',
-      loading: 'Het logboek wordt gelezen.',
-      error: 'Het logboek kan nu niet gelezen worden.',
-      raw: 'Hetzelfde logboek als JSON',
-      code: 'De collector op GitHub',
+      flagship: {
+        eyebrow: 'Het vlaggenschip',
+        heading: 'Wat uw model echt zag.',
+        lead: 'Statistieken worden jarenlang herzien. De opslag bewaart elke versie die hij verzamelt, gedateerd en nooit overschreven, zodat het dashboard een cijfer kan tonen zoals het op elke dag was, niet alleen zoals het nu luidt. Voor een model in validatie is dat het verschil tussen bewijs en een gok.',
+        link: 'Het volledige betoog, op francescoprodomo.com (in het Engels)',
+        stats: [
+          'zoals eerst gepubliceerd, 30 april 2008',
+          'releases op rij als groei',
+          'zoals het nu luidt',
+        ],
+        caption: 'Reële bbp-groei VS, eerste kwartaal 2008, op jaarbasis. Bron: US Bureau of Economic Analysis via ALFRED, publiek domein.',
+      },
+      record: {
+        eyebrow: 'Wat elk inzicht meedraagt',
+        heading: 'Een AI-bewering die u kunt controleren.',
+        lead: 'Elk inzicht noemt de dataversies die het las en hun checksums, het model dat het schreef en de uitkomst van elke controle. Een governance-event bewaart hetzelfde verslag, zoals bij elke DOME-tool.',
+        caption: 'Het verslag van een echt inzicht, de herziening van het Amerikaanse bbp, gepubliceerd in november 2026. Checksums ingekort.',
+      },
+      limits: {
+        eyebrow: 'Goed om te weten',
+        heading: 'Wat het niet doet.',
+        items: [
+          {
+            title: 'Geen advies',
+            body: 'Inzichten beschrijven de data. Ze zijn geen beleggings- of financieel advies, en een patroon wordt nooit als oorzaak gepresenteerd.',
+          },
+          {
+            title: 'Alleen data die het mag herpubliceren',
+            body: 'Waarden komen van bronnen waarvan de licentie dat toestaat, vermeld zoals elk vraagt. De IMF-bronnen verschijnen alleen als aantallen totdat het IMF instemt.',
+          },
+          {
+            title: 'Geen download, geen API',
+            body: 'De opslag blijft privé. Het dashboard toont grafieken en inzichten; het geeft de datasets niet weg.',
+          },
+        ],
+      },
+      closing: {
+        heading: 'Zie wat er deze week bewoog.',
+        body: 'Gratis en open, zonder inloggen.',
+        note: 'Het dashboard is voorlopig in het Engels; de andere talen van de site volgen.',
+      },
     },
     home: {
       hero: {
@@ -385,6 +453,13 @@ export const nl: Messages = {
         heading: 'Governance Dashboard',
         lead: 'Eén audittrail voor alle tools: elke gebeurtenis, betrouwbaarheidsscore en menselijke beslissing op één plek, met pdf-rapporten voor de interne audit.',
         openDashboard: 'Open het dashboard',
+        details: 'Zo werkt het',
+      },
+      openData: {
+        eyebrow: 'Open Data',
+        heading: 'Wat er bewoog in openbare data, cijfer voor cijfer gecontroleerd.',
+        lead: 'Een openbaar dashboard naast de tools: AI scant tienduizenden reeksen van centrale banken en internationale instellingen, beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
+        open: 'Open het dashboard',
         details: 'Zo werkt het',
       },
       standards: {

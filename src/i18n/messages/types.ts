@@ -49,60 +49,45 @@ export interface PlainHeroText {
 }
 
 /**
- * The open data ledger page (`/dome/open-data`, decided 2026-11-17). Deliberately short on prose:
- * the substance is the data, which the Worker serves from the collector's own record, so the only
- * copy here is the lead, the column headings and the words for a status. Source names, licence
- * names and attributions come from the registry, not from a catalogue: they are the publishers'
- * own wording and are not translated.
+ * The Open Data tool page (`/dome/open-data`, canvas signed off 2026-11-25; it replaced the ledger
+ * page planned 2026-11-17). The insights themselves are not here: the page reads the newest ones
+ * from the store, and they are written in English, so a line says so on the other languages' pages.
+ * Counts that change with the data (series, currencies) are never written into this copy: the
+ * canvas's "one currency of 44" went stale within a week.
  */
 export interface OpenDataText {
-  hero: PlainHeroText
-  /** The promise the page has to make plainly: metadata only, no figures from the data itself. */
-  note: string
-  totals: {
-    heading: string
-    sources: string
-    vintages: string
-    series: string
-    rows: string
-    objects: string
-    /** "as of <time>", with {time} replaced. */
-    asOf: string
-  }
-  table: {
-    eyebrow: string
-    heading: string
+  /** "Data · Insight", in place of a phase of the method: Open Data sits beside it. */
+  phase: string
+  /** "Live · free, no sign-in". */
+  badge: string
+  tagline: string
+  lead: string
+  open: string
+  /** The hero's second button, to the "how an insight is made" section. */
+  howLink: string
+  shot: { alt: string; caption: string }
+  why: SectionText & { paragraphs: readonly string[]; outcomes: readonly ItemText[] }
+  found: SectionText & {
     lead: string
-    columns: {
-      source: string
-      cadence: string
-      newest: string
-      vintages: string
-      series: string
-      rows: string
-      licence: string
-      runs: string
-    }
+    /** "Figures checked against the data: {checked} of {total}". */
+    checked: string
+    evidence: string
+    loading: string
+    error: string
+    /** Said only where the page language is not English, so absent from the English catalogue. */
+    english?: string
   }
-  cadence: { daily: string; weekly: string; monthly: string; yearly: string }
-  status: {
-    fresh: string
-    stale: string
-    never: string
-    collected: string
-    unchanged: string
-    failed: string
+  how: SectionText & { lead: string; stages: readonly (ItemText & { who: string })[] }
+  flagship: SectionText & {
+    lead: string
+    link: string
+    /** Labels for the three figures, in order: as first published, the run of releases, as it reads now. */
+    stats: readonly [string, string, string]
+    caption: string
   }
-  /** `commercial` labels the row; yes / ask / no are the registry's three values, in words. */
-  licence: { commercial: string; yes: string; ask: string; no: string; shareAlike: string }
-  /** Why the run history has gaps before a date, with {date} replaced. */
-  caveat: string
-  loading: string
-  error: string
-  /** Label of the link to the raw JSON. */
-  raw: string
-  /** Label of the link to the collector's repository. */
-  code: string
+  record: SectionText & { lead: string; caption: string }
+  limits: SectionText & { items: readonly ItemText[] }
+  closing: ProjectClosingText & { note: string }
 }
 
 /**
@@ -185,7 +170,7 @@ export interface Messages {
     /** The tools page (/dome). */
     tools: string
     agentFlow: string
-    /** Footer link to the open data ledger. */
+    /** Footer link to the Open Data tool page. */
     openData: string
     dome: string
     about: string
@@ -330,6 +315,8 @@ export interface Messages {
       }
       agentFlow: SectionText & { lead: string; cta: string }
       governance: SectionText & { openDashboard: string; details: string }
+      /** Open Data beside the building blocks: a public dashboard, not a phase of the method. */
+      openData: SectionText & { lead: string; open: string; details: string }
       standards: SectionText & { items: readonly ItemText[] }
       closing: ProjectClosingText
       hire: string
@@ -398,7 +385,7 @@ export interface Messages {
         closing: ProjectClosingText
       }
     }
-    /** The open data ledger (decided 2026-11-17): the store's own record, published. */
+    /** The Open Data tool page (canvas signed off 2026-11-25). */
     openData: OpenDataText
     privacy: LegalDocumentText
     terms: LegalDocumentText

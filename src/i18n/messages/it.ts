@@ -20,7 +20,7 @@ export const it: Messages = {
     homeLabel: 'DOME, home',
     tools: 'Strumenti',
     agentFlow: 'Agent Flow',
-    openData: 'Dati aperti',
+    openData: 'Open Data',
     dome: 'DOME',
     about: 'Il progetto',
     contact: 'Contatti',
@@ -90,13 +90,11 @@ export const it: Messages = {
   },
   breadcrumbHome: 'Home',
   meta: {
-    openData: {
-      name: 'Registro dati aperti',
-      title: 'Registro dati aperti: cosa contiene l’archivio | DOME',
-      description:
-        'Fonti, licenze, versioni datate conservate e ogni esecuzione, errori compresi, dell’archivio dietro DOME.',
-      ogDescription:
-        'Dieci fonti pubbliche, ogni versione datata conservata e ogni esecuzione a registro, errori compresi.',
+openData: {
+      name: 'Open Data',
+      title: 'Open Data: cosa si è mosso nei dati pubblici, verificato | DOME',
+      description: 'L’AI legge decine di migliaia di serie pubbliche di banche centrali, Banca Mondiale e ONU, racconta cosa si è mosso, e il codice verifica ogni cifra pubblicata.',
+      ogDescription: 'Cosa si è mosso nei dati pubblici del mondo, raccontato dall’AI e verificato dal codice cifra per cifra.',
       imageAlt: 'Gli strumenti DOME',
     },
     home: {
@@ -270,52 +268,122 @@ export const it: Messages = {
     },
   },
   pages: {
-    openData: {
-      hero: {
-        eyebrow: 'Dati aperti',
-        heading: 'L’archivio tiene il proprio registro.',
-        lead: 'Un collettore raccoglie dati economici pubblici a intervalli regolari e conserva ogni versione datata, così una cifra si può rileggere come era stata pubblicata e non come è stata rivista in seguito. Questa pagina è il suo registro, pubblicato così com’è.',
+openData: {
+      phase: 'Dati · Insight',
+      badge: 'Online · gratis, senza accesso',
+      tagline: 'Scopri cosa si è mosso nei dati pubblici del mondo, prima che qualcuno ne scriva.',
+      lead: 'Un collettore legge banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. L’AI analizza ogni serie dell’archivio in cerca di ciò che una persona non vedrebbe, lo mette per iscritto, e il codice verifica ogni cifra prima della pubblicazione.',
+      open: 'Apri la dashboard',
+      howLink: 'Come nasce un insight',
+      shot: {
+        alt: 'La dashboard Open Data: le cifre chiave, gli ultimi insight con i loro grafici e ogni raccolta degli ultimi 14 giorni.',
+        caption: 'La dashboard com’era il 30 novembre 2026. Ogni cifra viene dall’archivio.',
       },
-      note: 'Solo metadati: cosa è stato raccolto e quando. Nessuna cifra dei dati stessi viene pubblicata qui.',
-      totals: {
-        heading: 'Cosa contiene l’archivio',
-        sources: 'Fonti',
-        vintages: 'Versioni datate',
-        series: 'Serie',
-        rows: 'Righe nella versione più recente',
-        objects: 'Oggetti archiviati',
-        asOf: 'Al {time}',
+      why: {
+        eyebrow: 'Perché esiste',
+        heading: 'Decine di migliaia di serie. Nessuno le legge tutte.',
+        paragraphs: [
+          'I dati pubblici sono gratuiti ed enormi, ed è proprio questo il problema: il movimento che conta sta in una valuta fra decine, in una materia prima fra tante, in una revisione fra centinaia. Si guardano le poche serie che si seguono già.',
+          'Open Data li legge tutti ogni volta che cambiano, e mostra solo ciò che merita uno sguardo, con le prove allegate.',
+        ],
+        outcomes: [
+          {
+            title: 'Trova cosa si è mosso',
+            body: 'Record, rotture, valori anomali e revisioni, su ogni serie dell’archivio, ogni volta che una fonte pubblica.',
+          },
+          {
+            title: 'Mostra i suoi calcoli',
+            body: 'Ogni insight arriva con il suo grafico, i dati esatti che ha letto e i controlli che ha superato. Niente da prendere sulla fiducia.',
+          },
+          {
+            title: 'Conserva ogni versione',
+            body: 'Nulla viene sovrascritto, quindi ogni cifra si può mostrare com’era il giorno in cui fu pubblicata.',
+          },
+        ],
       },
-      table: {
-        eyebrow: 'Tutte le fonti',
-        heading: 'Cosa è stato raccolto e cosa è andato storto.',
-        lead: 'Una fonte è in ritardo quando la sua versione più recente è più vecchia dell’intervallo che il suo editore rispetta. Le esecuzioni fallite restano a registro: un registro che mostrasse solo le settimane buone non varrebbe nulla.',
-        columns: {
-          source: 'Fonte',
-          cadence: 'Controllo',
-          newest: 'Versione più recente',
-          vintages: 'Versioni',
-          series: 'Serie',
-          rows: 'Righe',
-          licence: 'Licenza',
-          runs: 'Ultime esecuzioni',
-        },
+      found: {
+        eyebrow: 'Cosa ha trovato questa settimana',
+        heading: 'Tre cose che probabilmente vi sono sfuggite.',
+        lead: 'Cambiano con i dati. Questa pagina mostra le prime tre; la dashboard le mostra tutte, ciascuna con il suo grafico e le sue prove.',
+        checked: 'Cifre verificate sui dati: {checked} su {total}',
+        evidence: 'Vedi le prove',
+        loading: 'Lettura degli ultimi insight.',
+        error: 'Gli ultimi insight non si possono leggere in questo momento. Sono nella dashboard.',
+        english: 'Gli insight sono scritti in inglese, come la dashboard per ora.',
       },
-      cadence: { daily: 'Giornaliero', weekly: 'Settimanale', monthly: 'Mensile', yearly: 'Annuale' },
-      status: {
-        fresh: 'Puntuale',
-        stale: 'In ritardo',
-        never: 'Mai raccolta',
-        collected: 'Raccolta',
-        unchanged: 'Nulla di nuovo',
-        failed: 'Errore',
+      how: {
+        eyebrow: 'Come nasce un insight',
+        heading: 'L’AI scrive. Il codice verifica.',
+        lead: 'Un modello è bravo a notare e spiegare, e scarso con l’aritmetica che non vede. Quindi non fa mai i conti, e nulla di ciò che scrive viene pubblicato finché i numeri non sono dimostrati.',
+        stages: [
+          {
+            title: 'Raccogliere',
+            body: 'Ogni fonte con la sua cadenza. Ogni nuovo rilascio è una versione datata, mai sovrascritta, con un checksum per ogni file.',
+            who: 'Collettore',
+          },
+          {
+            title: 'Analizzare tutto',
+            body: 'Ogni serie è confrontata con il proprio passato e con le vicine: i movimenti più ampi, le rotture, i record, le revisioni fra versioni.',
+            who: 'Codice',
+          },
+          {
+            title: 'Scrivere le poche che contano',
+            body: 'Il modello vede solo la rosa ristretta e le sue cifre, e racconta ciascuna in parole semplici, dicendo quando un andamento non prova una causa.',
+            who: 'Claude',
+          },
+          {
+            title: 'Dimostrare ogni numero',
+            body: 'Ogni cifra del testo è ricalcolata dai dati. Basta una discrepanza e l’insight viene scartato, non corretto a mano.',
+            who: 'Codice',
+          },
+          {
+            title: 'Pubblicare con le prove',
+            body: 'L’insight va online con ciò che ha letto, chi l’ha scritto e cosa è stato verificato, e lo stesso registro resta come evento di governance.',
+            who: 'Governance',
+          },
+        ],
       },
-      licence: { commercial: 'Uso commerciale', yes: 'sì', ask: 'da chiedere all’editore', no: 'no', shareAlike: 'Condividi allo stesso modo' },
-      caveat: 'Un’esecuzione che non trovava nulla di nuovo non lasciava traccia prima del {date}. Un vuoto nello storico precedente a quella data significa che non c’era nulla da raccogliere, non che un’esecuzione è mancata.',
-      loading: 'Lettura del registro.',
-      error: 'Il registro non è leggibile in questo momento.',
-      raw: 'Lo stesso registro in JSON',
-      code: 'Il collettore su GitHub',
+      flagship: {
+        eyebrow: 'La vista di punta',
+        heading: 'Cosa ha visto davvero il vostro modello.',
+        lead: 'Le statistiche vengono riviste per anni. L’archivio conserva ogni versione che raccoglie, datata e mai sovrascritta, così la dashboard può mostrare una cifra com’era in qualsiasi giorno, non solo come si legge oggi. Per un modello in validazione è la differenza fra una prova e un’ipotesi.',
+        link: 'L’argomento per intero, su francescoprodomo.com (in inglese)',
+        stats: [
+          'come prima pubblicata, 30 aprile 2008',
+          'rilasci di fila in crescita',
+          'come si legge oggi',
+        ],
+        caption: 'Crescita del PIL reale USA, primo trimestre 2008, annualizzata. Fonte: US Bureau of Economic Analysis tramite ALFRED, dominio pubblico.',
+      },
+      record: {
+        eyebrow: 'Cosa porta con sé ogni insight',
+        heading: 'Un’affermazione dell’AI che potete verificare.',
+        lead: 'Ogni insight indica le versioni dei dati che ha letto e i loro checksum, il modello che l’ha scritto e l’esito di ogni controllo. Un evento di governance conserva lo stesso registro, come per ogni strumento DOME.',
+        caption: 'Il registro di un insight reale, la revisione del PIL USA pubblicata a novembre 2026. Checksum abbreviati.',
+      },
+      limits: {
+        eyebrow: 'Da sapere',
+        heading: 'Cosa non fa.',
+        items: [
+          {
+            title: 'Nessun consiglio',
+            body: 'Gli insight descrivono i dati. Non sono consulenza finanziaria o di investimento, e un andamento non viene mai presentato come una causa.',
+          },
+          {
+            title: 'Solo dati ripubblicabili',
+            body: 'I valori vengono da fonti la cui licenza lo consente, citate come ciascuna chiede. Le fonti del FMI compaiono solo come conteggi finché il FMI non acconsente.',
+          },
+          {
+            title: 'Nessun download, nessuna API',
+            body: 'L’archivio resta privato. La dashboard mostra grafici e insight; non distribuisce i dataset.',
+          },
+        ],
+      },
+      closing: {
+        heading: 'Scopri cosa si è mosso questa settimana.',
+        body: 'Libera e gratuita, senza accesso.',
+        note: 'La dashboard è in inglese per ora; le altre lingue del sito seguiranno.',
+      },
     },
     home: {
       hero: {
@@ -389,6 +457,13 @@ export const it: Messages = {
         heading: 'Governance Dashboard',
         lead: 'Un solo audit trail su tutti gli strumenti: ogni evento, indice di confidenza e decisione umana in un unico punto, con report PDF per l’audit interno.',
         openDashboard: 'Apri la dashboard',
+        details: 'Come funziona',
+      },
+      openData: {
+        eyebrow: 'Open Data',
+        heading: 'Cosa si è mosso nei dati pubblici, verificato cifra per cifra.',
+        lead: 'Una dashboard pubblica accanto agli strumenti: l’AI analizza decine di migliaia di serie di banche centrali e organismi internazionali, racconta le poche che si sono mosse, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
+        open: 'Apri la dashboard',
         details: 'Come funziona',
       },
       standards: {
