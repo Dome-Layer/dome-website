@@ -168,6 +168,27 @@ describe('worker', () => {
     expect(await (await get('https://domelayer.com/it/nulla', {}, unpublished)).text()).toBe('asset:/404')
   })
 
+  it('never lets a missing bundle file be cached', async () => {
+    // During a deploy a new /assets file can 404 for a few seconds. The /assets rule says immutable
+    // for a year, which must not reach that 404, or browsers keep the error.
+    const ASSETS = {
+      fetch: vi.fn(async (input: Request | string) => {
+        const { pathname } = new URL(typeof input === 'string' ? input : input.url)
+        return pathname === '/404'
+          ? new Response(`asset:${pathname}`, { status: 200, headers: { 'Content-Type': 'text/html' } })
+          : new Response(null, { status: 404 })
+      }),
+    }
+    const env = makeEnv({ ASSETS } as unknown as Partial<Env>)
+    const missing = await get('https://domelayer.com/assets/entry.client-abc123.js', {}, env)
+    expect(missing.status).toBe(404)
+    expect(missing.headers.get('cache-control')).toBe('no-store')
+    const page = await get('https://domelayer.com/nope', { 'accept-language': 'en' }, env)
+    expect(page.headers.get('cache-control')).toBe('no-store')
+    const noPage = makeEnv({ ASSETS: { fetch: vi.fn(async () => new Response(null, { status: 404 })) } } as unknown as Partial<Env>)
+    expect((await get('https://domelayer.com/assets/x.css', {}, noPage)).headers.get('cache-control')).toBe('no-store')
+  })
+
   it('answers under /nl and /de with their own 404 only while they are published', async () => {
     // Production: the Dutch and German pages and 404s are not in the build, so /nl and /de are unknown.
     const production = new Set(['/404', '/it/404'])

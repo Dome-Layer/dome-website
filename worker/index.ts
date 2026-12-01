@@ -42,6 +42,12 @@ function withSiteHeaders(response: Response, url: URL, env: Env): Response {
   for (const [key, value] of Object.entries(headersFor(headerRules, url))) {
     result.headers.set(key, value);
   }
+  // An error must never be cached. The rule for /assets/* marks responses immutable for a year, and
+  // a file that 404s for a few seconds while a deploy propagates would otherwise stay broken in every
+  // browser that asked for it then (2026-12-01: the home page lost its scripts and styles that way).
+  if (result.status >= 400) {
+    result.headers.set('Cache-Control', 'no-store');
+  }
   // site.config.json's noindex rule names the staging host; these cover the other Cloudflare hosts.
   if (env.DOME_NOINDEX === 'true' || url.host.endsWith('.workers.dev')) {
     result.headers.set('X-Robots-Tag', 'noindex');
