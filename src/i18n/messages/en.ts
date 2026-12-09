@@ -719,7 +719,7 @@ openData: {
     },
     privacy: {
       back: '← Back to domelayer.com',
-      updated: 'Last updated: November 2026',
+      updated: 'Last updated: December 2026',
       title: 'Privacy policy',
       appliesTo:
         'Applies to: domelayer.com and all subdomains (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -744,7 +744,7 @@ openData: {
           heading: 'What data we collect and why',
           blocks: [
             { h3: 'Website visitors (no account required)' },
-            { p: 'When you visit domelayer.com, we do not place analytics cookies or third-party tracking scripts; we count visits in aggregate, without cookies (below). Two functional cookies may be set: `dome-theme` remembers your light or dark theme preference and `dome_locale` remembers the language you chose. Neither contains personal data or is used for tracking. The full list, including what your browser stores, is in our [cookie policy](cookies).' },
+            { p: 'When you visit domelayer.com, we do not place analytics cookies or third-party tracking scripts; we count visits in aggregate, without cookies (below). Three functional cookies may be set: `dome-theme` remembers your light or dark theme preference, `dome_locale` remembers the language you chose and `dome-lang` carries that choice to the Dome tools. None of them contains personal data or is used for tracking. The full list, including what your browser stores, is in our [cookie policy](cookies).' },
             { basis: 'Legal basis: Legitimate interest (Art. 6(1)(f) GDPR), for storing a display preference you chose.' },
             { p: 'Like any website, our hosting providers keep standard server logs, which include your IP address, for security and to keep the service running. If a page fails, our error monitoring receives a technical report (for example the browser type and the page address). Error reports do not include your name or email address.' },
             { basis: 'Legal basis: Legitimate interest (Art. 6(1)(f)), for the security and reliability of the website.' },
@@ -895,7 +895,7 @@ openData: {
     },
     cookies: {
       back: '← Back to domelayer.com',
-      updated: 'Last updated: November 2026',
+      updated: 'Last updated: December 2026',
       title: 'Cookie policy',
       appliesTo:
         'Applies to: domelayer.com and all subdomains (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -918,6 +918,7 @@ openData: {
                   ['`dome_auth_token`', 'Keeps you signed in on domelayer.com and in the Dome tools. Set when you sign in, for every domelayer.com subdomain.', 'Until your sign-in expires, at most 8 hours', 'Strictly necessary'],
                   ['`dome-theme`', 'Remembers whether you chose the light or the dark theme, on the site and in the tools. Set when you switch theme.', '1 year', 'Functional: a preference you set'],
                   ['`dome_locale`', 'Remembers your language. Set when you switch language, or once when we take a browser that prefers another of the site’s languages to that version. domelayer.com only.', '1 year', 'Functional: a preference you set'],
+                  ['`dome-lang`', 'Carries the language you chose to the Dome tools, so they open in it. Set when you switch language on this site or in a tool, for every domelayer.com subdomain.', '1 year', 'Functional: a preference you set'],
                 ],
               },
             },

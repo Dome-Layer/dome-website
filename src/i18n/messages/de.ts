@@ -732,7 +732,7 @@ openData: {
     },
     privacy: {
       back: '← Zurück zu domelayer.com',
-      updated: 'Zuletzt aktualisiert: November 2026',
+      updated: 'Zuletzt aktualisiert: Dezember 2026',
       title: 'Datenschutzerklärung',
       appliesTo:
         'Gilt für: domelayer.com und alle Subdomains (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -761,7 +761,7 @@ openData: {
           heading: 'Welche Daten wir erheben und warum',
           blocks: [
             { h3: 'Websitebesucher (kein Konto nötig)' },
-            { p: 'Wenn Sie domelayer.com besuchen, setzen wir keine Analyse-Cookies und keine Tracking-Skripte Dritter; Besuche zählen wir nur in Summe, ohne Cookies (siehe unten). Zwei funktionale Cookies können gesetzt werden: `dome-theme` merkt sich, ob Sie das helle oder dunkle Design gewählt haben, und `dome_locale` merkt sich die gewählte Sprache. Keines davon enthält personenbezogene Daten oder dient dem Tracking. Die vollständige Liste, einschließlich dessen, was Ihr Browser speichert, finden Sie in unserer [Cookie-Richtlinie](cookies).' },
+            { p: 'Wenn Sie domelayer.com besuchen, setzen wir keine Analyse-Cookies und keine Tracking-Skripte Dritter; Besuche zählen wir nur in Summe, ohne Cookies (siehe unten). Drei funktionale Cookies können gesetzt werden: `dome-theme` merkt sich, ob Sie das helle oder dunkle Design gewählt haben, `dome_locale` merkt sich die gewählte Sprache, und `dome-lang` überträgt diese Wahl in die Dome-Tools. Keines davon enthält personenbezogene Daten oder dient dem Tracking. Die vollständige Liste, einschließlich dessen, was Ihr Browser speichert, finden Sie in unserer [Cookie-Richtlinie](cookies).' },
             { basis: 'Rechtsgrundlage: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO), um eine von Ihnen gewählte Darstellungseinstellung zu speichern.' },
             { p: 'Wie bei jeder Website führen unsere Hosting-Anbieter übliche Serverprotokolle, die Ihre IP-Adresse enthalten, zur Sicherheit und für den Betrieb des Dienstes. Wenn eine Seite einen Fehler erzeugt, erhält unser Fehler-Monitoring einen technischen Bericht (zum Beispiel den Browsertyp und die Adresse der Seite). Fehlerberichte enthalten weder Ihren Namen noch Ihre E-Mail-Adresse.' },
             { basis: 'Rechtsgrundlage: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO), für die Sicherheit und Zuverlässigkeit der Website.' },
@@ -912,7 +912,7 @@ openData: {
     },
     cookies: {
       back: '← Zurück zu domelayer.com',
-      updated: 'Zuletzt aktualisiert: November 2026',
+      updated: 'Zuletzt aktualisiert: Dezember 2026',
       title: 'Cookie-Richtlinie',
       appliesTo:
         'Gilt für: domelayer.com und alle Subdomains (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -939,6 +939,7 @@ openData: {
                   ['`dome_auth_token`', 'Hält Sie auf domelayer.com und in den Tools von Dome angemeldet. Gesetzt bei der Anmeldung, für jede Subdomain von domelayer.com.', 'Bis Ihre Anmeldung abläuft, höchstens 8 Stunden', 'Unbedingt erforderlich'],
                   ['`dome-theme`', 'Merkt sich, ob Sie das helle oder das dunkle Design gewählt haben, auf der Website und in den Tools. Gesetzt, wenn Sie das Design wechseln.', '1 Jahr', 'Funktional: eine Einstellung, die Sie wählen'],
                   ['`dome_locale`', 'Merkt sich Ihre Sprache. Gesetzt, wenn Sie die Sprache wechseln, oder einmalig, wenn wir einen Browser, der eine andere Sprache der Website bevorzugt, zu dieser Fassung leiten. Nur domelayer.com.', '1 Jahr', 'Funktional: eine Einstellung, die Sie wählen'],
+                  ['`dome-lang`', 'Überträgt die gewählte Sprache in die Dome-Tools, damit sie in dieser Sprache öffnen. Gesetzt, wenn Sie auf dieser Website oder in einem Tool die Sprache wechseln, für alle Subdomains von domelayer.com.', '1 Jahr', 'Funktional: eine Einstellung, die Sie wählen'],
                 ],
               },
             },

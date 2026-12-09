@@ -11,6 +11,7 @@ const STORED_NAMES = [
   'dome_auth_token',
   'dome-theme',
   'dome_locale',
+  'dome-lang',
   'dome-cookie-notice-dismissed',
   'dome_pending_consent',
   'dome_consent_accepted',

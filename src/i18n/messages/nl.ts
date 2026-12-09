@@ -730,7 +730,7 @@ openData: {
     },
     privacy: {
       back: '← Terug naar domelayer.com',
-      updated: 'Laatst bijgewerkt: november 2026',
+      updated: 'Laatst bijgewerkt: december 2026',
       title: 'Privacybeleid',
       appliesTo:
         'Van toepassing op: domelayer.com en alle subdomeinen (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -759,7 +759,7 @@ openData: {
           heading: 'Welke gegevens we verzamelen en waarom',
           blocks: [
             { h3: 'Websitebezoekers (geen account nodig)' },
-            { p: 'Wanneer u domelayer.com bezoekt, plaatsen we geen analytische cookies of trackingscripts van derden; we tellen bezoeken alleen in totalen, zonder cookies (zie hieronder). Er kunnen twee functionele cookies worden geplaatst: `dome-theme` onthoudt of u het lichte of donkere thema kiest en `dome_locale` onthoudt de taal die u hebt gekozen. Geen van beide bevat persoonsgegevens of wordt gebruikt voor tracking. De volledige lijst, inclusief wat uw browser opslaat, staat in ons [cookiebeleid](cookies).' },
+            { p: 'Wanneer u domelayer.com bezoekt, plaatsen we geen analytische cookies of trackingscripts van derden; we tellen bezoeken alleen in totalen, zonder cookies (zie hieronder). Er kunnen drie functionele cookies worden geplaatst: `dome-theme` onthoudt of u het lichte of donkere thema kiest, `dome_locale` onthoudt de taal die u hebt gekozen en `dome-lang` neemt die keuze mee naar de Dome-tools. Geen ervan bevat persoonsgegevens of wordt gebruikt voor tracking. De volledige lijst, inclusief wat uw browser opslaat, staat in ons [cookiebeleid](cookies).' },
             { basis: 'Rechtsgrond: gerechtvaardigd belang (art. 6 lid 1 sub f AVG), voor het opslaan van een weergavevoorkeur die u hebt gekozen.' },
             { p: 'Zoals bij elke website houden onze hostingproviders standaard serverlogs bij, inclusief uw IP-adres, voor de beveiliging en om de dienst draaiende te houden. Als een pagina een fout geeft, ontvangt onze foutmonitoring een technisch rapport (bijvoorbeeld het browsertype en het adres van de pagina). Foutrapporten bevatten niet uw naam of e-mailadres.' },
             { basis: 'Rechtsgrond: gerechtvaardigd belang (art. 6 lid 1 sub f AVG), voor de beveiliging en betrouwbaarheid van de website.' },
@@ -910,7 +910,7 @@ openData: {
     },
     cookies: {
       back: '← Terug naar domelayer.com',
-      updated: 'Laatst bijgewerkt: november 2026',
+      updated: 'Laatst bijgewerkt: december 2026',
       title: 'Cookiebeleid',
       appliesTo:
         'Van toepassing op: domelayer.com en alle subdomeinen (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -937,6 +937,7 @@ openData: {
                   ['`dome_auth_token`', 'Houdt u ingelogd op domelayer.com en in de tools van Dome. Geplaatst wanneer u inlogt, voor elk subdomein van domelayer.com.', 'Tot uw inlog verloopt, maximaal 8 uur', 'Strikt noodzakelijk'],
                   ['`dome-theme`', 'Onthoudt of u het lichte of het donkere thema hebt gekozen, op de site en in de tools. Geplaatst wanneer u van thema wisselt.', '1 jaar', 'Functioneel: een voorkeur die u instelt'],
                   ['`dome_locale`', 'Onthoudt uw taal. Geplaatst wanneer u van taal wisselt, of één keer wanneer we een browser die een andere taal van de site verkiest naar die versie brengen. Alleen domelayer.com.', '1 jaar', 'Functioneel: een voorkeur die u instelt'],
+                  ['`dome-lang`', 'Neemt de taal die u kiest mee naar de Dome-tools, zodat die in uw taal openen. Geplaatst wanneer u op deze site of in een tool van taal wisselt, voor alle subdomeinen van domelayer.com.', '1 jaar', 'Functioneel: een voorkeur die u instelt'],
                 ],
               },
             },
