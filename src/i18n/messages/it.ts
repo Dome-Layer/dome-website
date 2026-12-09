@@ -734,7 +734,7 @@ openData: {
     },
     privacy: {
       back: '← Torna a domelayer.com',
-      updated: 'Ultimo aggiornamento: novembre 2026',
+      updated: 'Ultimo aggiornamento: dicembre 2026',
       title: 'Informativa sulla privacy',
       appliesTo:
         'Si applica a: domelayer.com e a tutti i sottodomini (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -759,7 +759,7 @@ openData: {
           heading: 'Quali dati raccogliamo e perché',
           blocks: [
             { h3: 'Visitatori del sito (senza account)' },
-            { p: 'Quando visitate domelayer.com non impostiamo cookie analitici né script di tracciamento di terze parti; contiamo le visite in forma aggregata, senza cookie (vedi sotto). Possono essere impostati due cookie funzionali: `dome-theme` ricorda la vostra preferenza per il tema chiaro o scuro e `dome_locale` ricorda la lingua che avete scelto. Nessuno dei due contiene dati personali né viene usato per il tracciamento. L’elenco completo, compreso ciò che resta nella memoria del browser, è nella [cookie policy](cookies).' },
+            { p: 'Quando visitate domelayer.com non impostiamo cookie analitici né script di tracciamento di terze parti; contiamo le visite in forma aggregata, senza cookie (vedi sotto). Possono essere impostati tre cookie funzionali: `dome-theme` ricorda la vostra preferenza per il tema chiaro o scuro, `dome_locale` ricorda la lingua che avete scelto e `dome-lang` porta questa scelta negli strumenti Dome. Nessuno di essi contiene dati personali né viene usato per il tracciamento. L’elenco completo, compreso ciò che resta nella memoria del browser, è nella [cookie policy](cookies).' },
             { basis: 'Base giuridica: legittimo interesse (art. 6, par. 1, lett. f) GDPR), per memorizzare una preferenza di visualizzazione che avete scelto.' },
             { p: 'Come per qualsiasi sito web, i nostri fornitori di hosting conservano i normali log del server, che includono il vostro indirizzo IP, per motivi di sicurezza e per mantenere il servizio in funzione. Se una pagina non funziona, il nostro sistema di monitoraggio degli errori riceve un rapporto tecnico (ad esempio il tipo di browser e l’indirizzo della pagina). I rapporti di errore non includono il vostro nome né il vostro indirizzo email.' },
             { basis: 'Base giuridica: legittimo interesse (art. 6, par. 1, lett. f), per la sicurezza e l’affidabilità del sito.' },
@@ -910,7 +910,7 @@ openData: {
     },
     cookies: {
       back: '← Torna a domelayer.com',
-      updated: 'Ultimo aggiornamento: novembre 2026',
+      updated: 'Ultimo aggiornamento: dicembre 2026',
       title: 'Cookie policy',
       appliesTo:
         'Si applica a: domelayer.com e a tutti i sottodomini (analyzer.domelayer.com, llm-council.domelayer.com, document-intelligence.domelayer.com, data-intelligence.domelayer.com, governance.domelayer.com)',
@@ -933,6 +933,7 @@ openData: {
                   ['`dome_auth_token`', 'Mantiene l’accesso attivo su domelayer.com e negli strumenti Dome. Impostato al momento dell’accesso, per tutti i sottodomini di domelayer.com.', 'Fino alla scadenza dell’accesso, al massimo 8 ore', 'Strettamente necessario'],
                   ['`dome-theme`', 'Ricorda se avete scelto il tema chiaro o scuro, sul sito e negli strumenti. Impostato quando cambiate tema.', '1 anno', 'Funzionale: una preferenza vostra'],
                   ['`dome_locale`', 'Ricorda la lingua. Impostato quando cambiate lingua, oppure una sola volta quando portiamo un browser che preferisce un’altra lingua del sito alla versione in quella lingua. Solo su domelayer.com.', '1 anno', 'Funzionale: una preferenza vostra'],
+                  ['`dome-lang`', 'Porta la lingua che avete scelto negli strumenti Dome, che si aprono in quella lingua. Impostato quando cambiate lingua su questo sito o in uno strumento, per tutti i sottodomini di domelayer.com.', '1 anno', 'Funzionale: una preferenza vostra'],
                 ],
               },
             },

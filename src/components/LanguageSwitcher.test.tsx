@@ -34,6 +34,7 @@ describe('LanguageSwitcher with two published languages', () => {
     noFollow(link)
     fireEvent.click(link)
     expect(document.cookie).toContain('dome_locale=en')
+    expect(document.cookie).toContain('dome-lang=en')
   })
 
   it('never offers an unpublished language', () => {
@@ -79,6 +80,7 @@ describe('LanguageSwitcher with four published languages', () => {
     noFollow(deutsch)
     fireEvent.click(deutsch)
     expect(document.cookie).toContain('dome_locale=de')
+    expect(document.cookie).toContain('dome-lang=de')
   })
 
   it('closes on Escape and hands focus back to the button', () => {

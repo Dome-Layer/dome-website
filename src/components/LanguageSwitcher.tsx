@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type FocusEvent } from 'react'
 import { useLocation } from 'react-router'
-import { localeCookie } from '../i18n/cookie'
+import { localeCookie, toolLocaleCookie } from '../i18n/cookie'
 import { LOCALE_NAMES, type Locale } from '../i18n/locales'
 import { PUBLISHED_LOCALES } from '../i18n/published'
 import { localizedHref, routeIdFromPath } from '../i18n/routes'
@@ -13,9 +13,13 @@ interface LanguageSwitcherProps {
   published?: readonly Locale[]
 }
 
-/** Remembers a manual choice, which also stops the first-visit redirect from overriding it. */
+/**
+ * Remembers a manual choice, which also stops the first-visit redirect from overriding it, and
+ * carries it to the Dome tools (dome-lang), which then open in the same language.
+ */
 function choose(target: Locale) {
   document.cookie = localeCookie(target)
+  document.cookie = toolLocaleCookie(target, window.location.hostname)
   track('locale_switch', { to: target })
 }
 
@@ -24,7 +28,7 @@ const control =
 
 /**
  * Links the current page to its counterparts in the other published languages and remembers the
- * choice in the dome_locale cookie. Plain links on purpose: each target is a separate prerendered
+ * choice in the dome_locale cookie (and in dome-lang, for the tools). Plain links on purpose: each target is a separate prerendered
  * page and the cookie must be set first. Renders nothing while English is the only published
  * language, or on pages without a counterpart.
  *
