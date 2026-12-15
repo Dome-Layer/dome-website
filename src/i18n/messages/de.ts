@@ -14,7 +14,7 @@ export const de: Messages = {
     description:
       'DOME ist ein persönliches Projekt von Francesco Prodomo mit Sitz in Florenz: funktionierende KI-Tools, die zeigen, wie KI in regulierten Prozessen arbeiten und dabei kontrolliert, messbar und erklärbar bleiben kann. Jedes Tool hält seine Entscheidungen in einem gemeinsamen Audit-Trail fest.',
     llmsIntro:
-      'DOME ist eine Reihe von KI-Tools, die eine einzelne Person, Francesco Prodomo, als Projekt zu kontrollierter KI entwickelt und betreibt. Jedes Tool deckt eine Phase einer Methode ab (discover, orchestrate, model, execute): Prozessanalyse, ein Rat aus mehreren KI-Modellen, Dokumenten- und Datenanalyse sowie Agent Flow, ein kontrollierter Workflow von der Rechnung bis zur Freigabe. Jedes Tool hält seine Entscheidungen in einem gemeinsamen Audit-Trail fest, sichtbar im Governance Dashboard, und eine namentlich benannte Person gibt frei, wo die Richtlinie es verlangt. Fünf Tools lassen sich nach der Anmeldung kostenlos ausprobieren; Agent Flow läuft als private Demo. Der Code ist auf GitHub öffentlich. Francescos Beratung finden Sie auf francescoprodomo.com.',
+      'DOME ist eine Reihe von KI-Tools, die eine einzelne Person, Francesco Prodomo, als Projekt zu kontrollierter KI entwickelt und betreibt. Jedes Tool deckt eine Phase einer Methode ab (discover, orchestrate, model, execute): Prozessanalyse, ein Rat aus mehreren KI-Modellen, Dokumenten- und Datenanalyse sowie Agent Flow, ein kontrollierter Workflow von der Rechnung bis zur Freigabe. Jedes Tool hält seine Entscheidungen in einem gemeinsamen Audit-Trail fest, sichtbar im Governance Dashboard, und eine namentlich benannte Person gibt frei, wo die Richtlinie es verlangt. Fünf Tools lassen sich nach der Anmeldung kostenlos ausprobieren; Agent Flow läuft als private Demo. Jede Änderung an einem Tool besteht automatisierte Tests und Sicherheitsprüfungen, bevor sie live geht. Francescos Beratung finden Sie auf francescoprodomo.com.',
     llmsSections: { pages: 'Seiten', tools: 'Die Tools', legal: 'Rechtliches' },
     knowsAbout: ['KI-Governance', 'Kontrollierte KI-Workflows', 'Audit-Trails für KI', 'Freigabe durch einen Menschen', 'Document Intelligence', 'Prozessanalyse', 'KI-Prüfung mit mehreren Modellen', 'Designsysteme'],
   },
@@ -49,7 +49,7 @@ export const de: Messages = {
     project: 'Projekt',
     elsewhere: 'Außerdem',
     workWith: 'Mit Francesco arbeiten',
-    github: 'Code auf GitHub',
+    github: 'DOME auf GitHub',
     linkedin: 'Francesco auf LinkedIn',
     pec: 'PEC',
     privacy: 'Datenschutzerklärung',
@@ -471,7 +471,7 @@ openData: {
           { title: 'In der EU gehostet', body: 'Die Tools und ihre Daten laufen auf Infrastruktur in der Europäischen Union; Konten und gespeicherte Arbeit liegen in Frankfurt.' },
           { title: 'Lückenlos protokolliert', body: 'Jedes Tool hält fest, was es getan hat, wie sicher es war und wer das Ergebnis geprüft hat.' },
           { title: 'Mehr als ein KI-Anbieter', body: 'Claude von Anthropic übernimmt die KI-Arbeit in jedem Tool; LLM Council ergänzt OpenAI und Google, sodass sich drei Anbieter gegenseitig prüfen.' },
-          { title: 'Offener Code', body: 'Der Code jedes Tools ist auf GitHub öffentlich, mit seinen Tests und seiner CI.' },
+          { title: 'Vor jedem Release getestet', body: 'Jede Änderung an einem Tool muss automatisierte Tests und Sicherheitsprüfungen bestehen, bevor sie live geht.' },
         ],
       },
       closing: {
@@ -484,7 +484,7 @@ openData: {
       hero: {
         eyebrow: 'Über DOME',
         heading: 'Ein persönliches Projekt zu kontrollierter KI.',
-        lead: 'Ich baue DOME, um zu zeigen, dass KI in regulierten Prozessen arbeiten und kontrolliert bleiben kann: jede Entscheidung nachvollziehbar, jede Ausnahme bei einem Menschen und der Code öffentlich.',
+        lead: 'Ich baue DOME, um zu zeigen, dass KI in regulierten Prozessen arbeiten und kontrolliert bleiben kann: jede Entscheidung nachvollziehbar, jede Ausnahme bei einem Menschen und jede Änderung getestet, bevor sie live geht.',
       },
       why: {
         eyebrow: 'Das Projekt',
@@ -506,7 +506,7 @@ openData: {
         name: 'Francesco Prodomo',
         bio: 'Entwickelt und betreibt DOME: die Tools, das Designsystem und die Website. Zehn Jahre Erfahrung in Produktdesign für Unternehmenssoftware und Einkaufssysteme.',
         workWith: 'Mit mir arbeiten: francescoprodomo.com',
-        github: 'Der Code auf GitHub',
+        github: 'DOME auf GitHub',
         linkedin: 'LinkedIn',
       },
       closing: {
@@ -526,7 +526,7 @@ openData: {
         pec: 'Zertifizierte E-Mail (PEC)',
         location: 'Standort',
         locationValue: 'Florenz, Italien',
-        code: 'Code und Issues',
+        code: 'Auch auf',
         legal: 'Francesco Prodomo · USt-IdNr. IT07242670482',
       },
       hire: {

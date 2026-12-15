@@ -6,7 +6,7 @@ Built with **React 19, React Router 7 (static prerender) and TypeScript**, serve
 
 ## Repository status
 
-Source is published for transparency. All rights reserved, see [LICENSE](LICENSE). You are welcome to read the code; you may not copy, reuse, or redistribute it without written permission.
+All rights reserved, see [LICENSE](LICENSE). You may not copy, reuse, or redistribute the code without written permission.
 
 ## Running locally
 

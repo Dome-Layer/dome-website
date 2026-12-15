@@ -5,7 +5,7 @@ export const en: Messages = {
     description:
       'DOME is a personal project by Francesco Prodomo, based in Florence: working AI tools that show how AI can run inside regulated processes and stay governed, measurable and explainable. Every tool records its decisions in one audit trail.',
     llmsIntro:
-      'DOME is a set of AI tools built and run by one person, Francesco Prodomo, as a project on governed AI. Each tool covers one phase of a method (discover, orchestrate, model, execute): process analysis, a multi-model council, document and data intelligence, and Agent Flow, a governed invoice-to-approval workflow. Every tool records its decisions in one audit trail, shown in the Governance Dashboard, and a named person signs off where a policy requires it. Five tools are free to try after signing in; Agent Flow runs as a private demo. The code is public on GitHub. Francesco\'s consulting work is on francescoprodomo.com.',
+      'DOME is a set of AI tools built and run by one person, Francesco Prodomo, as a project on governed AI. Each tool covers one phase of a method (discover, orchestrate, model, execute): process analysis, a multi-model council, document and data intelligence, and Agent Flow, a governed invoice-to-approval workflow. Every tool records its decisions in one audit trail, shown in the Governance Dashboard, and a named person signs off where a policy requires it. Five tools are free to try after signing in; Agent Flow runs as a private demo. Every change to a tool passes automated tests and security checks before it goes live. Francesco\'s consulting work is on francescoprodomo.com.',
     llmsSections: { pages: 'Pages', tools: 'The tools', legal: 'Legal' },
     knowsAbout: ['AI governance', 'Governed AI workflows', 'Audit trails for AI', 'Human-in-the-loop approval', 'Document intelligence', 'Process analysis', 'Multi-model AI review', 'Design systems'],
   },
@@ -35,7 +35,7 @@ export const en: Messages = {
     project: 'Project',
     elsewhere: 'Elsewhere',
     workWith: 'Work with Francesco',
-    github: 'Code on GitHub',
+    github: 'DOME on GitHub',
     linkedin: 'Francesco on LinkedIn',
     pec: 'PEC',
     privacy: 'Privacy policy',
@@ -458,7 +458,7 @@ openData: {
           { title: 'Hosted in the EU', body: 'The tools and their data run on infrastructure in the European Union; accounts and saved work sit in Frankfurt.' },
           { title: 'Logged by design', body: 'Every tool records what it did, how confident it was and who reviewed the result.' },
           { title: 'More than one AI provider', body: 'Claude, from Anthropic, does the AI work in every tool; LLM Council adds OpenAI and Google, so three providers check each other.' },
-          { title: 'Code in the open', body: 'The code for every tool is public on GitHub, with its tests and its CI.' },
+          { title: 'Tested before every release', body: 'Every change to a tool has to pass automated tests and security checks before it goes live.' },
         ],
       },
       closing: {
@@ -471,7 +471,7 @@ openData: {
       hero: {
         eyebrow: 'About DOME',
         heading: 'A personal project on governed AI.',
-        lead: 'I build DOME to show that AI can work inside regulated processes and stay governed: every decision traceable, every exception with a person, and the code in public.',
+        lead: 'I build DOME to show that AI can work inside regulated processes and stay governed: every decision traceable, every exception with a person, and every change tested before it goes live.',
       },
       why: {
         eyebrow: 'The project',
@@ -493,7 +493,7 @@ openData: {
         name: 'Francesco Prodomo',
         bio: 'Builds and runs DOME: the tools, the design system and the site. Ten years in enterprise product design and procurement systems.',
         workWith: 'Work with me on francescoprodomo.com',
-        github: 'The code on GitHub',
+        github: 'DOME on GitHub',
         linkedin: 'LinkedIn',
       },
       closing: {
@@ -513,7 +513,7 @@ openData: {
         pec: 'Certified email (PEC)',
         location: 'Based in',
         locationValue: 'Florence, Italy',
-        code: 'Code and issues',
+        code: 'Also on',
         legal: 'Francesco Prodomo · P.IVA 07242670482',
       },
       hire: {
