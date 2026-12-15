@@ -12,7 +12,7 @@ export const it: Messages = {
     description:
       'DOME è un progetto personale di Francesco Prodomo, con base a Firenze: strumenti AI funzionanti che mostrano come l’AI può lavorare dentro processi regolamentati restando governata, misurabile e spiegabile. Ogni strumento registra le proprie decisioni in un unico audit trail.',
     llmsIntro:
-      'DOME è un insieme di strumenti AI costruiti e gestiti da una sola persona, Francesco Prodomo, come progetto sull’AI governata. Ogni strumento copre una fase di un metodo (discover, orchestrate, model, execute): analisi dei processi, un consiglio multi-modello, document e data intelligence, e Agent Flow, un flusso governato dalla fattura all’approvazione. Ogni strumento registra le proprie decisioni in un unico audit trail, visibile nella Governance Dashboard, e una persona nominata firma dove la policy lo richiede. Cinque strumenti si provano gratis dopo l’accesso; Agent Flow è una demo privata. Il codice è pubblico su GitHub. Il lavoro di consulenza di Francesco è su francescoprodomo.com.',
+      'DOME è un insieme di strumenti AI costruiti e gestiti da una sola persona, Francesco Prodomo, come progetto sull’AI governata. Ogni strumento copre una fase di un metodo (discover, orchestrate, model, execute): analisi dei processi, un consiglio multi-modello, document e data intelligence, e Agent Flow, un flusso governato dalla fattura all’approvazione. Ogni strumento registra le proprie decisioni in un unico audit trail, visibile nella Governance Dashboard, e una persona nominata firma dove la policy lo richiede. Cinque strumenti si provano gratis dopo l’accesso; Agent Flow è una demo privata. Ogni modifica a uno strumento supera test automatici e controlli di sicurezza prima di andare online. Il lavoro di consulenza di Francesco è su francescoprodomo.com.',
     llmsSections: { pages: 'Pagine', tools: 'Gli strumenti', legal: 'Note legali' },
     knowsAbout: ['Governance dell’AI', 'Flussi AI governati', 'Audit trail per l’AI', 'Approvazione con una persona nel ciclo', 'Document intelligence', 'Analisi dei processi', 'Revisione AI multi-modello', 'Design system'],
   },
@@ -47,7 +47,7 @@ export const it: Messages = {
     project: 'Progetto',
     elsewhere: 'Altrove',
     workWith: 'Lavora con Francesco',
-    github: 'Codice su GitHub',
+    github: 'DOME su GitHub',
     linkedin: 'Francesco su LinkedIn',
     pec: 'PEC',
     privacy: 'Informativa sulla privacy',
@@ -473,7 +473,7 @@ openData: {
           { title: 'Ospitati nell’UE', body: 'Gli strumenti e i loro dati girano su infrastruttura nell’Unione europea; account e lavori salvati stanno a Francoforte.' },
           { title: 'Tracciati per costruzione', body: 'Ogni strumento registra che cosa ha fatto, quanto era sicuro e chi ha rivisto il risultato.' },
           { title: 'Più di un fornitore AI', body: 'Claude, di Anthropic, fa il lavoro AI in ogni strumento; LLM Council aggiunge OpenAI e Google, così tre fornitori si controllano a vicenda.' },
-          { title: 'Codice in chiaro', body: 'Il codice di ogni strumento è pubblico su GitHub, con i suoi test e la sua CI.' },
+          { title: 'Testati prima di ogni rilascio', body: 'Ogni modifica a uno strumento deve superare test automatici e controlli di sicurezza prima di andare online.' },
         ],
       },
       closing: {
@@ -486,7 +486,7 @@ openData: {
       hero: {
         eyebrow: 'Il progetto DOME',
         heading: 'Un progetto personale sull’AI governata.',
-        lead: 'Costruisco DOME per mostrare che l’AI può lavorare dentro processi regolamentati e restare governata: ogni decisione tracciabile, ogni eccezione affidata a una persona, e il codice pubblico.',
+        lead: 'Costruisco DOME per mostrare che l’AI può lavorare dentro processi regolamentati e restare governata: ogni decisione tracciabile, ogni eccezione affidata a una persona e ogni modifica testata prima di andare online.',
       },
       why: {
         eyebrow: 'Il progetto',
@@ -508,7 +508,7 @@ openData: {
         name: 'Francesco Prodomo',
         bio: 'Costruisce e gestisce DOME: gli strumenti, il design system e il sito. Dieci anni di product design enterprise e sistemi di procurement.',
         workWith: 'Lavora con me su francescoprodomo.com',
-        github: 'Il codice su GitHub',
+        github: 'DOME su GitHub',
         linkedin: 'LinkedIn',
       },
       closing: {
@@ -528,7 +528,7 @@ openData: {
         pec: 'Posta certificata (PEC)',
         location: 'Base',
         locationValue: 'Firenze, Italia',
-        code: 'Codice e segnalazioni',
+        code: 'Anche su',
         legal: 'Francesco Prodomo · P.IVA 07242670482',
       },
       hire: {

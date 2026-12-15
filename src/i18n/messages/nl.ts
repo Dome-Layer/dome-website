@@ -12,7 +12,7 @@ export const nl: Messages = {
     description:
       'DOME is een persoonlijk project van Francesco Prodomo, gevestigd in Florence: werkende AI-tools die laten zien hoe AI binnen gereguleerde processen kan werken en daarbij controleerbaar, meetbaar en uitlegbaar blijft. Elke tool legt zijn beslissingen vast in één audittrail.',
     llmsIntro:
-      'DOME is een set AI-tools die één persoon, Francesco Prodomo, bouwt en beheert als project over AI met governance. Elke tool dekt één fase van een methode (discover, orchestrate, model, execute): procesanalyse, een raad van meerdere AI-modellen, document- en data-intelligence, en Agent Flow, een gecontroleerde workflow van factuur tot goedkeuring. Elke tool legt zijn beslissingen vast in één audittrail, zichtbaar in het Governance Dashboard, en een medewerker op naam keurt goed waar het beleid dat eist. Vijf tools zijn na het inloggen gratis te proberen; Agent Flow draait als besloten demo. De code staat openbaar op GitHub. Het advieswerk van Francesco staat op francescoprodomo.com.',
+      'DOME is een set AI-tools die één persoon, Francesco Prodomo, bouwt en beheert als project over AI met governance. Elke tool dekt één fase van een methode (discover, orchestrate, model, execute): procesanalyse, een raad van meerdere AI-modellen, document- en data-intelligence, en Agent Flow, een gecontroleerde workflow van factuur tot goedkeuring. Elke tool legt zijn beslissingen vast in één audittrail, zichtbaar in het Governance Dashboard, en een medewerker op naam keurt goed waar het beleid dat eist. Vijf tools zijn na het inloggen gratis te proberen; Agent Flow draait als besloten demo. Elke wijziging aan een tool doorstaat geautomatiseerde tests en beveiligingscontroles voordat die live gaat. Het advieswerk van Francesco staat op francescoprodomo.com.',
     llmsSections: { pages: 'Pagina’s', tools: 'De tools', legal: 'Juridisch' },
     knowsAbout: ['AI-governance', 'Gecontroleerde AI-workflows', 'Audittrails voor AI', 'Goedkeuring door een mens', 'Document intelligence', 'Procesanalyse', 'AI-review met meerdere modellen', 'Designsystemen'],
   },
@@ -47,7 +47,7 @@ export const nl: Messages = {
     project: 'Project',
     elsewhere: 'Elders',
     workWith: 'Werken met Francesco',
-    github: 'Code op GitHub',
+    github: 'DOME op GitHub',
     linkedin: 'Francesco op LinkedIn',
     pec: 'PEC',
     privacy: 'Privacybeleid',
@@ -469,7 +469,7 @@ openData: {
           { title: 'Gehost in de EU', body: 'De tools en hun gegevens draaien op infrastructuur binnen de Europese Unie; accounts en opgeslagen werk staan in Frankfurt.' },
           { title: 'Alles wordt vastgelegd', body: 'Elke tool legt vast wat hij deed, hoe zeker hij was en wie het resultaat heeft beoordeeld.' },
           { title: 'Meer dan één AI-leverancier', body: 'Claude, van Anthropic, doet het AI-werk in elke tool; LLM Council voegt OpenAI en Google toe, zodat drie leveranciers elkaar controleren.' },
-          { title: 'Openbare code', body: 'De code van elke tool staat openbaar op GitHub, met de tests en de CI.' },
+          { title: 'Getest vóór elke release', body: 'Elke wijziging aan een tool moet geautomatiseerde tests en beveiligingscontroles doorstaan voordat die live gaat.' },
         ],
       },
       closing: {
@@ -482,7 +482,7 @@ openData: {
       hero: {
         eyebrow: 'Over DOME',
         heading: 'Een persoonlijk project over AI met governance.',
-        lead: 'Ik bouw DOME om te laten zien dat AI binnen gereguleerde processen kan werken en controleerbaar blijft: elke beslissing herleidbaar, elke uitzondering bij een mens, en de code openbaar.',
+        lead: 'Ik bouw DOME om te laten zien dat AI binnen gereguleerde processen kan werken en controleerbaar blijft: elke beslissing herleidbaar, elke uitzondering bij een mens, en elke wijziging getest voordat die live gaat.',
       },
       why: {
         eyebrow: 'Het project',
@@ -504,7 +504,7 @@ openData: {
         name: 'Francesco Prodomo',
         bio: 'Bouwt en beheert DOME: de tools, het designsysteem en de site. Tien jaar ervaring in productontwerp voor enterprise-software en inkoopsystemen.',
         workWith: 'Werk met mij via francescoprodomo.com',
-        github: 'De code op GitHub',
+        github: 'DOME op GitHub',
         linkedin: 'LinkedIn',
       },
       closing: {
@@ -524,7 +524,7 @@ openData: {
         pec: 'Gecertificeerde e-mail (PEC)',
         location: 'Gevestigd in',
         locationValue: 'Florence, Italië',
-        code: 'Code en issues',
+        code: 'Ook op',
         legal: 'Francesco Prodomo · btw-nummer IT07242670482',
       },
       hire: {
