@@ -93,7 +93,7 @@ export const nl: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: wat er bewoog in openbare data, gecontroleerd | DOME',
-      description: 'AI leest tienduizenden openbare reeksen van centrale banken, Wereldbank en VN, beschrijft wat er bewoog, en code controleert elk gepubliceerd cijfer.',
+      description: 'Code volgt valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers, AI beschrijft wat er bewoog, en code controleert elk gepubliceerd cijfer.',
       ogDescription: 'Wat er bewoog in de openbare data van de wereld, beschreven door AI en cijfer voor cijfer gecontroleerd door code.',
       imageAlt: 'De DOME-tools',
     },
@@ -258,7 +258,7 @@ openData: {
       steps: [
         { title: 'Er komt een factuur binnen', body: 'Een zelf gehoste workflow pakt de factuur op en start een run die haar van begin tot eind volgt.' },
         { title: 'Uitgelezen en getoetst aan het beleid', body: 'Document Intelligence leest de factuur; een regelengine bepaalt de goedkeuringsroute op basis van bedrag, categorie, leverancier en inkooporder.' },
-        { title: 'Eerst een advies, dan beslist een mens', body: 'Onduidelijke facturen en facturen met een hoog bedrag krijgen een beslisnotitie van meerdere AI-modellen. Daarna tekent een goedkeurder op naam af.' },
+        { title: 'Eerst een advies, dan beslist een mens', body: 'Buitenlandse facturen, hoge facturen van nieuwe leveranciers en onduidelijke facturen krijgen een beslisnotitie van meerdere AI-modellen. Daarna tekent een goedkeurder op naam af.' },
         { title: 'Eén dossier, stap voor stap te reconstrueren', body: 'Elke stap komt als één tijdlijn in het Governance Dashboard terecht.' },
       ],
     },
@@ -268,7 +268,7 @@ openData: {
       phase: 'Data · Inzicht',
       badge: 'Live · gratis, zonder inloggen',
       tagline: 'Zie wat er bewoog in de openbare data van de wereld, voordat iemand erover schrijft.',
-      lead: 'Een collector leest centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. AI scant elke reeks in de opslag op wat een mens zou missen, schrijft het op, en code controleert elk cijfer voordat het wordt gepubliceerd.',
+      lead: 'Een collector verzamelt data van centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. Code volgt valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers en zoekt wat een mens zou missen, AI schrijft het op, en code controleert elk cijfer voordat het wordt gepubliceerd.',
       open: 'Open het dashboard',
       howLink: 'Zo ontstaat een inzicht',
       shot: {
@@ -280,12 +280,12 @@ openData: {
         heading: 'Tienduizenden reeksen. Niemand leest ze allemaal.',
         paragraphs: [
           'Openbare data is gratis en enorm, en dat is precies het probleem: de beweging die ertoe doet zit in één valuta van tientallen, één grondstof van vele, één herziening van honderden. Mensen kijken naar de paar reeksen die ze al volgen.',
-          'Open Data leest alles, elke keer dat het verandert, en laat alleen zien wat een blik waard is, met het bewijs erbij.',
+          'Open Data verzamelt ze volgens een vast schema, kijkt wat er bewoog in de reeksen die het volgt, en laat alleen zien wat een blik waard is, met het bewijs erbij.',
         ],
         outcomes: [
           {
             title: 'Het vindt wat er bewoog',
-            body: 'Records, breuken, uitschieters en herzieningen, in elke reeks in de opslag, telkens als een bron publiceert.',
+            body: 'Records, breuken, uitschieters en herzieningen in valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers, telkens als de data wordt verzameld.',
           },
           {
             title: 'Het laat zijn werk zien',
@@ -318,8 +318,8 @@ openData: {
             who: 'Collector',
           },
           {
-            title: 'Alles scannen',
-            body: 'Elke reeks wordt vergeleken met haar eigen verleden en haar buren: grootste bewegingen, breuken, records, herzieningen tussen versies.',
+            title: 'Zoeken wat er bewoog',
+            body: 'Valuta’s en grondstofprijzen worden vergeleken met hun eigen verleden en hun buren, belangrijke Amerikaanse cijfers met hun eerdere versies: grootste bewegingen, breuken, records, herzieningen.',
             who: 'Code',
           },
           {
@@ -385,7 +385,7 @@ openData: {
       hero: {
         eyebrow: 'AI met governance, in de praktijk',
         heading: 'Werkende AI-tools die u kunt controleren.',
-        lead: 'DOME laat met werkende tools zien hoe AI binnen gereguleerde processen kan draaien en daarbij controleerbaar, meetbaar en uitlegbaar blijft.',
+        lead: 'DOME laat met werkende tools zien hoe AI een deel van het werk kan doen, terwijl code, regels of een medewerker op naam de rest in de hand houden.',
         note: 'Gratis te proberen. Log in met een magic link, Google of GitHub.',
         scrollCue: 'Scroll',
       },
@@ -411,8 +411,8 @@ openData: {
       },
       run: {
         eyebrow: 'Bekijk de doorloop',
-        heading: 'Een factuur van inbox tot goedkeuring, alles vastgelegd.',
-        lead: 'Agent Flow koppelt de tools tot één gecontroleerde workflow. Elke run volgt een echte factuur van binnenkomst tot de medewerker op naam die haar goedkeurt.',
+        heading: 'Een factuur van binnenkomst tot goedkeuring, alles vastgelegd.',
+        lead: 'Agent Flow koppelt de tools tot één gecontroleerde workflow. Elke run volgt een factuur van binnenkomst tot de beslissing, genomen door een medewerker op naam waar het beleid dat vraagt.',
         cta: 'Zo werkt Agent Flow',
       },
       closing: {
@@ -458,7 +458,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Wat er bewoog in openbare data, cijfer voor cijfer gecontroleerd.',
-        lead: 'Een openbaar dashboard naast de tools: AI scant tienduizenden reeksen van centrale banken en internationale instellingen, beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
+        lead: 'Een openbaar dashboard naast de tools: code volgt valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers, AI beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
         open: 'Open het dashboard',
         details: 'Zo werkt het',
       },
@@ -482,7 +482,7 @@ openData: {
       hero: {
         eyebrow: 'Over DOME',
         heading: 'Een persoonlijk project over AI met governance.',
-        lead: 'Ik bouw DOME om te laten zien dat AI binnen gereguleerde processen kan werken en controleerbaar blijft: elke beslissing herleidbaar, elke uitzondering bij een mens, en elke wijziging getest voordat die live gaat.',
+        lead: 'Ik bouw DOME om te laten zien dat AI binnen gereguleerde processen kan werken en controleerbaar blijft: elke beslissing herleidbaar, een medewerker op naam waar het beleid dat vraagt, en elke wijziging getest voordat die live gaat.',
       },
       why: {
         eyebrow: 'Het project',
@@ -687,7 +687,7 @@ openData: {
           ],
           outcomes: [
             { title: 'Elke beslissing herleidbaar', body: 'Tot de invoer, de toegepaste regels, de beoordelingen van de modellen en de persoon die goedkeurde.' },
-            { title: 'Een mens bij elke uitzondering', body: 'Het beleid bepaalt welke facturen een mens nodig hebben, en de workflow stopt daar, zo ontworpen.' },
+            { title: 'Een mens waar het beleid dat vraagt', body: 'Het beleid bepaalt welke facturen een mens nodig hebben, en de workflow stopt daar, zo ontworpen. Een factuur uit een land met een hoog risico wordt direct afgewezen.' },
             { title: 'Eén spoor, geen vijf logboeken', body: 'Eén workflow-id verbindt de extractie, de regels, de council en de goedkeuring.' },
           ],
         },
@@ -696,11 +696,11 @@ openData: {
           heading: 'Vijf fasen, één workflow-id.',
           lead: 'Elke factuur krijgt bij binnenkomst één id, en elke tool die haar raakt schrijft in hetzelfde dossier.',
           stages: [
-            { tool: 'Binnenkomst', title: 'Er komt een factuur binnen', body: 'Een leverancier mailt haar naar de crediteureninbox, of ze wordt via een formulier geüpload. Een zelf gehoste workflow pakt haar op en start een gecontroleerde run.' },
+            { tool: 'Binnenkomst', title: 'Er komt een factuur binnen', body: 'Ze wordt via een formulier geüpload. Een zelf gehoste workflow pakt haar op en start een gecontroleerde run.' },
             { tool: 'Document Intelligence', title: 'Uitgelezen en gescoord', body: 'Elk veld komt terug met een betrouwbaarheidsscore; de extractie doet dezelfde 16 governancecontroles als de losse tool.' },
             { tool: 'Regelengine', title: 'Getoetst aan het beleid', body: 'Bedragklasse, categorie, land en btw, goedgekeurde leveranciers, match met de inkooporder, valuta en dubbele facturen bepalen de goedkeuringsroute.' },
-            { tool: 'LLM Council', title: 'Een advies over de uitzonderingen', body: 'Onduidelijke facturen en facturen met een hoog bedrag krijgen een beslisnotitie van meerdere modellen, met waar ze het eens zijn en waar niet.' },
-            { tool: 'Goedkeurder op naam', title: 'Een mens tekent', body: 'De goedkeurder met de rol die het beleid vraagt, keurt goed of af, met een notitie. Facturen met weinig risico worden volgens beleid automatisch goedgekeurd.' },
+            { tool: 'LLM Council', title: 'Een advies over de uitzonderingen', body: 'Buitenlandse facturen, hoge facturen van nieuwe leveranciers en onduidelijke facturen krijgen een beslisnotitie van meerdere modellen, met waar ze het eens zijn en waar niet.' },
+            { tool: 'Goedkeurder op naam', title: 'Een mens tekent', body: 'Een goedkeurder op naam ziet welke rol het beleid vraagt en keurt dan goed of af, met een notitie. Facturen met weinig risico worden volgens beleid automatisch goedgekeurd.' },
           ],
           recorded: 'Schermen van een echte run op 25 november 2026: een verzonnen factuur door de echte tools, elke waarde zoals de run die vastlegde.',
           tablist: 'Stappen van de run',

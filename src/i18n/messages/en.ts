@@ -81,7 +81,7 @@ export const en: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: what moved in public data, checked | DOME',
-      description: 'AI reads tens of thousands of public data series from central banks, the World Bank and the UN, writes up what moved, and code checks every figure it publishes.',
+      description: 'Code watches currencies, commodity prices and key US figures for what moved, AI writes it up, and code checks every figure before it is published.',
       ogDescription: 'What moved in the world\'s public data, written up by AI and checked figure by figure by code.',
       imageAlt: 'The DOME tools',
     },
@@ -248,7 +248,7 @@ openData: {
       steps: [
         { title: 'An invoice arrives', body: 'A self-hosted workflow picks it up and opens a governed run that follows it from start to finish.' },
         { title: 'Extracted and checked against policy', body: 'Document Intelligence reads the invoice; a rules engine decides the approval path from amount, category, supplier and purchase order.' },
-        { title: 'A council brief, then a person decides', body: 'Ambiguous or high-value invoices get a multi-model brief, and a named approver signs off.' },
+        { title: 'A council brief, then a person decides', body: 'Cross-border invoices, large ones from new suppliers and unclear ones get a multi-model brief, and a named approver signs off.' },
         { title: 'One record you can reconstruct', body: 'Every step lands in the Governance Dashboard as a single timeline.' },
       ],
     },
@@ -258,7 +258,7 @@ openData: {
       phase: 'Data · Insight',
       badge: 'Live · free, no sign-in',
       tagline: 'See what moved in the world\'s public data, before anyone writes about it.',
-      lead: 'A collector reads central banks, the World Bank, the UN and others on a schedule. AI scans every series in the store for what a person would miss, writes it up, and code checks every figure before it is published.',
+      lead: 'A collector gathers data from central banks, the World Bank, the UN and others on a schedule. Code watches currencies, commodity prices and key US figures for what a person would miss, AI writes it up, and code checks every figure before it is published.',
       open: 'Open the dashboard',
       howLink: 'How an insight is made',
       shot: {
@@ -270,12 +270,12 @@ openData: {
         heading: 'Tens of thousands of series. Nobody reads them all.',
         paragraphs: [
           'Public data is free and enormous, and that is the problem: the move that matters sits in one currency among dozens, one commodity among scores, one revision among hundreds. People check the few series they already watch.',
-          'Open Data reads all of it every time it changes, and shows only what is worth a look, with the evidence attached.',
+          'Open Data collects it on a schedule, checks the series it watches for what moved, and shows only what is worth a look, with the evidence attached.',
         ],
         outcomes: [
           {
             title: 'It finds what moved',
-            body: 'Records, breaks, outliers and revisions, across every series in the store, each time a source publishes.',
+            body: 'Records, breaks, outliers and revisions in currencies, commodity prices and key US figures, each time the data is collected.',
           },
           {
             title: 'It shows its working',
@@ -307,8 +307,8 @@ openData: {
             who: 'Collector',
           },
           {
-            title: 'Scan everything',
-            body: 'Every series is compared with its own past and its neighbours: biggest moves, breaks, records, revisions between versions.',
+            title: 'Scan for what moved',
+            body: 'Currencies and commodity prices are compared with their own past and their neighbours, key US figures with their earlier versions: biggest moves, breaks, records, revisions.',
             who: 'Code',
           },
           {
@@ -374,7 +374,7 @@ openData: {
       hero: {
         eyebrow: 'Governed AI, in practice',
         heading: 'Working AI tools you can audit.',
-        lead: 'DOME shows, with working tools, how AI can run inside regulated processes and stay governed, measurable and explainable.',
+        lead: 'DOME shows, with working tools, how AI can do part of a job while code, rules or a named person keep control of the rest.',
         note: 'Free to try. Sign in with a magic link, Google or GitHub.',
         scrollCue: 'Scroll',
       },
@@ -400,8 +400,8 @@ openData: {
       },
       run: {
         eyebrow: 'Watch the run',
-        heading: 'An invoice from inbox to approval, on record.',
-        lead: 'Agent Flow chains the tools into one governed workflow. Each run follows a real invoice from intake to the named person who signs it off.',
+        heading: 'An invoice from intake to approval, on record.',
+        lead: 'Agent Flow chains the tools into one governed workflow. Each run follows an invoice from intake to a decision, made by a named person wherever the policy asks for one.',
         cta: 'How Agent Flow works',
       },
       closing: {
@@ -447,7 +447,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'What moved in public data, checked figure by figure.',
-        lead: 'A public dashboard beside the tools: AI scans tens of thousands of series from central banks and international bodies, writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
+        lead: 'A public dashboard beside the tools: code watches currencies, commodity prices and key US figures, AI writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
         open: 'Open the dashboard',
         details: 'How it works',
       },
@@ -471,7 +471,7 @@ openData: {
       hero: {
         eyebrow: 'About DOME',
         heading: 'A personal project on governed AI.',
-        lead: 'I build DOME to show that AI can work inside regulated processes and stay governed: every decision traceable, every exception with a person, and every change tested before it goes live.',
+        lead: 'I build DOME to show that AI can work inside regulated processes and stay governed: every decision traceable, a named person wherever the policy asks for one, and every change tested before it goes live.',
       },
       why: {
         eyebrow: 'The project',
@@ -676,7 +676,7 @@ openData: {
           ],
           outcomes: [
             { title: 'Every decision traceable', body: 'To its input, the rules applied, the model assessments and the person who approved it.' },
-            { title: 'A person on every exception', body: 'The policy decides which invoices need a human, and the workflow stops there by design.' },
+            { title: 'A person where the policy asks', body: 'The policy decides which invoices need a human, and the workflow stops there by design. An invoice from a high-risk country is rejected outright.' },
             { title: 'One trail, not five logs', body: 'One workflow id ties the extraction, the rules, the council and the approval together.' },
           ],
         },
@@ -685,11 +685,11 @@ openData: {
           heading: 'Five stages, one workflow id.',
           lead: 'Every invoice gets a single id at intake, and every tool that touches it writes to the same record.',
           stages: [
-            { tool: 'Intake', title: 'An invoice arrives', body: 'A supplier emails it to the accounts inbox, or it is uploaded through a form. A self-hosted workflow picks it up and opens a governed run.' },
+            { tool: 'Intake', title: 'An invoice arrives', body: 'It is uploaded through a form. A self-hosted workflow picks it up and opens a governed run.' },
             { tool: 'Document Intelligence', title: 'Read and scored', body: 'Every field comes back with a confidence score; the extraction runs the same 16 governance checks as the tool on its own.' },
             { tool: 'Rules engine', title: 'Checked against policy', body: 'Amount tier, category, country and VAT, supplier allowlist, purchase order match, currency and duplicates decide the approval path.' },
-            { tool: 'LLM Council', title: 'A brief on the exceptions', body: 'Ambiguous or high-value invoices get a decision brief from several models, with where they agree and where they do not.' },
-            { tool: 'Named approver', title: 'A person signs', body: 'The approver with the role the policy asks for approves or rejects, with a note. Low-risk invoices auto-approve under policy.' },
+            { tool: 'LLM Council', title: 'A brief on the exceptions', body: 'Cross-border invoices, large ones from new suppliers and unclear ones get a decision brief from several models, with where they agree and where they do not.' },
+            { tool: 'Named approver', title: 'A person signs', body: 'A named approver sees which role the policy asks for, then approves or rejects, with a note. Low-risk invoices auto-approve under policy.' },
           ],
           recorded: 'Screens from a real run on 25 November 2026: a made-up invoice through the real tools, every value as the run recorded it.',
           tablist: 'Stages of the run',
