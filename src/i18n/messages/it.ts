@@ -93,7 +93,7 @@ export const it: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: cosa si è mosso nei dati pubblici, verificato | DOME',
-      description: 'Il codice segue valute, materie prime e i principali dati USA per trovare cosa si è mosso, l’AI lo racconta, e il codice verifica ogni cifra pubblicata.',
+      description: 'Il codice segue valute e materie prime per trovare cosa si è mosso, l’AI lo racconta, e il codice verifica ogni cifra pubblicata.',
       ogDescription: 'Cosa si è mosso nei dati pubblici del mondo, raccontato dall’AI e verificato dal codice cifra per cifra.',
       imageAlt: 'Gli strumenti DOME',
     },
@@ -272,12 +272,12 @@ openData: {
       phase: 'Dati · Insight',
       badge: 'Online · gratis, senza accesso',
       tagline: 'Scopri cosa si è mosso nei dati pubblici del mondo, prima che qualcuno ne scriva.',
-      lead: 'Un collettore raccoglie i dati di banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. Il codice segue valute, materie prime e i principali dati USA in cerca di ciò che una persona non vedrebbe, l’AI lo mette per iscritto, e il codice verifica ogni cifra prima della pubblicazione.',
+      lead: 'Un collettore raccoglie i dati di banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. Il codice segue valute e materie prime in cerca di ciò che una persona non vedrebbe, l’AI lo mette per iscritto, e il codice verifica ogni cifra prima della pubblicazione.',
       open: 'Apri la dashboard',
       howLink: 'Come nasce un insight',
       shot: {
         alt: 'La dashboard Open Data: le cifre chiave, gli ultimi insight con i loro grafici e ogni raccolta degli ultimi 14 giorni.',
-        caption: 'La dashboard com’era il 30 novembre 2026. Ogni cifra viene dall’archivio.',
+        caption: 'La dashboard com’era il 18 dicembre 2026. Ogni cifra viene dall’archivio.',
       },
       why: {
         eyebrow: 'Perché esiste',
@@ -289,7 +289,7 @@ openData: {
         outcomes: [
           {
             title: 'Trova cosa si è mosso',
-            body: 'Record, rotture, valori anomali e revisioni in valute, materie prime e principali dati USA, a ogni raccolta dei dati.',
+            body: 'Record, rotture e valori anomali in valute e materie prime, a ogni raccolta dei dati.',
           },
           {
             title: 'Mostra i suoi calcoli',
@@ -323,7 +323,7 @@ openData: {
           },
           {
             title: 'Cercare cosa si è mosso',
-            body: 'Valute e materie prime sono confrontate con il proprio passato e con le serie vicine, i principali dati USA con le loro versioni precedenti: i movimenti più ampi, le rotture, i record, le revisioni.',
+            body: 'Valute e materie prime sono confrontate con il proprio passato e con le serie vicine: i movimenti più ampi, le rotture, i record.',
             who: 'Codice',
           },
           {
@@ -344,22 +344,16 @@ openData: {
         ],
       },
       flagship: {
-        eyebrow: 'La vista di punta',
+        eyebrow: 'Perché contano le versioni',
         heading: 'Cosa ha visto davvero il vostro modello.',
-        lead: 'Le statistiche vengono riviste per anni. L’archivio conserva ogni versione che raccoglie, datata e mai sovrascritta, così la dashboard può mostrare una cifra com’era in qualsiasi giorno, non solo come si legge oggi. Per un modello in validazione è la differenza fra una prova e un’ipotesi.',
+        lead: 'Le statistiche vengono riviste per anni. L’archivio conserva ogni versione che raccoglie, datata e mai sovrascritta, così si può risalire a com’era una cifra il giorno in cui è stata usata, non solo a come si legge oggi. Per un modello in validazione è la differenza fra una prova e un’ipotesi.',
         link: 'L’argomento per intero, su francescoprodomo.com (in inglese)',
-        stats: [
-          'come prima pubblicata, 30 aprile 2008',
-          'rilasci di fila in crescita',
-          'come si legge oggi',
-        ],
-        caption: 'Crescita del PIL reale USA, primo trimestre 2008, annualizzata. Fonte: US Bureau of Economic Analysis tramite ALFRED, dominio pubblico.',
       },
       record: {
         eyebrow: 'Cosa porta con sé ogni insight',
         heading: 'Un’affermazione dell’AI che potete verificare.',
         lead: 'Ogni insight indica le versioni dei dati che ha letto e i loro checksum, il modello che l’ha scritto e l’esito di ogni controllo. Un evento di governance conserva lo stesso registro, come per ogni strumento DOME.',
-        caption: 'Il registro di un insight reale, la revisione del PIL USA pubblicata a novembre 2026. Checksum abbreviati.',
+        caption: 'Il registro di un insight reale, su prezzi dell’energia e tasso sui depositi BCE, come pubblicato a dicembre 2026. Checksum abbreviati.',
       },
       limits: {
         eyebrow: 'Da sapere',
@@ -462,7 +456,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Cosa si è mosso nei dati pubblici, verificato cifra per cifra.',
-        lead: 'Una dashboard pubblica accanto agli strumenti: il codice segue valute, materie prime e i principali dati USA, l’AI racconta i pochi che si sono mossi, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
+        lead: 'Una dashboard pubblica accanto agli strumenti: il codice segue valute e materie prime, l’AI racconta le poche che si sono mosse, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
         open: 'Apri la dashboard',
         details: 'Come funziona',
       },

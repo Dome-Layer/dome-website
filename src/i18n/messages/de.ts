@@ -95,7 +95,7 @@ export const de: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: was sich in öffentlichen Daten bewegt, geprüft | DOME',
-      description: 'Code verfolgt Währungen, Rohstoffpreise und wichtige US-Daten, KI beschreibt, was sich bewegt hat, und Code prüft jede Zahl.',
+      description: 'Code verfolgt Währungen und Rohstoffpreise, KI beschreibt, was sich bewegt hat, und Code prüft jede Zahl.',
       ogDescription: 'Was sich in den öffentlichen Daten der Welt bewegt hat, beschrieben von KI und Zahl für Zahl von Code geprüft.',
       imageAlt: 'Die DOME-Tools',
     },
@@ -270,12 +270,12 @@ openData: {
       phase: 'Daten · Erkenntnis',
       badge: 'Live · kostenlos, ohne Anmeldung',
       tagline: 'Sehen Sie, was sich in den öffentlichen Daten der Welt bewegt hat, bevor jemand darüber schreibt.',
-      lead: 'Ein Collector sammelt Daten von Zentralbanken, der Weltbank, der UN und weiteren Quellen nach festem Plan. Code durchsucht Währungen, Rohstoffpreise und wichtige US-Daten nach dem, was ein Mensch übersehen würde, KI schreibt es auf, und Code prüft jede Zahl vor der Veröffentlichung.',
+      lead: 'Ein Collector sammelt Daten von Zentralbanken, der Weltbank, der UN und weiteren Quellen nach festem Plan. Code durchsucht Währungen und Rohstoffpreise nach dem, was ein Mensch übersehen würde, KI schreibt es auf, und Code prüft jede Zahl vor der Veröffentlichung.',
       open: 'Dashboard öffnen',
       howLink: 'So entsteht eine Erkenntnis',
       shot: {
         alt: 'Das Open-Data-Dashboard: Kennzahlen, die neuesten Erkenntnisse mit ihren Diagrammen und jeder Abruf der letzten 14 Tage.',
-        caption: 'Das Dashboard am 30. November 2026. Jede Zahl stammt aus dem Speicher.',
+        caption: 'Das Dashboard am 18. Dezember 2026. Jede Zahl stammt aus dem Speicher.',
       },
       why: {
         eyebrow: 'Warum es das gibt',
@@ -287,7 +287,7 @@ openData: {
         outcomes: [
           {
             title: 'Es findet, was sich bewegt hat',
-            body: 'Rekorde, Brüche, Ausreißer und Revisionen bei Währungen, Rohstoffpreisen und wichtigen US-Daten, jedes Mal, wenn die Daten gesammelt werden.',
+            body: 'Rekorde, Brüche und Ausreißer bei Währungen und Rohstoffpreisen, jedes Mal, wenn die Daten gesammelt werden.',
           },
           {
             title: 'Es legt seine Arbeit offen',
@@ -321,7 +321,7 @@ openData: {
           },
           {
             title: 'Suchen, was sich bewegt hat',
-            body: 'Währungen und Rohstoffpreise werden mit ihrer eigenen Vergangenheit und ihren Nachbarn verglichen, wichtige US-Daten mit ihren früheren Versionen: größte Bewegungen, Brüche, Rekorde, Revisionen.',
+            body: 'Währungen und Rohstoffpreise werden mit ihrer eigenen Vergangenheit und ihren Nachbarn verglichen: größte Bewegungen, Brüche, Rekorde.',
             who: 'Code',
           },
           {
@@ -342,22 +342,16 @@ openData: {
         ],
       },
       flagship: {
-        eyebrow: 'Die Kernansicht',
+        eyebrow: 'Warum Versionen zählen',
         heading: 'Was Ihr Modell wirklich gesehen hat.',
-        lead: 'Statistiken werden jahrelang revidiert. Der Speicher bewahrt jede Version, die er sammelt, datiert und nie überschrieben, sodass das Dashboard eine Zahl zeigen kann, wie sie an einem beliebigen Tag stand, nicht nur, wie sie heute lautet. Für ein Modell in der Validierung ist das der Unterschied zwischen Beleg und Vermutung.',
+        lead: 'Statistiken werden jahrelang revidiert. Der Speicher bewahrt jede Version, die er sammelt, datiert und nie überschrieben, sodass sich nachvollziehen lässt, wie eine Zahl an dem Tag lautete, an dem sie verwendet wurde, nicht nur, wie sie heute lautet. Für ein Modell in der Validierung ist das der Unterschied zwischen Beleg und Vermutung.',
         link: 'Die ganze Argumentation, auf francescoprodomo.com (auf Englisch)',
-        stats: [
-          'wie erstmals veröffentlicht, 30. April 2008',
-          'Veröffentlichungen in Folge als Wachstum',
-          'wie es heute lautet',
-        ],
-        caption: 'Reales BIP-Wachstum der USA, erstes Quartal 2008, annualisiert. Quelle: US Bureau of Economic Analysis über ALFRED, gemeinfrei.',
       },
       record: {
         eyebrow: 'Was jede Erkenntnis mitbringt',
         heading: 'Eine KI-Aussage, die Sie prüfen können.',
         lead: 'Jede Erkenntnis nennt die Datenversionen, die sie gelesen hat, und ihre Prüfsummen, das Modell, das sie geschrieben hat, und das Ergebnis jeder Prüfung. Ein Governance-Ereignis bewahrt denselben Eintrag, wie bei jedem DOME-Tool.',
-        caption: 'Der Eintrag einer echten Erkenntnis, der im November 2026 veröffentlichten Revision des US-BIP. Prüfsummen gekürzt.',
+        caption: 'Der Eintrag einer echten Erkenntnis zu Energiepreisen und EZB-Einlagensatz, wie im Dezember 2026 veröffentlicht. Prüfsummen gekürzt.',
       },
       limits: {
         eyebrow: 'Gut zu wissen',
@@ -460,7 +454,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Was sich in öffentlichen Daten bewegt hat, Zahl für Zahl geprüft.',
-        lead: 'Ein öffentliches Dashboard neben den Tools: Code verfolgt Währungen, Rohstoffpreise und wichtige US-Daten, KI beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
+        lead: 'Ein öffentliches Dashboard neben den Tools: Code verfolgt Währungen und Rohstoffpreise, KI beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
         open: 'Dashboard öffnen',
         details: 'So funktioniert es',
       },

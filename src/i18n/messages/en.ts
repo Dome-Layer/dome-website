@@ -81,7 +81,7 @@ export const en: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: what moved in public data, checked | DOME',
-      description: 'Code watches currencies, commodity prices and key US figures for what moved, AI writes it up, and code checks every figure before it is published.',
+      description: 'Code watches currencies and commodity prices for what moved, AI writes it up, and code checks every figure before it is published.',
       ogDescription: 'What moved in the world\'s public data, written up by AI and checked figure by figure by code.',
       imageAlt: 'The DOME tools',
     },
@@ -258,12 +258,12 @@ openData: {
       phase: 'Data · Insight',
       badge: 'Live · free, no sign-in',
       tagline: 'See what moved in the world\'s public data, before anyone writes about it.',
-      lead: 'A collector gathers data from central banks, the World Bank, the UN and others on a schedule. Code watches currencies, commodity prices and key US figures for what a person would miss, AI writes it up, and code checks every figure before it is published.',
+      lead: 'A collector gathers data from central banks, the World Bank, the UN and others on a schedule. Code watches currencies and commodity prices for what a person would miss, AI writes it up, and code checks every figure before it is published.',
       open: 'Open the dashboard',
       howLink: 'How an insight is made',
       shot: {
         alt: 'The Open Data dashboard: key figures, the latest insights with their charts, and every collection run of the last 14 days.',
-        caption: 'The dashboard as it stood on 30 November 2026. Every figure is from the store.',
+        caption: 'The dashboard as it stood on 18 December 2026. Every figure is from the store.',
       },
       why: {
         eyebrow: 'Why it exists',
@@ -275,7 +275,7 @@ openData: {
         outcomes: [
           {
             title: 'It finds what moved',
-            body: 'Records, breaks, outliers and revisions in currencies, commodity prices and key US figures, each time the data is collected.',
+            body: 'Records, breaks and outliers in currencies and commodity prices, each time the data is collected.',
           },
           {
             title: 'It shows its working',
@@ -308,7 +308,7 @@ openData: {
           },
           {
             title: 'Scan for what moved',
-            body: 'Currencies and commodity prices are compared with their own past and their neighbours, key US figures with their earlier versions: biggest moves, breaks, records, revisions.',
+            body: 'Currencies and commodity prices are compared with their own past and their neighbours: biggest moves, breaks, records.',
             who: 'Code',
           },
           {
@@ -329,22 +329,16 @@ openData: {
         ],
       },
       flagship: {
-        eyebrow: 'The flagship view',
+        eyebrow: 'Why versions matter',
         heading: 'What your model actually saw.',
-        lead: 'Statistics get revised for years. The store keeps every version it collects, dated and never overwritten, so the dashboard can show a figure as it stood on any day, not only as it reads now. For a model under validation, that is the difference between evidence and a guess.',
+        lead: 'Statistics get revised for years. The store keeps every version it collects, dated and never overwritten, so a figure can be traced back to how it stood on the day it was used, not only as it reads now. For a model under validation, that is the difference between evidence and a guess.',
         link: 'The argument in full, on francescoprodomo.com',
-        stats: [
-          'as first published, 30 April 2008',
-          'releases in a row as growth',
-          'as it reads today',
-        ],
-        caption: 'US real GDP growth, first quarter of 2008, annualised. Source: US Bureau of Economic Analysis through ALFRED, public domain.',
       },
       record: {
         eyebrow: 'What every insight carries',
         heading: 'An AI claim you can check.',
         lead: 'Each insight names the data versions it read and their checksums, the model that wrote it, and the result of every check. A governance event keeps the same record, as every DOME tool does.',
-        caption: 'The record of a real insight, the US GDP revision published in November 2026. Checksums shortened.',
+        caption: 'The record of a real insight, on energy prices and the ECB deposit rate, as published in December 2026. Checksums shortened.',
       },
       limits: {
         eyebrow: 'Good to know',
@@ -447,7 +441,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'What moved in public data, checked figure by figure.',
-        lead: 'A public dashboard beside the tools: code watches currencies, commodity prices and key US figures, AI writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
+        lead: 'A public dashboard beside the tools: code watches currencies and commodity prices, AI writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
         open: 'Open the dashboard',
         details: 'How it works',
       },
