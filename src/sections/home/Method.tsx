@@ -1,11 +1,12 @@
-import { useEffect, useRef } from 'react'
+import { useRef } from 'react'
 import { Link } from 'react-router'
-import { motion, useMotionValue, useTransform, type MotionValue, type Variants } from 'framer-motion'
+import { motion, useTransform, type MotionValue, type Variants } from 'framer-motion'
 import { Picture } from '../../components/media/Picture'
 import { Eyebrow } from '../../components/ui/Eyebrow'
 import { ArrowRight } from '../../components/ui/icons'
 import { useMediaQuery } from '../../lib/useMediaQuery'
 import { useReducedMotion } from '../../lib/useReducedMotion'
+import { useScrollProgress } from '../../lib/useScrollProgress'
 import { useToolHref } from '../../lib/tools'
 import { localizedHref, type RouteId } from '../../i18n/routes'
 import { useLocale, useMessages } from '../../i18n/useLocale'
@@ -137,36 +138,10 @@ export function Method() {
   /**
    * Pinned: how far through the runway the frame is, 0 to 1. Phone: how much of the list has passed
    * the 60% line of the screen, which draws the vertical line down.
-   *
-   * Computed from the element's own rect rather than with `useScroll`'s `target`/`offset`, which
-   * measured as a constant 0 here and left every phase invisible. It starts revealed: if anything
-   * stops the effect running, the section reads as finished rather than as invisible columns.
    */
-  const progress = useMotionValue(motionMode === 'none' ? 1 : 0)
-  useEffect(() => {
-    const el = motionMode === 'pinned' ? runway.current : motionMode === 'phone' ? list.current : null
-    if (!el) {
-      progress.set(1)
-      return
-    }
-    const update = () => {
-      const rect = el.getBoundingClientRect()
-      if (motionMode === 'pinned') {
-        const total = rect.height - window.innerHeight
-        progress.set(total > 0 ? Math.min(1, Math.max(0, -rect.top / total)) : 1)
-      } else {
-        const drawn = window.innerHeight * 0.6 - rect.top
-        progress.set(rect.height > 0 ? Math.min(1, Math.max(0, drawn / rect.height)) : 1)
-      }
-    }
-    update()
-    window.addEventListener('scroll', update, { passive: true })
-    window.addEventListener('resize', update)
-    return () => {
-      window.removeEventListener('scroll', update)
-      window.removeEventListener('resize', update)
-    }
-  }, [motionMode, progress])
+  const along = useScrollProgress(runway, { kind: motionMode === 'pinned' ? 'runway' : 'off' })
+  const down = useScrollProgress(list, motionMode === 'phone' ? { kind: 'line', at: 0.6 } : { kind: 'off' })
+  const progress = motionMode === 'phone' ? down : along
 
   const lineScale = useTransform(progress, [0, PHASE_SHARE], [0, 1])
   const stripOpacity = useTransform(progress, [PHASE_SHARE, PHASE_SHARE + 0.1], [0, 1])
