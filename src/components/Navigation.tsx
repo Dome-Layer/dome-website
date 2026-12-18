@@ -14,9 +14,10 @@ import type { Messages } from '../i18n/messages/types'
 
 /**
  * The project site's primary navigation: Tools, which opens a list of all seven, then the pages
- * below (DOME_DECISIONS 2026-12-18). The Agents page joins them once it exists.
+ * below (DOME_DECISIONS 2026-12-18).
  */
 const NAV_ITEMS = [
+  { key: 'agents', route: 'agents' },
   { key: 'about', route: 'about' },
   { key: 'contact', route: 'contact' },
 ] as const satisfies readonly { key: keyof Messages['nav']; route: RouteId }[]

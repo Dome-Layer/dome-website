@@ -82,9 +82,54 @@ ${GLOBE}<div class="scrim"></div>
 </body></html>`
 }
 
+/**
+ * The Agents card: the page's opening, the dotted dome with the team on it, in dark theme tokens.
+ * The parts come from the page itself, so a redrawn character reaches the card on the next run.
+ */
+function teamScene({ AGENT_IDS, AGENT_PLACES, CAST_GROUND }, { AGENT_DOME, BOX, place }, { Character }) {
+  const w = 570
+  const h = (w * BOX.h) / BOX.w
+  const avatar = (who, { left, top }, size, ground) =>
+    `<div class="av" style="left: ${left}; top: ${top}; width: ${size}px; height: ${size}px; background: ${ground}">${renderToStaticMarkup(createElement(Character, { who }))}</div>`
+  const dots = 'fill="none" stroke="#40A8FF" stroke-linecap="round"'
+  return `<div class="team" style="width: ${w}px; height: ${h}px"><svg viewBox="${BOX.x} ${BOX.y} ${BOX.w} ${BOX.h}" width="${w}" height="${h}">
+<path d="${AGENT_DOME.back}" ${dots} stroke-width="1.6" stroke-dasharray="0 9" opacity="0.35"/><path d="${AGENT_DOME.front}" ${dots} stroke-width="2.4" stroke-dasharray="0 8" opacity="0.85"/></svg>
+${AGENT_IDS.map((id) => avatar(id, place(AGENT_PLACES[id].lat, AGENT_PLACES[id].az), 80, CAST_GROUND)).join('')}
+${avatar('human', place(90, 0), 106, '#0070E0')}</div>`
+}
+let TEAM = ''
+
+function teamPage({ eyebrow, heading }) {
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: 'Inter'; src: url(${FONT}) format('woff2'); font-weight: 100 900; }
+* { margin: 0; box-sizing: border-box; }
+html, body { width: ${WIDTH}px; height: ${HEIGHT}px; overflow: hidden; }
+body { position: relative; font-family: 'Inter', sans-serif; color: #FFFFFF; -webkit-font-smoothing: antialiased;
+  background: radial-gradient(ellipse 50% 75% at 76% 52%, rgba(0,112,224,0.30) 0%, transparent 75%) #0A0A0A; }
+.accent { position: absolute; left: 0; top: 0; width: 100%; height: 6px; background: #0080FF; }
+.logo { position: absolute; left: 72px; top: 64px; }
+.logo svg { width: auto; height: 40px; display: block; }
+.text { position: absolute; left: 72px; bottom: 132px; width: 440px; }
+.eyebrow { font-size: 18px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #40A8FF; margin-bottom: 22px; }
+h1 { font-size: 64px; font-weight: 600; line-height: 1.07; letter-spacing: -0.025em; max-height: 260px; overflow: hidden; text-wrap: balance; }
+.foot { position: absolute; left: 72px; bottom: 60px; }
+.domain { font-size: 22px; font-weight: 500; color: #C7C7C7; }
+.team { position: absolute; right: 48px; bottom: 84px; }
+.team > svg { position: absolute; inset: 0; overflow: visible; }
+.av { position: absolute; transform: translate(-50%, -50%); border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 2px #40A8FF, 0 0 0 8px #0A0A0A; }
+.av svg { display: block; width: 100%; height: 100%; }
+</style></head><body>
+<div class="accent"></div>${TEAM}
+<div class="logo">${LOGO_WHITE}</div>
+<div class="text"><p class="eyebrow">${escape(eyebrow)}</p><h1 id="h">${escape(heading)}</h1></div>
+<div class="foot"><span class="domain">domelayer.com</span></div>
+</body></html>`
+}
+
 /** A card over a page's hero photograph. Colours are design system v2.2 dark-theme tokens. */
-function page({ eyebrow, heading, background, aiLabel, surface }) {
+function page({ eyebrow, heading, background, aiLabel, surface, team }) {
   if (surface) return surfacePage({ eyebrow, heading })
+  if (team) return teamPage({ eyebrow, heading })
   return `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face { font-family: 'Inter'; src: url(${FONT}) format('woff2'); font-weight: 100 900; }
 * { margin: 0; box-sizing: border-box; }
@@ -118,7 +163,7 @@ const SETTLE = `(async () => {
   await Promise.all([...document.images].map((i) => i.decode()))
   const h = document.getElementById('h')
   let size = 64
-  while (h.scrollHeight > 260 && size > 40) { size -= 2; h.style.fontSize = size + 'px' }
+  while ((h.scrollHeight > 260 || h.scrollWidth > h.clientWidth) && size > 40) { size -= 2; h.style.fontSize = size + 'px' }
   return size
 })()`
 
@@ -172,6 +217,11 @@ const { LOCALES } = await vite.ssrLoadModule('/src/i18n/locales.ts')
 const ONLY_LOCALES = ARGS.filter((arg) => LOCALES.includes(arg))
 const ONLY = ARGS.filter((arg) => !LOCALES.includes(arg))
 GLOBE = globe(await vite.ssrLoadModule('/src/components/hero/heroGeometry.ts'))
+TEAM = teamScene(
+  await vite.ssrLoadModule('/src/content/agents.ts'),
+  await vite.ssrLoadModule('/src/components/agents/domeGeometry.ts'),
+  await vite.ssrLoadModule('/src/components/agents/cast.tsx'),
+)
 await vite.close()
 
 mkdirSync(OUT, { recursive: true })

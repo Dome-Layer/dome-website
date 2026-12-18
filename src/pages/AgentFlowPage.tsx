@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { PublicPage } from '../layouts/PublicPage'
 import { ProjectClosing } from '../components/project/ProjectClosing'
-import { ButtonLink } from '../components/ui/Button'
+import { ButtonLink, ForwardLink } from '../components/ui/Button'
 import { ArrowRight } from '../components/ui/icons'
 import {
   ExternalButton,
@@ -13,6 +13,7 @@ import {
   ToolSectionHeading,
 } from '../components/tools/ToolParts'
 import { RunWalkthrough } from '../components/tools/RunWalkthrough'
+import { TOOLS_ANCHOR } from '../content/agents'
 import { TOOL_PAGES } from '../content/toolPages'
 import { AGENT_FLOW_LIVE, useToolHref } from '../lib/tools'
 import { DEMO_TOPIC_QUERY, RUN_ANCHOR } from '../lib/project'
@@ -96,6 +97,9 @@ export default function AgentFlowPage() {
                   {paragraph}
                 </p>
               ))}
+              {/* The name says agent; the strict meaning does not fit (DOME_DECISIONS 2026-12-18). */}
+              <p className="text-[17px] leading-[1.75] text-[var(--color-text-secondary)]">{text.notAgent.text}</p>
+              <ForwardLink to={`${localizedHref('agents', locale)}#${TOOLS_ANCHOR}`}>{text.notAgent.link}</ForwardLink>
             </div>
           </div>
           <ul className="grid gap-5 md:grid-cols-3">

@@ -2,6 +2,7 @@ import { PublicPage } from '../layouts/PublicPage'
 import { PageHero } from '../components/page/PageHero'
 import { Picture } from '../components/media/Picture'
 import { ProjectClosing } from '../components/project/ProjectClosing'
+import { ForwardLink } from '../components/ui/Button'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { FRANCESCO_SITE_URL, GITHUB_URL, RUN_ANCHOR, useTryHref } from '../lib/project'
 import { LINKEDIN_URL } from '../lib/structuredData'
@@ -81,6 +82,10 @@ export default function AboutPage() {
                 </li>
               </ul>
             </div>
+          </div>
+          <div className="flex max-w-[720px] flex-col items-start gap-3 border-t border-[var(--color-border-default)] pt-8">
+            <p className="text-[17px] leading-[1.7] text-[var(--color-text-secondary)]">{t.builder.team.text}</p>
+            <ForwardLink to={localizedHref('agents', locale)}>{t.builder.team.link}</ForwardLink>
           </div>
         </div>
       </section>

@@ -26,6 +26,7 @@ export const en: Messages = {
     toolsTogether: 'How the tools work together',
     featured: { title: 'See what moved this week', body: 'Open Data is live, with no sign-in needed.' },
     dome: 'DOME',
+    agents: 'Agents',
     about: 'About',
     contact: 'Contact',
     signIn: 'Sign in',
@@ -180,6 +181,15 @@ openData: {
       twitterDescription: 'Governed invoice-to-approval workflow with a human-in-the-loop gate and full audit trail.',
       imageAlt: 'DOME Agent Flow: governed invoice-to-approval workflow',
       twitterImageAlt: 'DOME Agent Flow',
+    },
+    agents: {
+      name: 'Agents',
+      title: 'The AI agents that help build DOME | DOME',
+      description:
+        'Eight AI agents, each with one job, help build DOME. See who does what, one real job in 21 minutes, and the two points where a person has to say yes.',
+      ogDescription:
+        'Eight AI agents plan, build and check the work. A person approves every plan and every release. See one real job, from request to done in 21 minutes.',
+      imageAlt: 'The AI agents that help build DOME',
     },
     about: {
       name: 'About',
@@ -409,6 +419,12 @@ openData: {
         lead: 'Agent Flow chains the tools into one governed workflow. Each run follows an invoice from intake to a decision, made by a named person wherever the policy asks for one.',
         cta: 'How Agent Flow works',
       },
+      agents: {
+        eyebrow: 'The agent team',
+        heading: 'Built with AI agents, approved by a person.',
+        lead: 'Eight AI agents, each with one job, have started to help build DOME. A human in the loop (HITL) approves every plan and every release.',
+        cta: 'Meet the agents',
+      },
       closing: {
         heading: 'Try a tool, or watch the run.',
         body: 'Five tools are open to anyone who signs in, and Open Data needs no sign-in. Agent Flow runs as a private demo: see how it works, or ask for access.',
@@ -472,6 +488,109 @@ openData: {
       },
       hire: 'Want a walkthrough on your own process? That is part of the automation review on',
     },
+    agents: {
+      hero: {
+        eyebrow: 'The agent team',
+        heading: 'Meet the agents that help build DOME.',
+        lead: 'Eight AI agents, each with one job. They plan, design, build, test and review. A human in the loop (HITL) starts the work, approves the plan and decides what goes live.',
+        seeJob: 'See a real job',
+        toolsUse: 'How the tools use AI',
+        note: 'An early pilot: one job finished so far, in one tool.',
+        human: 'Human in the loop',
+        humanRole: 'approves every plan and every release',
+      },
+      team: {
+        eyebrow: 'Who does what',
+        heading: 'One job each, and a clear limit.',
+        lead: 'No agent does everything. The ones that check the work cannot change it.',
+        members: {
+          productManager: { phase: 'Plan', name: 'Product manager', body: 'Turns a request into a short plan with clear, testable goals.', limit: 'Reads only' },
+          architect: { phase: 'Plan', name: 'Architect', body: 'Chooses the approach and checks what else the change could touch.', limit: 'Writes design notes only' },
+          designer: { phase: 'Plan and build', name: 'Designer', body: 'Shapes the screens and the words, in four languages, for every reader.', limit: 'Writes screens and text' },
+          developer: { phase: 'Build', name: 'Developer', body: 'Writes the change, following the approved plan.', limit: 'Writes code' },
+          tester: { phase: 'Check', name: 'Tester', body: 'Turns each goal into a test, then tries to break the result.', limit: 'Writes tests only' },
+          reviewer: { phase: 'Check', name: 'Reviewer', body: 'Reads the finished change with fresh eyes before a person does.', limit: 'Reads only' },
+          security: { phase: 'Check', name: 'Security specialist', body: 'Looks for anything that could expose data or weaken sign-in.', limit: 'Reads only' },
+          docsWriter: { phase: 'Record', name: 'Docs writer', body: 'Writes down what changed, so the next job starts informed.', limit: 'Writes documents' },
+        },
+      },
+      job: {
+        eyebrow: 'A real job, 15 December 2026',
+        heading: 'From request to done in 21 minutes.',
+        lead: 'The Governance Dashboard had a page that was easy to miss. The agents took 9 minutes to fix that. The human in the loop took 12.',
+        minutes: 'min',
+        steps: [
+          { who: '3 agents', title: 'They write the plan', body: 'Product manager, architect and designer check the request against the real code.' },
+          { who: 'HITL', title: 'A person approves it', body: 'The agents were told to start before the approval was saved. They refused until it was.' },
+          { who: '4 agents', title: 'They build and check', body: 'The developer builds, the tester tests, the reviewer and the security specialist read it.' },
+          { who: 'HITL', title: 'A person says yes', body: 'A separate check comes first. Then the change is accepted by hand, at 10:06.' },
+        ],
+        outcome: {
+          heading: 'What came out of it',
+          items: [
+            { figure: '1', text: 'new card on the home page, so nobody misses the workflow runs' },
+            { figure: '4', text: 'languages, written together with the change' },
+            { figure: '6', text: 'files changed, every one named in the approved plan' },
+          ],
+        },
+        screen: {
+          intro: 'Audit trail and compliance reporting for all DOME AI tools.',
+          cards: {
+            events: { title: 'Event Log', body: 'Browse and filter all governance events across every tool.' },
+            workflow: { title: 'Workflow runs', body: 'Follow each Agent Flow run step by step across tools.' },
+            compliance: { title: 'Compliance', body: 'Rules triggered, human-in-loop decisions, and confidence distribution.' },
+            export: { title: 'PDF Export', body: 'Generate a downloadable audit report for any date range.' },
+          },
+          built: 'Built by the agents',
+          caption: 'The dashboard’s home page after the change, redrawn here. The real one is live.',
+        },
+      },
+      control: {
+        eyebrow: 'Human in the loop (HITL)',
+        heading: 'Nothing starts, and nothing ships, without a person.',
+        gates: [
+          { title: 'First yes: the plan', body: 'No code is written until a person has read the plan and approved it.' },
+          { title: 'Second yes: the result', body: 'The agents stop at a finished proposal. Only a person can accept it.' },
+        ],
+        neverHeading: 'What they never do on their own',
+        never: { live: 'Put a change live', database: 'Change a database', limits: 'Loosen their own limits', money: 'Spend money' },
+        plan: {
+          label: 'The plan, in short',
+          title: 'Add the missing Workflow card to the home page',
+          by: 'Written by the product manager, the architect and the designer',
+          decideLabel: 'What the human had to decide',
+          decide: 'Call the card “Workflow” or “Workflow runs”? The agents recommended the second.',
+          touchLabel: 'Does the change touch',
+          touches: [
+            'The database',
+            'Sign-in',
+            'Personal data',
+            'Paid services',
+          ],
+          no: 'No',
+          approved: 'Approved by the human in the loop',
+          approvedWhen: '15 December 2026, before any code was written',
+          caption: 'From the real plan for the job above.',
+        },
+      },
+      tools: {
+        eyebrow: 'Inside the tools',
+        heading: 'In the tools, AI follows set steps.',
+        lead: 'An agent gets a goal and chooses its own next step. The tools do not work that way: AI does its part, then code, rules or a person take over.',
+        aiLabel: 'What AI does',
+        controlLabel: 'What keeps control',
+        items: {
+          agentFlow: { ai: 'Reads the invoice and writes the advice.', control: 'Written rules choose the route. A named person signs where the policy asks.', link: 'How Agent Flow works' },
+          llmCouncil: { ai: 'Three models answer, then challenge each other.', control: 'Always two rounds and one verdict, with the disagreement kept. The decision is yours.', link: 'How LLM Council works' },
+          openData: { ai: 'Writes up what moved in public data.', control: 'Code picks the topics and checks every number before it is published.', link: 'How Open Data works' },
+        },
+      },
+      closing: {
+        heading: 'Now try what they work on.',
+        body: 'Five tools are free to try after signing in. Open Data needs no sign-in at all.',
+      },
+      ask: 'Ask a question',
+    },
     about: {
       hero: {
         eyebrow: 'About DOME',
@@ -494,12 +613,16 @@ openData: {
       ],
       builder: {
         eyebrow: 'Who builds it',
-        heading: 'One person, start to finish.',
+        heading: 'One person builds it.',
         name: 'Francesco Prodomo',
         bio: 'Builds and runs DOME: the tools, the design system and the site. Ten years in enterprise product design and procurement systems.',
         workWith: 'Work with me on francescoprodomo.com',
         github: 'DOME on GitHub',
         linkedin: 'LinkedIn',
+        team: {
+          text: 'Since December 2026 a team of AI agents has been helping on one of the tools, the Governance Dashboard. I approve every plan before it starts and every change before it goes live.',
+          link: 'Meet the agents',
+        },
       },
       closing: {
         heading: 'Try a tool, or watch the run.',
@@ -672,6 +795,10 @@ openData: {
         openQueue: 'Open the approval queue',
         askDemo: 'Ask for demo access',
         demoNote: 'A private demo on made-up invoices. Ask, and I will set you up.',
+        notAgent: {
+          text: 'Despite its name, Agent Flow is not an agent. It is a workflow: the steps are set in advance, and written rules choose the route.',
+          link: 'What I mean by an agent',
+        },
         why: {
           eyebrow: 'Why it exists',
           heading: 'Speed without losing the record.',

@@ -1,3 +1,4 @@
+import type { AgentId, AgentsPageTool } from '../../content/agents'
 import type { DescribedMediaId } from '../../content/media'
 import type { MenuToolId, ToolGroupKey } from '../../lib/toolMenu'
 import type { Locale } from '../locales'
@@ -92,6 +93,63 @@ export interface OpenDataText {
  * Shape of every message catalogue. Each locale's catalogue is typed with it, so a missing or
  * misspelt key fails `tsc`. Page body copy moves in here when the pages are rebuilt (plan 1c, 1d).
  */
+/**
+ * The Agents page. "Agent" has one strict meaning on this site: software that gets a goal and
+ * chooses its own next step. No DOME tool is called an agent.
+ */
+export interface AgentsText {
+  hero: {
+    eyebrow: string
+    heading: string
+    lead: string
+    seeJob: string
+    toolsUse: string
+    /** How far the pilot has come. Update it when a second job is finished. */
+    note: string
+    human: string
+    humanRole: string
+  }
+  team: SectionText & { members: Record<AgentId, { phase: string; name: string; body: string; limit: string }> }
+  job: SectionText & {
+    minutes: string
+    /** In the order of `JOB_STEPS`; `who` is the short line under the minutes. */
+    steps: readonly (ItemText & { who: string })[]
+    outcome: { heading: string; items: readonly { figure: string; text: string }[] }
+    /** The Governance Dashboard's home page, in the dashboard's own words. */
+    screen: {
+      intro: string
+      cards: Record<'events' | 'workflow' | 'compliance' | 'export', ItemText>
+      built: string
+      caption: string
+    }
+  }
+  control: SectionText & {
+    gates: readonly ItemText[]
+    neverHeading: string
+    never: { live: string; database: string; limits: string; money: string }
+    plan: {
+      label: string
+      title: string
+      by: string
+      decideLabel: string
+      decide: string
+      touchLabel: string
+      touches: readonly string[]
+      no: string
+      approved: string
+      approvedWhen: string
+      caption: string
+    }
+  }
+  tools: SectionText & {
+    aiLabel: string
+    controlLabel: string
+    items: Record<AgentsPageTool, { ai: string; control: string; link: string }>
+  }
+  closing: ProjectClosingText
+  ask: string
+}
+
 /** One of the three "what it does" points on a tool page: a short figure, a title and a line. */
 export interface ToolFeature {
   figure: string
@@ -178,6 +236,7 @@ export interface Messages {
     /** The card in the desktop panel that opens the live Open Data dashboard. */
     featured: { title: string; body: string }
     dome: string
+    agents: string
     about: string
     contact: string
     signIn: string
@@ -307,6 +366,8 @@ export interface Messages {
       }
       tools: SectionText & { all: string }
       run: SectionText & { lead: string; cta: string }
+      /** The band that leads to the Agents page. */
+      agents: SectionText & { cta: string }
       closing: ProjectClosingText
       /** The quiet hire line under the closing panel; the link to francescoprodomo.com follows it. */
       hire: string
@@ -330,7 +391,15 @@ export interface Messages {
       hero: PlainHeroText
       why: SectionText & { paragraphs: readonly string[] }
       facts: readonly { figure: string; label: string }[]
-      builder: SectionText & { name: string; bio: string; workWith: string; github: string; linkedin: string }
+      builder: SectionText & {
+        name: string
+        bio: string
+        workWith: string
+        github: string
+        linkedin: string
+        /** The AI agents that help, with a link to their page. */
+        team: { text: string; link: string }
+      }
       closing: ProjectClosingText
     }
     contact: {
@@ -374,6 +443,8 @@ export interface Messages {
         openQueue: string
         askDemo: string
         demoNote: string
+        /** Why a workflow called Agent Flow is not an agent, with a link to the Agents page. */
+        notAgent: { text: string; link: string }
         why: { eyebrow: string; heading: string; paragraphs: readonly string[]; outcomes: readonly ItemText[] }
         run: {
           eyebrow: string
@@ -390,6 +461,8 @@ export interface Messages {
         closing: ProjectClosingText
       }
     }
+    /** The Agents page (canvas signed off 2026-12-18). */
+    agents: AgentsText
     /** The Open Data tool page (canvas signed off 2026-11-25). */
     openData: OpenDataText
     privacy: LegalDocumentText

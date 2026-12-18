@@ -2,6 +2,7 @@ import { PublicPage } from '../layouts/PublicPage'
 import { HomeHero } from '../sections/home/HomeHero'
 import { Method } from '../sections/home/Method'
 import { HomeTools } from '../sections/home/HomeTools'
+import { HomeAgents } from '../sections/home/HomeAgents'
 import { RunSection } from '../components/project/RunSection'
 import { ProjectClosing } from '../components/project/ProjectClosing'
 import { ForwardLink } from '../components/ui/Button'
@@ -30,8 +31,8 @@ export default function HomePage() {
         lead={t.run.lead}
         links={<ForwardLink to={localizedHref('agentFlow', locale)}>{t.run.cta}</ForwardLink>}
       />
+      <HomeAgents />
       <ProjectClosing
-        className="pt-20 md:pt-24"
         text={t.closing}
         primary={{ label: messages.common.tryTool, to: tryHref }}
         secondary={{ label: messages.common.watchRun, to: `#${RUN_ANCHOR}` }}

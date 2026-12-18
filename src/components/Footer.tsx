@@ -31,6 +31,7 @@ export function Footer() {
     {
       heading: t.project,
       links: [
+        { href: localizedHref('agents', locale), label: messages.nav.agents },
         { href: localizedHref('about', locale), label: messages.nav.about },
         { href: localizedHref('contact', locale), label: messages.nav.contact },
       ],

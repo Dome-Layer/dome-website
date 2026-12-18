@@ -17,6 +17,31 @@ function srcSet(slug: string, theme: 'dark' | 'light', ext: 'avif' | 'jpg') {
   return SCREEN_WIDTHS.map((w) => `/screens/${slug}-${theme}-${w}.${ext} ${w}w`).join(', ')
 }
 
+/** A tool's screenshot without a frame: both themes ship, and the page's own theme shows one. */
+export function ScreenPicture({ screen, alt, lazy = false, sizes }: { screen: Screen; alt: string; lazy?: boolean; sizes: string }) {
+  const picture = (theme: 'dark' | 'light', className: string) => (
+    <picture className={className}>
+      <source type="image/avif" srcSet={srcSet(screen.slug, theme, 'avif')} sizes={sizes} />
+      <img
+        src={`/screens/${screen.slug}-${theme}-1600.jpg`}
+        srcSet={srcSet(screen.slug, theme, 'jpg')}
+        sizes={sizes}
+        width={screen.width}
+        height={screen.height}
+        alt={alt}
+        loading={lazy ? 'lazy' : undefined}
+        className="block h-auto w-full"
+      />
+    </picture>
+  )
+  return (
+    <>
+      {picture('light', 'block dark:hidden')}
+      {picture('dark', 'hidden dark:block')}
+    </>
+  )
+}
+
 /**
  * The real tool in a browser frame. Both themes ship and the page's own theme picks one, through
  * `[data-theme]` like the rest of the site, so the screenshot always matches what the reader sees.
@@ -35,22 +60,6 @@ export function ToolScreen({
   /** For a screenshot further down a page: load it when the reader gets near it. */
   lazy?: boolean
 }) {
-  const sizes = '(min-width: 1024px) 760px, 100vw'
-  const picture = (theme: 'dark' | 'light', className: string) => (
-    <picture className={className}>
-      <source type="image/avif" srcSet={srcSet(screen.slug, theme, 'avif')} sizes={sizes} />
-      <img
-        src={`/screens/${screen.slug}-${theme}-1600.jpg`}
-        srcSet={srcSet(screen.slug, theme, 'jpg')}
-        sizes={sizes}
-        width={screen.width}
-        height={screen.height}
-        alt={alt}
-        loading={lazy ? 'lazy' : undefined}
-        className="block h-auto w-full"
-      />
-    </picture>
-  )
   return (
     <figure className="m-0">
       <div className="overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-strong)] bg-[var(--color-bg-base)] shadow-[0_24px_64px_rgba(10,10,10,0.12)] dark:shadow-[0_24px_64px_rgba(0,0,0,0.55)]">
@@ -60,8 +69,7 @@ export function ToolScreen({
           <span className="h-2.5 w-2.5 rounded-full bg-[var(--color-border-strong)]" />
           <span className="ml-3 truncate text-[12px] text-[var(--color-text-tertiary)]">{label}</span>
         </div>
-        {picture('light', 'block dark:hidden')}
-        {picture('dark', 'hidden dark:block')}
+        <ScreenPicture screen={screen} alt={alt} lazy={lazy} sizes="(min-width: 1024px) 760px, 100vw" />
       </div>
       <figcaption className="mt-2.5 text-[12px] text-[var(--color-text-tertiary)]">{caption}</figcaption>
     </figure>

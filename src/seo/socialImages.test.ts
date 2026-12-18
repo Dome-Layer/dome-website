@@ -44,7 +44,7 @@ describe('social images', () => {
       for (const locale of LOCALES) {
         const s = socialImageSpec(id, locale)
         expect(s.eyebrow.trim() && s.heading.trim(), `${id} ${locale}`).toBeTruthy()
-        if (s.surface) continue
+        if (s.surface || s.team) continue
         expect(s.background && existsSync(join(PUBLIC, s.background)), `${id} ${locale}: ${s.background}`).toBe(true)
       }
     }
@@ -58,6 +58,15 @@ describe('social images', () => {
       expect(s.background).toBeUndefined()
     }
     expect(socialImageSpec('about', 'en').surface).toBeUndefined()
+  })
+
+  it('put the team on the Agents card, with no photograph', () => {
+    for (const locale of LOCALES) {
+      const s = socialImageSpec('agents', locale)
+      expect(s.team).toBe(true)
+      expect(s.background).toBeUndefined()
+      expect(socialImagePath('agents', locale)).toBe(`/social/agents-${locale}.jpg`)
+    }
   })
 
   it('label AI backgrounds as the site does, and not the home poster', () => {
