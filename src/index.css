@@ -346,7 +346,7 @@
   }
 }
 
-/* ── Motion on the Agents page and in the Tools panel (DESIGN_SYSTEM v2.8, section 8) ──
+/* ── Motion on the Agents page and in the Tools panel (DESIGN_SYSTEM v2.10, section 8) ──
    Every timed effect is over within 600ms, delays included, and runs once. The blink is an effect of
    its own: 200ms, after its character has arrived. */
 

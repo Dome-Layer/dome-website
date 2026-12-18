@@ -5,7 +5,7 @@ import { BOX, R, poseFor, type Pose } from './domeGeometry'
 const REACH = 130
 
 /**
- * The dots of the Agents opening while a mouse is over it (DESIGN_SYSTEM v2.8, section 8). At rest
+ * The dots of the Agents opening while a mouse is over it (DESIGN_SYSTEM v2.10, section 8). At rest
  * the drawn SVG shows and nothing runs. When the pointer comes in, this canvas fades over it, the
  * dome turns a little with it, and the dots near it gather and brighten. The loop stops
  * by itself as soon as everything has settled, including under a mouse that lies still.

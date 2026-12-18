@@ -1,10 +1,11 @@
 <!-- Snapshot of dome-docs brand/DESIGN_SYSTEM.md (v2.7, dome-docs 20b1b32), copied 2026-10-30 so sessions
 working in this repo alone can read it. The canonical copy lives in the private dome-docs repo; when the
-two differ, dome-docs wins. Dashes were replaced by colons, commas or 'to' in this copy (house style). -->
+two differ, dome-docs wins. Dashes were replaced by colons, commas or 'to' in this copy (house style).
+The motion rule of v2.10 (section 8, 2026-12-18) is added here; v2.8 and v2.9 are not copied yet. -->
 
-# DOME Design System v2.8
+# DOME Design System v2.7
 **Governance-Driven Operational AI**
-Last updated: December 2026
+Last updated: October 2026
 
 > This file is the single source of truth for all DOME brand and UI decisions.
 > It supersedes DOME_Design_System_v1.0.md and the original extracted system from domelayer.com.
@@ -75,8 +76,8 @@ Last updated: December 2026
 > unchanged and still covers the home hero only. Rationale in `DOME_DECISIONS.md`, 2026-10-28,
 > "The blue surface as a rule".
 
-> **v2.8 (2026-12-18): motion on the Agents page.** Section 8 gains "Motion on the Agents page
-> (v2.8)". The opening of domelayer.com's Agents page is the second place, after the home hero,
+> **v2.10 (2026-12-18): motion on the Agents page.** Section 8 gains "Motion on the Agents page
+> (v2.10)". The opening of domelayer.com's Agents page is the second place, after the home hero,
 > where a scene may answer the pointer; scroll never moves it. The page also sets how the fade-up,
 > the pinned timeline, the characters and the Tools panel move. Approved by Francesco with the plan
 > for the page. Rationale in `DOME_DECISIONS.md`, 2026-12-18.
@@ -1294,7 +1295,7 @@ npm install lucide-react
 > Maximum animation duration: 600ms. Never exceed this in any UI component.
 > (v2.3: scroll-linked and pointer-linked motion in the home hero has no fixed duration, so the
 > ceiling does not apply to it; see "Input-driven motion" below. Its timed parts still keep it.
-> v2.8: the same holds for the opening of the Agents page, pointer only.)
+> v2.10: the same holds for the opening of the Agents page, pointer only.)
 
 ### Easing Tokens
 
@@ -1354,7 +1355,7 @@ export const modalEntrance = {
 The home hero on domelayer.com is the one place where motion leads instead of following a state
 change: a generative particle scene that answers scroll and pointer. The exception covers that
 component only, and only under the conditions below. Anything else that wants the same freedom needs
-its own decision. One has been made since: the opening of the Agents page (v2.8, below).
+its own decision. One has been made since: the opening of the Agents page (v2.10, below).
 
 - **Two scenes, one breakpoint.** "The dome opens" at 768px and up: a dotted hemisphere, the DOME
   mark, that parts to the left and right on scroll. "Signal to record" below 768px: scattered raw
@@ -1384,7 +1385,7 @@ its own decision. One has been made since: the opening of the Agents page (v2.8,
   loop pauses when the hero is off screen or the tab is hidden; device pixel ratio is capped at 2;
   glow comes from pre-rendered sprites, never `shadowBlur`.
 
-### Motion on the Agents page (v2.8)
+### Motion on the Agents page (v2.10)
 
 - **The opening answers the pointer.** With a mouse over it, the dome turns a few degrees as the
   pointer moves, the agents travel with it, and the dots near the pointer gather and brighten. It does not

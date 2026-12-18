@@ -14,7 +14,7 @@ const dots = { fill: 'none', stroke: 'var(--color-text-accent)', strokeLinecap: 
  * copy beside it and the cards below say the same in words. On a phone the names are left to the cards.
  *
  * The agents appear one after another and blink, in CSS so it starts with the first paint and needs
- * no script. With a mouse, the dome follows the pointer (DESIGN_SYSTEM v2.8, section 8). Neither
+ * no script. With a mouse, the dome follows the pointer (DESIGN_SYSTEM v2.10, section 8). Neither
  * happens with reduced motion.
  */
 export function AgentDome() {
