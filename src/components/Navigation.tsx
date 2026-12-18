@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, type MouseEvent } from 'react'
+import { useState, useEffect, useCallback, useRef, type MouseEvent } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Link, useLocation } from 'react-router'
 import { DomeLogo } from './DomeLogo'
@@ -6,17 +6,17 @@ import { ThemeToggle } from './ThemeToggle'
 import { isAuthenticated, clearToken } from '../lib/auth'
 import { HUB_PATH } from '../lib/routes'
 import { LanguageSwitcher } from './LanguageSwitcher'
+import { PhoneTools } from './nav/PhoneTools'
+import { ToolsPanel } from './nav/ToolsPanel'
 import { localizedHref, type RouteId } from '../i18n/routes'
 import { useLocale, useMessages } from '../i18n/useLocale'
 import type { Messages } from '../i18n/messages/types'
 
 /**
- * The project site's primary navigation: Tools, Agent Flow, About, Contact (DOME_DECISIONS
- * 2026-11-02). The service lines and case studies moved to francescoprodomo.com.
+ * The project site's primary navigation: Tools, which opens a list of all seven, then the pages
+ * below (DOME_DECISIONS 2026-12-18). The Agents page joins them once it exists.
  */
 const NAV_ITEMS = [
-  { key: 'tools', route: 'dome' },
-  { key: 'agentFlow', route: 'agentFlow' },
   { key: 'about', route: 'about' },
   { key: 'contact', route: 'contact' },
 ] as const satisfies readonly { key: keyof Messages['nav']; route: RouteId }[]
@@ -43,6 +43,8 @@ const SignOutIcon = (
 export function Navigation({ overSurface = false }: { overSurface?: boolean } = {}) {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [toolsOpen, setToolsOpen] = useState(false)
+  const menuButton = useRef<HTMLButtonElement>(null)
   const location = useLocation()
   const t = useMessages().nav
   const locale = useLocale()
@@ -88,12 +90,12 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
   // The bar sits on the primary on every page (DESIGN_SYSTEM v2.5), so its content uses the
   // re-pointed tokens of `.on-hero-surface`: white wordmark, links and icons, the inverse Sign in.
   // At the top of the home page it is transparent and the hero's surface shows through; everywhere
-  // else, and once the page scrolls, it is solid. With the phone menu open it stays solid over the
-  // page-colour menu. The first render is derived from the path alone, so the prerendered home page
-  // already has the transparent bar and hydration does not flash a solid one.
+  // else, and once the page scrolls, it is solid. With the phone menu or the tools panel open it is
+  // solid over the page-colour menu. The first render is derived from the path alone, so the
+  // prerendered home page already has the transparent bar and hydration does not flash a solid one.
   const homePath = location.pathname.length > 1 ? location.pathname.replace(/\/+$/, '') : location.pathname
   const onHome = homePath === homeHref
-  const surface = (onHome || overSurface) && !scrolled && !mobileOpen ? 'top' : 'bar'
+  const surface = (onHome || overSurface) && !scrolled && !mobileOpen && !toolsOpen ? 'top' : 'bar'
 
   // The logo is a client-side link, so another page opens home at the top. On home itself it scrolls
   // back to the hero instead: a same-URL load would put the page back where it was.
@@ -108,6 +110,18 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : ''
     return () => { document.body.style.overflow = '' }
+  }, [mobileOpen])
+
+  // Escape closes the phone menu too, and hands focus back to its button.
+  useEffect(() => {
+    if (!mobileOpen) return
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return
+      setMobileOpen(false)
+      menuButton.current?.focus()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
   }, [mobileOpen])
 
   return (
@@ -128,6 +142,9 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
           {/* Desktop nav */}
           <div className="hidden lg:flex items-center gap-4">
             <ul className="flex items-center gap-1" role="list">
+              <li>
+                <ToolsPanel open={toolsOpen} onOpenChange={setToolsOpen} />
+              </li>
               {navItems.map((item) => (
                 <li key={item.label}>
                   <Link
@@ -183,6 +200,7 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
             <LanguageSwitcher />
             <ThemeToggle />
             <button
+              ref={menuButton}
               className="relative z-10 flex flex-col justify-center items-center w-10 h-10 gap-[5px]"
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-label={mobileOpen ? t.closeMenu : t.openMenu}
@@ -211,46 +229,55 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 bg-[var(--color-bg-base)] flex flex-col justify-center items-center lg:hidden"
+            className="fixed inset-0 z-40 overflow-y-auto bg-[var(--color-bg-base)] pt-[calc(4rem+var(--dome-banner-h,0px))] lg:hidden"
           >
-            <nav>
-              <ul className="flex flex-col items-center gap-4" role="list">
+            <nav className="px-6 pb-10 pt-4 sm:px-8">
+              <ul className="flex flex-col" role="list">
+                <motion.li
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                >
+                  <PhoneTools onNavigate={() => setMobileOpen(false)} />
+                </motion.li>
                 {navItems.map((item, i) => (
                   <motion.li
                     key={item.label}
+                    className="border-t border-[var(--color-border-default)]"
                     initial={{ opacity: 0, y: 16 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{
                       duration: 0.35,
-                      delay: i * 0.05,
+                      delay: (i + 1) * 0.05,
                       ease: [0.16, 1, 0.3, 1],
                     }}
                   >
                     <Link
                       to={item.to}
                       onClick={() => setMobileOpen(false)}
-                      className="text-2xl font-semibold text-[var(--color-text-primary)] hover:text-[var(--color-text-accent)] transition-colors tracking-tight"
+                      aria-current={location.pathname === item.to ? 'page' : undefined}
+                      className="flex min-h-[60px] items-center text-2xl font-semibold tracking-tight text-[var(--color-text-primary)] transition-colors hover:text-[var(--color-text-accent)] aria-[current=page]:underline aria-[current=page]:decoration-2 aria-[current=page]:underline-offset-8"
                     >
                       {item.label}
                     </Link>
                   </motion.li>
                 ))}
                 <motion.li
-                  className="mt-6"
+                  className="border-t border-[var(--color-border-default)] pt-5"
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{
                     duration: 0.35,
-                    delay: navItems.length * 0.05,
+                    delay: (navItems.length + 1) * 0.05,
                     ease: [0.16, 1, 0.3, 1],
                   }}
                 >
                   {authed ? (
-                    <div className="flex flex-col items-center gap-3">
+                    <div className="flex flex-col gap-3">
                       <a
                         href={HUB_PATH}
                         onClick={() => setMobileOpen(false)}
-                        className="inline-flex items-center gap-2 px-8 py-3.5 text-[13px] font-semibold bg-[var(--color-accent)] text-[var(--color-text-on-accent)] rounded-lg hover:bg-[var(--color-accent-hover)] active:bg-[var(--color-accent-active)]"
+                        className="flex w-full items-center justify-center gap-2 px-8 py-3.5 text-[13px] font-semibold bg-[var(--color-accent)] text-[var(--color-text-on-accent)] rounded-lg hover:bg-[var(--color-accent-hover)] active:bg-[var(--color-accent-active)]"
                       >
                         {UserIcon}
                         {t.yourTools}
@@ -260,7 +287,7 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
                           setMobileOpen(false)
                           handleSignOut()
                         }}
-                        className="inline-flex items-center gap-2 px-8 py-3 text-[13px] font-semibold text-[var(--color-text-secondary)] border border-[var(--color-border-default)] rounded-lg hover:text-[var(--color-text-primary)] hover:border-[var(--color-border-strong)] transition-colors duration-150"
+                        className="flex w-full items-center justify-center gap-2 px-8 py-3 text-[13px] font-semibold text-[var(--color-text-secondary)] border border-[var(--color-border-default)] rounded-lg hover:text-[var(--color-text-primary)] hover:border-[var(--color-border-strong)] transition-colors duration-150"
                       >
                         {SignOutIcon}
                         {t.signOut}
@@ -270,7 +297,7 @@ export function Navigation({ overSurface = false }: { overSurface?: boolean } = 
                     <a
                       href={loginHref}
                       onClick={() => setMobileOpen(false)}
-                      className="inline-flex items-center gap-2 px-8 py-3.5 text-[13px] font-semibold bg-[var(--color-accent)] text-[var(--color-text-on-accent)] rounded-lg hover:bg-[var(--color-accent-hover)] active:bg-[var(--color-accent-active)]"
+                      className="flex w-full items-center justify-center gap-2 px-8 py-3.5 text-[13px] font-semibold bg-[var(--color-accent)] text-[var(--color-text-on-accent)] rounded-lg hover:bg-[var(--color-accent-hover)] active:bg-[var(--color-accent-active)]"
                     >
                       {UserIcon}
                       {t.signIn}

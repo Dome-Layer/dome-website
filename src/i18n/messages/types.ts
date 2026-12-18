@@ -1,4 +1,5 @@
 import type { DescribedMediaId } from '../../content/media'
+import type { MenuToolId, ToolGroupKey } from '../../lib/toolMenu'
 import type { Locale } from '../locales'
 import type { RouteId } from '../routes'
 
@@ -164,11 +165,18 @@ export interface Messages {
   }
   nav: {
     homeLabel: string
-    /** The tools page (/dome). */
+    /** Names the tools menu in the top bar, and the tools column of the footer. */
     tools: string
-    agentFlow: string
-    /** Footer link to the Open Data tool page. */
-    openData: string
+    /** What a visitor needs to open each group of tools in the menu. */
+    toolGroups: Record<ToolGroupKey, string>
+    /** One short line under each tool's name in the desktop panel (the names come from `meta`). */
+    toolLines: Record<MenuToolId, string>
+    /** Link from the menu to the tools page (/dome). */
+    allTools: string
+    /** Link from the menu to the Agent Flow section of the tools page. */
+    toolsTogether: string
+    /** The card in the desktop panel that opens the live Open Data dashboard. */
+    featured: { title: string; body: string }
     dome: string
     about: string
     contact: string

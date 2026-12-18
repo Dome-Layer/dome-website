@@ -6,6 +6,7 @@ import { PUBLISHED_LOCALES } from '../i18n/published'
 import { localizedHref, routeIdFromPath } from '../i18n/routes'
 import { useLocale, useMessages } from '../i18n/useLocale'
 import { track } from '../lib/analytics'
+import { Chevron } from './nav/Chevron'
 
 interface LanguageSwitcherProps {
   className?: string
@@ -128,20 +129,7 @@ function LanguageMenu({ locale, published, href, className }: LanguageMenuProps)
         className={control}
       >
         {code}
-        <svg
-          width="10"
-          height="10"
-          viewBox="0 0 10 10"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-          className={`transition-transform duration-150 motion-reduce:transition-none ${open ? 'rotate-180' : ''}`}
-        >
-          <polyline points="2 3.5 5 6.5 8 3.5" />
-        </svg>
+        <Chevron open={open} />
       </button>
       {/* On the page colour, not the bar's blue: .on-page-surface restores the page tokens here. */}
       <div

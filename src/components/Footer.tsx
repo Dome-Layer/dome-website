@@ -4,12 +4,13 @@ import { localizedHref } from '../i18n/routes'
 import { COMPANY } from '../lib/company'
 import { LINKEDIN_URL } from '../lib/structuredData'
 import { FRANCESCO_SITE_URL, GITHUB_URL } from '../lib/project'
+import { MENU_TOOLS } from '../lib/toolMenu'
 import { useLocale, useMessages } from '../i18n/useLocale'
 
 /**
- * The site footer: brand, the project's pages, the links off the site, and the legal line. The
- * hire link stays quiet: "Work with Francesco" here and one line above the footer on the pages
- * that have it (DOME_DECISIONS 2026-11-02).
+ * The site footer: brand, the seven tools, the project's pages, the links off the site, and the
+ * legal line. The hire link stays quiet: "Work with Francesco" here and one line above the footer on
+ * the pages that have it (DOME_DECISIONS 2026-11-02).
  *
  * The legal line identifies the business on every page, as Italian law asks of a business website
  * (D.Lgs. 70/2003 art. 7): name, VAT number, domicile, email and certified email (PEC). The domicile
@@ -24,11 +25,12 @@ export function Footer() {
 
   const columns = [
     {
+      heading: messages.nav.tools,
+      links: MENU_TOOLS.map((tool) => ({ href: localizedHref(tool, locale), label: messages.meta[tool].name })),
+    },
+    {
       heading: t.project,
       links: [
-        { href: localizedHref('dome', locale), label: messages.nav.tools },
-        { href: localizedHref('agentFlow', locale), label: messages.nav.agentFlow },
-        { href: localizedHref('openData', locale), label: messages.nav.openData },
         { href: localizedHref('about', locale), label: messages.nav.about },
         { href: localizedHref('contact', locale), label: messages.nav.contact },
       ],
@@ -46,21 +48,26 @@ export function Footer() {
   return (
     <footer className="bg-dome-void border-t border-dome-dark-edge py-16 lg:py-20">
       <Container>
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-3 lg:gap-16">
-          <div className="lg:col-span-2">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
+          <div>
             <DomeLogo size="md" color="#FFFFFF" />
             <p className="mt-4 max-w-md text-body-sm text-dome-nickel">{t.tagline}</p>
           </div>
 
-          <nav className="grid grid-cols-2 gap-8 text-body-sm" aria-label={t.navLabel}>
+          <nav className="grid grid-cols-2 grid-rows-[auto_1fr] gap-x-8 gap-y-10 text-body-sm sm:grid-cols-3 sm:grid-rows-none" aria-label={t.navLabel}>
             {columns.map((column) => (
-              <div key={column.heading} className="flex flex-col gap-3">
+              // On a phone the long tools column takes the left side and the two short ones stack beside it.
+              <div key={column.heading} className="flex flex-col gap-3 first:row-span-2 sm:first:row-span-1">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-dome-nickel">{column.heading}</p>
-                {column.links.map((link) => (
-                  <a key={link.href} href={link.href} className="text-[#F5F5F5] transition-colors hover:text-dome-signal-blue">
-                    {link.label}
-                  </a>
-                ))}
+                <ul role="list" className="flex flex-col gap-3">
+                  {column.links.map((link) => (
+                    <li key={link.href}>
+                      <a href={link.href} className="text-[#F5F5F5] transition-colors hover:text-dome-signal-blue">
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </nav>

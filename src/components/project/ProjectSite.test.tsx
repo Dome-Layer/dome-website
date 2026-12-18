@@ -5,6 +5,8 @@ import { MemoryRouter } from 'react-router'
 import { ThemeProvider } from '../../lib/ThemeContext'
 import { LOCALES } from '../../i18n/locales'
 import { MESSAGES } from '../../i18n/messages'
+import { localizedHref } from '../../i18n/routes'
+import { MENU_TOOLS } from '../../lib/toolMenu'
 import { Footer } from '../Footer'
 import { Navigation } from '../Navigation'
 import { ContactForm } from '../page/ContactForm'
@@ -16,7 +18,7 @@ afterEach(() => {
 })
 
 describe('the top bar', () => {
-  it('offers Tools, Agent Flow, About and Contact, and no consulting pages', () => {
+  it('offers every tool, the tools page, About and Contact in the prerendered page, and no consulting pages', () => {
     const html = renderToString(
       <ThemeProvider>
         <MemoryRouter initialEntries={['/about']}>
@@ -24,13 +26,13 @@ describe('the top bar', () => {
         </MemoryRouter>
       </ThemeProvider>,
     )
-    for (const href of ['/dome', '/dome/agent-flow', '/about', '/contact']) expect(html).toContain(`href="${href}"`)
+    for (const href of ['/dome', ...MENU_TOOLS.map((tool) => localizedHref(tool, 'en')), '/about', '/contact']) expect(html).toContain(`href="${href}"`)
     for (const href of ['/services/', '/case-studies']) expect(html).not.toContain(`href="${href}`)
   })
 })
 
 describe('the footer', () => {
-  it('lists the project pages, then the links off the site, the hire link among them', () => {
+  it('lists the seven tools, the project pages, then the links off the site, the hire link among them', () => {
     render(
       <MemoryRouter initialEntries={['/it']}>
         <Footer />
@@ -39,9 +41,13 @@ describe('the footer', () => {
     const nav = screen.getByRole('navigation')
     const hrefs = within(nav).getAllByRole('link').map((a) => a.getAttribute('href'))
     expect(hrefs).toEqual([
-      '/it/dome',
-      '/it/dome/agent-flow',
+      '/it/dome/process-analyzer',
+      '/it/dome/llm-council',
+      '/it/dome/document-intelligence',
+      '/it/dome/data-intelligence',
+      '/it/dome/governance-dashboard',
       '/it/dome/open-data',
+      '/it/dome/agent-flow',
       '/it/chi-siamo',
       '/it/contatti',
       'https://francescoprodomo.com',
