@@ -5,6 +5,7 @@ import { ToolIcon } from './ToolIcon'
 import { ForwardLink } from '../ui/Button'
 import { localizedHref } from '../../i18n/routes'
 import { useLocale, useMessages } from '../../i18n/useLocale'
+import { OPEN_DATA_HOST } from '../../lib/openData'
 import { RUN_ANCHOR } from '../../lib/project'
 import { useToolHref } from '../../lib/tools'
 import { isToolsPath, TOOL_GROUPS, type MenuToolId, type ToolGroupKey } from '../../lib/toolMenu'
@@ -30,7 +31,7 @@ export function ToolsPanel({ open, onOpenChange }: ToolsPanelProps) {
   const root = useRef<HTMLDivElement>(null)
   const button = useRef<HTMLButtonElement>(null)
   const panelId = useId()
-  const openDataHref = useToolHref('opendata.domelayer.com')
+  const openDataHref = useToolHref(OPEN_DATA_HOST)
 
   useEffect(() => {
     if (!open) return

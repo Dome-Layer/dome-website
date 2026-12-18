@@ -10,6 +10,12 @@
  * cannot drift apart.
  */
 
+/** The dashboard's own host. */
+export const OPEN_DATA_HOST = 'opendata.domelayer.com'
+
+/** The dashboard's screenshot in public/screens, as `ToolScreen` takes it. */
+export const OPEN_DATA_SCREEN = { slug: 'open-data', width: 1600, height: 956 } as const
+
 export const LATEST_PATH = '/api/open-data/latest'
 
 /** How many insights the tool page shows ("what it found this week", canvas signed off 2026-11-25). */

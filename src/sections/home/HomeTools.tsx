@@ -1,21 +1,12 @@
+import { Link } from 'react-router'
 import { MediaSplit } from '../../components/media/MediaSplit'
 import { ForwardLink } from '../../components/ui/Button'
 import { Eyebrow } from '../../components/ui/Eyebrow'
-import { localizedHref, type RouteId } from '../../i18n/routes'
+import { localizedHref } from '../../i18n/routes'
 import { useLocale, useMessages } from '../../i18n/useLocale'
+import { MENU_TOOLS } from '../../lib/toolMenu'
 
-/** In the order of the method, the dashboard and Agent Flow last, then the public Open Data dashboard. */
-const TOOLS: readonly RouteId[] = [
-  'processAnalyzer',
-  'llmCouncil',
-  'documentIntelligence',
-  'dataIntelligence',
-  'governanceDashboard',
-  'agentFlow',
-  'openData',
-]
-
-/** The tools at a glance, beside the tablet picture; the link goes on to the tools page. */
+/** The tools at a glance, each a link to its page, beside the tablet picture; then on to the tools page. */
 export function HomeTools() {
   const locale = useLocale()
   const messages = useMessages()
@@ -38,12 +29,14 @@ export function HomeTools() {
         <h2 className="text-[32px] font-bold leading-[1.15] tracking-[-0.025em] md:text-[40px]">{t.heading}</h2>
         <p className="text-[17px] leading-[1.7] text-[var(--color-text-secondary)]">{t.lead}</p>
         <ul className="flex flex-wrap gap-2">
-          {TOOLS.map((id) => (
-            <li
-              key={id}
-              className="rounded-full border border-[var(--color-border-strong)] bg-[var(--color-bg-base)] px-3 py-1.5 text-[13px] font-medium"
-            >
-              {messages.meta[id].name}
+          {MENU_TOOLS.map((id) => (
+            <li key={id}>
+              <Link
+                to={localizedHref(id, locale)}
+                className="inline-flex min-h-9 items-center rounded-full border border-[var(--color-border-strong)] bg-[var(--color-bg-base)] px-3.5 text-[13px] font-medium transition-colors duration-150 hover:border-[var(--color-accent)] hover:text-[var(--color-text-accent)]"
+              >
+                {messages.meta[id].name}
+              </Link>
             </li>
           ))}
         </ul>

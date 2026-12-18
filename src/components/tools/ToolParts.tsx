@@ -21,7 +21,20 @@ function srcSet(slug: string, theme: 'dark' | 'light', ext: 'avif' | 'jpg') {
  * The real tool in a browser frame. Both themes ship and the page's own theme picks one, through
  * `[data-theme]` like the rest of the site, so the screenshot always matches what the reader sees.
  */
-export function ToolScreen({ screen, alt, caption, label }: { screen: Screen; alt: string; caption: string; label: string }) {
+export function ToolScreen({
+  screen,
+  alt,
+  caption,
+  label,
+  lazy = false,
+}: {
+  screen: Screen
+  alt: string
+  caption: string
+  label: string
+  /** For a screenshot further down a page: load it when the reader gets near it. */
+  lazy?: boolean
+}) {
   const sizes = '(min-width: 1024px) 760px, 100vw'
   const picture = (theme: 'dark' | 'light', className: string) => (
     <picture className={className}>
@@ -33,6 +46,7 @@ export function ToolScreen({ screen, alt, caption, label }: { screen: Screen; al
         width={screen.width}
         height={screen.height}
         alt={alt}
+        loading={lazy ? 'lazy' : undefined}
         className="block h-auto w-full"
       />
     </picture>

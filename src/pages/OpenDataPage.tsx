@@ -12,15 +12,13 @@ import {
   ToolSectionHeading,
 } from '../components/tools/ToolParts'
 import { useToolHref } from '../lib/tools'
-import { LATEST_PATH, type Latest } from '../lib/openData'
+import { LATEST_PATH, OPEN_DATA_HOST, OPEN_DATA_SCREEN, type Latest } from '../lib/openData'
 import { localizedHref } from '../i18n/routes'
 import { useLocale, useMessages } from '../i18n/useLocale'
 import { routeMeta } from '../lib/seo'
 
 export const meta = routeMeta('openData')
 
-const HOST = 'opendata.domelayer.com'
-const SCREEN = { slug: 'open-data', width: 1600, height: 956 } as const
 const ACCENT = 'text-[var(--color-text-accent)]'
 const ARTICLE_URL = 'https://francescoprodomo.com/insights/what-your-model-actually-saw'
 
@@ -120,7 +118,7 @@ export default function OpenDataPage() {
   const messages = useMessages()
   const text = messages.pages.openData
   const name = messages.meta.openData.name
-  const href = useToolHref(HOST)
+  const href = useToolHref(OPEN_DATA_HOST)
 
   return (
     <PublicPage>
@@ -146,7 +144,7 @@ export default function OpenDataPage() {
             </a>
           </>
         }
-        screen={<ToolScreen screen={SCREEN} alt={text.shot.alt} caption={text.shot.caption} label={HOST} />}
+        screen={<ToolScreen screen={OPEN_DATA_SCREEN} alt={text.shot.alt} caption={text.shot.caption} label={OPEN_DATA_HOST} />}
       />
 
       <section aria-labelledby="why-heading" className="border-t border-[var(--color-border-subtle)] py-20 md:py-24">
