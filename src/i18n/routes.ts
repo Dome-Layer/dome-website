@@ -18,8 +18,8 @@ interface PublicRoute {
  * The locale redirect picks it up from here.
  */
 export const PUBLIC_ROUTES = {
-  home: { file: 'pages/HomePage.tsx', path: { en: '/', it: '/it', nl: '/nl', de: '/de' }, updatedAt: '2026-11-03' },
-  dome: { file: 'pages/DomePage.tsx', path: { en: '/dome', it: '/it/dome', nl: '/nl/dome', de: '/de/dome' }, updatedAt: '2026-12-01' },
+  home: { file: 'pages/HomePage.tsx', path: { en: '/', it: '/it', nl: '/nl', de: '/de' }, updatedAt: '2026-12-18' },
+  dome: { file: 'pages/DomePage.tsx', path: { en: '/dome', it: '/it/dome', nl: '/nl/dome', de: '/de/dome' }, updatedAt: '2026-12-18' },
   processAnalyzer: {
     file: 'pages/ProcessAnalyzerPage.tsx',
     path: { en: '/dome/process-analyzer', it: '/it/dome/process-analyzer', nl: '/nl/dome/process-analyzer', de: '/de/dome/process-analyzer' },
@@ -55,7 +55,7 @@ export const PUBLIC_ROUTES = {
     path: { en: '/dome/open-data', it: '/it/dome/open-data', nl: '/nl/dome/open-data', de: '/de/dome/open-data' },
     updatedAt: '2026-12-01',
   },
-  about: { file: 'pages/AboutPage.tsx', path: { en: '/about', it: '/it/chi-siamo', nl: '/nl/over-ons', de: '/de/ueber-uns' }, updatedAt: '2026-11-03' },
+  about: { file: 'pages/AboutPage.tsx', path: { en: '/about', it: '/it/chi-siamo', nl: '/nl/over-ons', de: '/de/ueber-uns' }, updatedAt: '2026-12-18' },
   contact: { file: 'pages/ContactPage.tsx', path: { en: '/contact', it: '/it/contatti', nl: '/nl/contact', de: '/de/kontakt' }, updatedAt: '2026-11-03' },
   privacy: { file: 'pages/PrivacyPage.tsx', path: { en: '/privacy', it: '/it/privacy', nl: '/nl/privacy', de: '/de/datenschutz' }, updatedAt: '2026-11-03' },
   terms: { file: 'pages/TermsPage.tsx', path: { en: '/terms', it: '/it/termini', nl: '/nl/voorwaarden', de: '/de/nutzungsbedingungen' }, updatedAt: '2026-09-28' },

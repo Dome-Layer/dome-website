@@ -12,7 +12,7 @@ export const nl: Messages = {
     description:
       'DOME is een persoonlijk project van Francesco Prodomo, gevestigd in Florence: werkende AI-tools die laten zien hoe AI binnen gereguleerde processen kan werken en daarbij controleerbaar, meetbaar en uitlegbaar blijft. Elke tool legt zijn beslissingen vast in één audittrail.',
     llmsIntro:
-      'DOME is een set AI-tools die één persoon, Francesco Prodomo, bouwt en beheert als project over AI met governance. Elke tool dekt één fase van een methode (discover, orchestrate, model, execute): procesanalyse, een raad van meerdere AI-modellen, document- en data-intelligence, en Agent Flow, een gecontroleerde workflow van factuur tot goedkeuring. Elke tool legt zijn beslissingen vast in één audittrail, zichtbaar in het Governance Dashboard, en een medewerker op naam keurt goed waar het beleid dat eist. Vijf tools zijn na het inloggen gratis te proberen; Agent Flow draait als besloten demo. Elke wijziging aan een tool doorstaat geautomatiseerde tests en beveiligingscontroles voordat die live gaat. Het advieswerk van Francesco staat op francescoprodomo.com.',
+      'DOME is een set AI-tools die één persoon, Francesco Prodomo, bouwt en beheert als project over AI met governance. Elke tool dekt één fase van een methode (discover, orchestrate, model, execute): procesanalyse, een raad van meerdere AI-modellen, document- en data-intelligence, en Agent Flow, een gecontroleerde workflow van factuur tot goedkeuring. Elke tool legt zijn beslissingen vast in één audittrail, zichtbaar in het Governance Dashboard, en een medewerker op naam keurt goed waar het beleid dat eist. Vijf tools zijn na het inloggen gratis te proberen; voor Open Data, een openbaar dashboard, is inloggen niet nodig; Agent Flow draait als besloten demo. Elke wijziging aan een tool doorstaat geautomatiseerde tests en beveiligingscontroles voordat die live gaat. Het advieswerk van Francesco staat op francescoprodomo.com.',
     llmsSections: { pages: 'Pagina’s', tools: 'De tools', legal: 'Juridisch' },
     knowsAbout: ['AI-governance', 'Gecontroleerde AI-workflows', 'Audittrails voor AI', 'Goedkeuring door een mens', 'Document intelligence', 'Procesanalyse', 'AI-review met meerdere modellen', 'Designsystemen'],
   },
@@ -114,7 +114,7 @@ openData: {
       description:
         'Een persoonlijk project van Francesco Prodomo: werkende AI-tools die laten zien hoe AI in gereguleerde processen controleerbaar en uitlegbaar blijft.',
       ogDescription:
-        'Zes AI-tools en één audittrail. Probeer ze gratis, of bekijk hoe een factuur van binnenkomst bij een goedkeurder op naam komt.',
+        'Zeven AI-tools en één audittrail. Probeer ze gratis, of bekijk hoe een factuur van binnenkomst bij een goedkeurder op naam komt.',
       twitterDescription: 'Werkende AI-tools die u kunt controleren. Gratis te proberen.',
       imageAlt: 'DOME: werkende AI-tools die u kunt controleren',
     },
@@ -122,9 +122,9 @@ openData: {
       name: 'Tools',
       title: 'De tools: AI met governance om te proberen | DOME',
       description:
-        'Zes werkende tools, van procesverkenning tot controleerbare uitvoering: vijf open voor iedereen die inlogt, en Agent Flow als besloten demo.',
+        'Zeven tools, van procesverkenning tot controleerbare uitvoering: vijf gratis na inloggen, Open Data voor iedereen, Agent Flow als besloten demo.',
       ogDescription:
-        'Procesanalyse, document- en data-intelligence, een raad van meerdere AI-modellen, een gecontroleerde agentworkflow en een governancedashboard.',
+        'Procesanalyse, document- en data-intelligence, een raad van meerdere AI-modellen, een gecontroleerde factuurworkflow, een governancedashboard en een dashboard met openbare data.',
       imageAlt: 'De DOME-tools',
     },
     processAnalyzer: {
@@ -196,7 +196,7 @@ openData: {
       description:
         'Waarom DOME bestaat en wie het bouwt: een persoonlijk project van Francesco Prodomo over AI die binnen gereguleerde processen controleerbaar blijft.',
       ogDescription:
-        'Zes tools, vier talen en één audittrail, gebouwd door één persoon.',
+        'Zeven tools, vier talen en één audittrail, gebouwd door één persoon.',
       imageAlt: 'Over DOME',
     },
     contact: {
@@ -411,7 +411,7 @@ openData: {
       tools: {
         eyebrow: 'De tools',
         heading: 'Werkende tools, open voor iedereen die inlogt.',
-        lead: 'De tools dekken de weg van procesverkenning tot controleerbare uitvoering. Vijf zijn vrij te proberen; Agent Flow draait als besloten demo.',
+        lead: 'De tools dekken de weg van procesverkenning tot controleerbare uitvoering. Vijf zijn na het inloggen gratis te proberen, voor Open Data hoeft u niet in te loggen, en Agent Flow draait als besloten demo.',
         all: 'Bekijk alle tools',
       },
       run: {
@@ -422,7 +422,7 @@ openData: {
       },
       closing: {
         heading: 'Probeer een tool, of bekijk de doorloop.',
-        body: 'Vijf tools staan open voor iedereen die inlogt. Agent Flow draait als besloten demo: bekijk hoe het werkt, of vraag toegang aan.',
+        body: 'Vijf tools staan open voor iedereen die inlogt, en voor Open Data is inloggen niet nodig. Agent Flow draait als besloten demo: bekijk hoe het werkt, of vraag toegang aan.',
       },
       hire: 'Wilt u met Francesco samenwerken? Zijn advieswerk staat op',
     },
@@ -430,7 +430,7 @@ openData: {
       hero: {
         eyebrow: 'De tools',
         heading: 'Werkende AI-tools voor gecontroleerde automatisering.',
-        lead: 'DOME is een set tools die ik bouw en beheer om te laten zien hoe AI met governance er in de praktijk uitziet. Vijf zijn live; de zesde, Agent Flow, draait als besloten demo.',
+        lead: 'DOME is een set tools die ik bouw en beheer om te laten zien hoe AI met governance er in de praktijk uitziet. Vijf zijn te proberen na het inloggen, Open Data is open voor iedereen, en Agent Flow draait als besloten demo.',
         primary: 'Log in en probeer ze',
         secondary: 'Bekijk de doorloop',
         note: 'Gratis. Log in met een magic link, Google of GitHub; geen wachtwoord om te onthouden.',
@@ -463,7 +463,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Wat er bewoog in openbare data, cijfer voor cijfer gecontroleerd.',
-        lead: 'Een openbaar dashboard naast de tools: code volgt valuta’s en grondstofprijzen, AI beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
+        lead: 'Een openbaar dashboard: code volgt valuta’s en grondstofprijzen, AI beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
         open: 'Open het dashboard',
         details: 'Zo werkt het',
       },
@@ -499,7 +499,7 @@ openData: {
         ],
       },
       facts: [
-        { figure: '6', label: 'tools: vijf open voor iedereen die inlogt, één besloten demo' },
+        { figure: '7', label: 'tools: vijf open voor iedereen die inlogt, één open voor iedereen, één besloten demo' },
         { figure: '4', label: 'talen op deze site: Engels, Italiaans, Nederlands en Duits' },
         { figure: '1', label: 'audittrail die alle tools delen' },
       ],
@@ -514,7 +514,7 @@ openData: {
       },
       closing: {
         heading: 'Probeer een tool, of bekijk de doorloop.',
-        body: 'Vijf tools staan open voor iedereen die inlogt. Agent Flow draait als besloten demo: bekijk hoe het werkt, of vraag toegang aan.',
+        body: 'Vijf tools staan open voor iedereen die inlogt, en voor Open Data is inloggen niet nodig. Agent Flow draait als besloten demo: bekijk hoe het werkt, of vraag toegang aan.',
       },
     },
     contact: {

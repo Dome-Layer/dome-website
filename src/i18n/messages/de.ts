@@ -14,7 +14,7 @@ export const de: Messages = {
     description:
       'DOME ist ein persönliches Projekt von Francesco Prodomo mit Sitz in Florenz: funktionierende KI-Tools, die zeigen, wie KI in regulierten Prozessen arbeiten und dabei kontrolliert, messbar und erklärbar bleiben kann. Jedes Tool hält seine Entscheidungen in einem gemeinsamen Audit-Trail fest.',
     llmsIntro:
-      'DOME ist eine Reihe von KI-Tools, die eine einzelne Person, Francesco Prodomo, als Projekt zu kontrollierter KI entwickelt und betreibt. Jedes Tool deckt eine Phase einer Methode ab (discover, orchestrate, model, execute): Prozessanalyse, ein Rat aus mehreren KI-Modellen, Dokumenten- und Datenanalyse sowie Agent Flow, ein kontrollierter Workflow von der Rechnung bis zur Freigabe. Jedes Tool hält seine Entscheidungen in einem gemeinsamen Audit-Trail fest, sichtbar im Governance Dashboard, und eine namentlich benannte Person gibt frei, wo die Richtlinie es verlangt. Fünf Tools lassen sich nach der Anmeldung kostenlos ausprobieren; Agent Flow läuft als private Demo. Jede Änderung an einem Tool besteht automatisierte Tests und Sicherheitsprüfungen, bevor sie live geht. Francescos Beratung finden Sie auf francescoprodomo.com.',
+      'DOME ist eine Reihe von KI-Tools, die eine einzelne Person, Francesco Prodomo, als Projekt zu kontrollierter KI entwickelt und betreibt. Jedes Tool deckt eine Phase einer Methode ab (discover, orchestrate, model, execute): Prozessanalyse, ein Rat aus mehreren KI-Modellen, Dokumenten- und Datenanalyse sowie Agent Flow, ein kontrollierter Workflow von der Rechnung bis zur Freigabe. Jedes Tool hält seine Entscheidungen in einem gemeinsamen Audit-Trail fest, sichtbar im Governance Dashboard, und eine namentlich benannte Person gibt frei, wo die Richtlinie es verlangt. Fünf Tools lassen sich nach der Anmeldung kostenlos ausprobieren; Open Data, ein öffentliches Dashboard, braucht keine Anmeldung; Agent Flow läuft als private Demo. Jede Änderung an einem Tool besteht automatisierte Tests und Sicherheitsprüfungen, bevor sie live geht. Francescos Beratung finden Sie auf francescoprodomo.com.',
     llmsSections: { pages: 'Seiten', tools: 'Die Tools', legal: 'Rechtliches' },
     knowsAbout: ['KI-Governance', 'Kontrollierte KI-Workflows', 'Audit-Trails für KI', 'Freigabe durch einen Menschen', 'Document Intelligence', 'Prozessanalyse', 'KI-Prüfung mit mehreren Modellen', 'Designsysteme'],
   },
@@ -116,7 +116,7 @@ openData: {
       description:
         'Ein persönliches Projekt von Francesco Prodomo: funktionierende KI-Tools, die zeigen, wie KI in regulierten Prozessen kontrolliert und erklärbar bleibt.',
       ogDescription:
-        'Sechs KI-Tools und ein Audit-Trail. Probieren Sie sie kostenlos aus, oder sehen Sie, wie eine Rechnung vom Eingang zu einer namentlich benannten Freigabe gelangt.',
+        'Sieben KI-Tools und ein Audit-Trail. Probieren Sie sie kostenlos aus, oder sehen Sie, wie eine Rechnung vom Eingang zu einer namentlich benannten Freigabe gelangt.',
       twitterDescription: 'Funktionierende KI-Tools, die Sie prüfen können. Kostenlos ausprobieren.',
       imageAlt: 'DOME: funktionierende KI-Tools, die Sie prüfen können',
     },
@@ -124,9 +124,9 @@ openData: {
       name: 'Tools',
       title: 'Die Tools: kontrollierte KI zum Ausprobieren | DOME',
       description:
-        'Sechs funktionierende Tools, von der Prozesserfassung bis zur nachvollziehbaren Ausführung: fünf offen nach Anmeldung, Agent Flow als private Demo.',
+        'Sieben Tools, von der Prozesserfassung bis zur nachvollziehbaren Ausführung: fünf nach Anmeldung, Open Data für alle, Agent Flow als private Demo.',
       ogDescription:
-        'Prozessanalyse, Dokumenten- und Datenanalyse, ein Rat aus mehreren KI-Modellen, ein kontrollierter Agenten-Workflow und ein Governance-Dashboard.',
+        'Prozessanalyse, Dokumenten- und Datenanalyse, ein Rat aus mehreren KI-Modellen, ein kontrollierter Rechnungs-Workflow, ein Governance-Dashboard und eines für öffentliche Daten.',
       imageAlt: 'Die DOME-Tools',
     },
     processAnalyzer: {
@@ -198,7 +198,7 @@ openData: {
       description:
         'Warum es DOME gibt und wer es baut: ein persönliches Projekt von Francesco Prodomo zu KI, die in regulierten Prozessen kontrolliert bleibt.',
       ogDescription:
-        'Sechs Tools, vier Sprachen und ein Audit-Trail, gebaut von einer Person.',
+        'Sieben Tools, vier Sprachen und ein Audit-Trail, gebaut von einer Person.',
       imageAlt: 'Über DOME',
     },
     contact: {
@@ -413,7 +413,7 @@ openData: {
       tools: {
         eyebrow: 'Die Tools',
         heading: 'Funktionierende Tools, offen für alle, die sich anmelden.',
-        lead: 'Die Tools decken den Weg von der Prozesserfassung bis zur nachvollziehbaren Ausführung ab. Fünf lassen sich ausprobieren; Agent Flow läuft als private Demo.',
+        lead: 'Die Tools decken den Weg von der Prozesserfassung bis zur nachvollziehbaren Ausführung ab. Fünf lassen sich nach der Anmeldung kostenlos ausprobieren, Open Data ist ohne Anmeldung offen, und Agent Flow läuft als private Demo.',
         all: 'Alle Tools ansehen',
       },
       run: {
@@ -424,7 +424,7 @@ openData: {
       },
       closing: {
         heading: 'Probieren Sie ein Tool aus, oder sehen Sie sich den Ablauf an.',
-        body: 'Fünf Tools stehen allen offen, die sich anmelden. Agent Flow läuft als private Demo: Sehen Sie sich an, wie es funktioniert, oder fragen Sie Zugang an.',
+        body: 'Fünf Tools stehen allen offen, die sich anmelden, und Open Data braucht keine Anmeldung. Agent Flow läuft als private Demo: Sehen Sie sich an, wie es funktioniert, oder fragen Sie Zugang an.',
       },
       hire: 'Sie möchten mit Francesco zusammenarbeiten? Seine Beratung finden Sie auf',
     },
@@ -432,7 +432,7 @@ openData: {
       hero: {
         eyebrow: 'Die Tools',
         heading: 'Funktionierende KI-Tools für kontrollierte Automatisierung.',
-        lead: 'DOME ist eine Reihe von Tools, die ich entwickle und betreibe, um zu zeigen, wie kontrollierte KI in der Praxis aussieht. Fünf sind live; das sechste, Agent Flow, läuft als private Demo.',
+        lead: 'DOME ist eine Reihe von Tools, die ich entwickle und betreibe, um zu zeigen, wie kontrollierte KI in der Praxis aussieht. Fünf sind nach der Anmeldung offen, Open Data steht allen offen, und Agent Flow läuft als private Demo.',
         primary: 'Anmelden und ausprobieren',
         secondary: 'Ablauf ansehen',
         note: 'Kostenlos. Anmeldung per Magic Link, Google oder GitHub; kein Passwort, das Sie sich merken müssen.',
@@ -465,7 +465,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Was sich in öffentlichen Daten bewegt hat, Zahl für Zahl geprüft.',
-        lead: 'Ein öffentliches Dashboard neben den Tools: Code verfolgt Währungen und Rohstoffpreise, KI beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
+        lead: 'Ein öffentliches Dashboard: Code verfolgt Währungen und Rohstoffpreise, KI beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
         open: 'Dashboard öffnen',
         details: 'So funktioniert es',
       },
@@ -501,7 +501,7 @@ openData: {
         ],
       },
       facts: [
-        { figure: '6', label: 'Tools: fünf offen für alle, die sich anmelden, eine private Demo' },
+        { figure: '7', label: 'Tools: fünf offen nach Anmeldung, eines offen für alle, eine private Demo' },
         { figure: '4', label: 'Sprachen auf dieser Website: Englisch, Italienisch, Niederländisch und Deutsch' },
         { figure: '1', label: 'Audit-Trail, den alle Tools teilen' },
       ],
@@ -516,7 +516,7 @@ openData: {
       },
       closing: {
         heading: 'Probieren Sie ein Tool aus, oder sehen Sie sich den Ablauf an.',
-        body: 'Fünf Tools stehen allen offen, die sich anmelden. Agent Flow läuft als private Demo: Sehen Sie sich an, wie es funktioniert, oder fragen Sie Zugang an.',
+        body: 'Fünf Tools stehen allen offen, die sich anmelden, und Open Data braucht keine Anmeldung. Agent Flow läuft als private Demo: Sehen Sie sich an, wie es funktioniert, oder fragen Sie Zugang an.',
       },
     },
     contact: {

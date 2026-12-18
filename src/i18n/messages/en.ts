@@ -5,7 +5,7 @@ export const en: Messages = {
     description:
       'DOME is a personal project by Francesco Prodomo, based in Florence: working AI tools that show how AI can run inside regulated processes and stay governed, measurable and explainable. Every tool records its decisions in one audit trail.',
     llmsIntro:
-      'DOME is a set of AI tools built and run by one person, Francesco Prodomo, as a project on governed AI. Each tool covers one phase of a method (discover, orchestrate, model, execute): process analysis, a multi-model council, document and data intelligence, and Agent Flow, a governed invoice-to-approval workflow. Every tool records its decisions in one audit trail, shown in the Governance Dashboard, and a named person signs off where a policy requires it. Five tools are free to try after signing in; Agent Flow runs as a private demo. Every change to a tool passes automated tests and security checks before it goes live. Francesco\'s consulting work is on francescoprodomo.com.',
+      'DOME is a set of AI tools built and run by one person, Francesco Prodomo, as a project on governed AI. Each tool covers one phase of a method (discover, orchestrate, model, execute): process analysis, a multi-model council, document and data intelligence, and Agent Flow, a governed invoice-to-approval workflow. Every tool records its decisions in one audit trail, shown in the Governance Dashboard, and a named person signs off where a policy requires it. Five tools are free to try after signing in; Open Data, a public dashboard, needs no sign-in; Agent Flow runs as a private demo. Every change to a tool passes automated tests and security checks before it goes live. Francesco\'s consulting work is on francescoprodomo.com.',
     llmsSections: { pages: 'Pages', tools: 'The tools', legal: 'Legal' },
     knowsAbout: ['AI governance', 'Governed AI workflows', 'Audit trails for AI', 'Human-in-the-loop approval', 'Document intelligence', 'Process analysis', 'Multi-model AI review', 'Design systems'],
   },
@@ -102,7 +102,7 @@ openData: {
       description:
         'A personal project by Francesco Prodomo: working AI tools that show how AI can run inside regulated processes and stay governed, measurable and explainable.',
       ogDescription:
-        'Six AI tools and one audit trail. Try them free, or watch an invoice go from intake to a named approver.',
+        'Seven AI tools and one audit trail. Try them free, or watch an invoice go from intake to a named approver.',
       twitterDescription: 'Working AI tools you can audit. Free to try.',
       imageAlt: 'DOME: working AI tools you can audit',
     },
@@ -110,9 +110,9 @@ openData: {
       name: 'Tools',
       title: 'The tools: governed AI you can try | DOME',
       description:
-        'Six working tools, from process discovery to audited execution: five open to anyone who signs in, and Agent Flow as a private demo.',
+        'Seven working tools, from process discovery to audited execution: five free after signing in, Open Data for everyone, Agent Flow as a private demo.',
       ogDescription:
-        'Process analysis, document and data intelligence, a multi-model council, a governed agent workflow and a governance dashboard.',
+        'Process analysis, document and data intelligence, a multi-model council, a governed invoice workflow, a governance dashboard and a public data dashboard.',
       imageAlt: 'The DOME tools',
     },
     processAnalyzer: {
@@ -166,7 +166,7 @@ openData: {
         'A live audit trail, compliance reports and PDF export across every DOME tool: each governance event, confidence score and human decision in one place.',
       ogDescription:
         'Audit trail, compliance reporting, and PDF export across all four DOME AI tools. See every governance event, confidence score, and human-in-loop decision in one place.',
-      twitterDescription: 'Real-time audit trail and compliance reporting across all four DOME AI tools.',
+      twitterDescription: 'Real-time audit trail and compliance reporting across the DOME AI tools.',
       imageAlt: 'DOME Governance Dashboard: cross-tool audit trail and compliance reporting',
       twitterImageAlt: 'DOME Governance Dashboard',
     },
@@ -187,7 +187,7 @@ openData: {
       description:
         'Why DOME exists and who builds it: a personal project by Francesco Prodomo on AI that stays governed inside regulated processes.',
       ogDescription:
-        'Six tools, four languages and one audit trail, built by one person.',
+        'Seven tools, four languages and one audit trail, built by one person.',
       imageAlt: 'About DOME',
     },
     contact: {
@@ -400,7 +400,7 @@ openData: {
       tools: {
         eyebrow: 'The tools',
         heading: 'Working tools, open to anyone who signs in.',
-        lead: 'The tools cover the path from process discovery to audited execution. Five are open to try; Agent Flow runs as a private demo.',
+        lead: 'The tools cover the path from process discovery to audited execution. Five are free to try once you sign in, Open Data needs no sign-in, and Agent Flow runs as a private demo.',
         all: 'See all the tools',
       },
       run: {
@@ -411,7 +411,7 @@ openData: {
       },
       closing: {
         heading: 'Try a tool, or watch the run.',
-        body: 'Five tools are open to anyone who signs in. Agent Flow runs as a private demo: see how it works, or ask for access.',
+        body: 'Five tools are open to anyone who signs in, and Open Data needs no sign-in. Agent Flow runs as a private demo: see how it works, or ask for access.',
       },
       hire: 'Want to work with Francesco? His consulting work is on',
     },
@@ -419,7 +419,7 @@ openData: {
       hero: {
         eyebrow: 'The tools',
         heading: 'Working AI tools for governed automation.',
-        lead: 'DOME is a set of tools I build and run to show what governed AI looks like in practice. Five are live; the sixth, Agent Flow, runs as a private demo.',
+        lead: 'DOME is a set of tools I build and run to show what governed AI looks like in practice. Five are open once you sign in, Open Data is open to everyone, and Agent Flow runs as a private demo.',
         primary: 'Sign in to try them',
         secondary: 'Watch the run',
         note: 'Free. Sign in with a magic link, Google or GitHub; no password to remember.',
@@ -452,7 +452,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'What moved in public data, checked figure by figure.',
-        lead: 'A public dashboard beside the tools: code watches currencies and commodity prices, AI writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
+        lead: 'A public dashboard: code watches currencies and commodity prices, AI writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
         open: 'Open the dashboard',
         details: 'How it works',
       },
@@ -488,7 +488,7 @@ openData: {
         ],
       },
       facts: [
-        { figure: '6', label: 'tools: five open to anyone who signs in, one private demo' },
+        { figure: '7', label: 'tools: five open to anyone who signs in, one open to everyone, one private demo' },
         { figure: '4', label: 'languages on this site: English, Italian, Dutch and German' },
         { figure: '1', label: 'audit trail shared by every tool' },
       ],
@@ -503,7 +503,7 @@ openData: {
       },
       closing: {
         heading: 'Try a tool, or watch the run.',
-        body: 'Five tools are open to anyone who signs in. Agent Flow runs as a private demo: see how it works, or ask for access.',
+        body: 'Five tools are open to anyone who signs in, and Open Data needs no sign-in. Agent Flow runs as a private demo: see how it works, or ask for access.',
       },
     },
     contact: {

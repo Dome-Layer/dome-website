@@ -12,7 +12,7 @@ export const it: Messages = {
     description:
       'DOME è un progetto personale di Francesco Prodomo, con base a Firenze: strumenti AI funzionanti che mostrano come l’AI può lavorare dentro processi regolamentati restando governata, misurabile e spiegabile. Ogni strumento registra le proprie decisioni in un unico audit trail.',
     llmsIntro:
-      'DOME è un insieme di strumenti AI costruiti e gestiti da una sola persona, Francesco Prodomo, come progetto sull’AI governata. Ogni strumento copre una fase di un metodo (discover, orchestrate, model, execute): analisi dei processi, un consiglio multi-modello, document e data intelligence, e Agent Flow, un flusso governato dalla fattura all’approvazione. Ogni strumento registra le proprie decisioni in un unico audit trail, visibile nella Governance Dashboard, e una persona nominata firma dove la policy lo richiede. Cinque strumenti si provano gratis dopo l’accesso; Agent Flow è una demo privata. Ogni modifica a uno strumento supera test automatici e controlli di sicurezza prima di andare online. Il lavoro di consulenza di Francesco è su francescoprodomo.com.',
+      'DOME è un insieme di strumenti AI costruiti e gestiti da una sola persona, Francesco Prodomo, come progetto sull’AI governata. Ogni strumento copre una fase di un metodo (discover, orchestrate, model, execute): analisi dei processi, un consiglio multi-modello, document e data intelligence, e Agent Flow, un flusso governato dalla fattura all’approvazione. Ogni strumento registra le proprie decisioni in un unico audit trail, visibile nella Governance Dashboard, e una persona nominata firma dove la policy lo richiede. Cinque strumenti si provano gratis dopo l’accesso; Open Data, una dashboard pubblica, non richiede l’accesso; Agent Flow è una demo privata. Ogni modifica a uno strumento supera test automatici e controlli di sicurezza prima di andare online. Il lavoro di consulenza di Francesco è su francescoprodomo.com.',
     llmsSections: { pages: 'Pagine', tools: 'Gli strumenti', legal: 'Note legali' },
     knowsAbout: ['Governance dell’AI', 'Flussi AI governati', 'Audit trail per l’AI', 'Approvazione con una persona nel ciclo', 'Document intelligence', 'Analisi dei processi', 'Revisione AI multi-modello', 'Design system'],
   },
@@ -114,7 +114,7 @@ openData: {
       description:
         'Progetto personale di Francesco Prodomo: strumenti AI funzionanti che mostrano come l’AI può lavorare in processi regolamentati restando governata e spiegabile.',
       ogDescription:
-        'Sei strumenti AI e un solo audit trail. Provateli gratis, o guardate una fattura passare dall’arrivo a un approvatore nominativo.',
+        'Sette strumenti AI e un solo audit trail. Provateli gratis, o guardate una fattura passare dall’arrivo a un approvatore nominativo.',
       twitterDescription: 'Strumenti di AI funzionanti, che potete verificare. Provarli è gratis.',
       imageAlt: 'DOME: strumenti di AI funzionanti, verificabili',
     },
@@ -122,9 +122,9 @@ openData: {
       name: 'Strumenti',
       title: 'Gli strumenti: AI governata da provare | DOME',
       description:
-        'Sei strumenti operativi, dalla scoperta del processo all’esecuzione verificabile: cinque aperti a chiunque acceda, e Agent Flow come demo privata.',
+        'Sette strumenti, dalla scoperta del processo all’esecuzione verificabile: cinque gratis dopo l’accesso, Open Data per tutti, Agent Flow come demo privata.',
       ogDescription:
-        'Analisi dei processi, document e data intelligence, un consiglio multi-modello, un flusso agentico governato e una dashboard di governance.',
+        'Analisi dei processi, document e data intelligence, un consiglio multi-modello, un flusso fatture governato, una dashboard di governance e una sui dati pubblici.',
       imageAlt: 'Gli strumenti DOME',
     },
     processAnalyzer: {
@@ -178,7 +178,7 @@ openData: {
         'Audit trail in tempo reale, report di conformità ed export PDF su tutti gli strumenti DOME: ogni evento, confidenza e decisione umana in un’unica vista.',
       ogDescription:
         'Audit trail, report di conformità ed esportazione in PDF per tutti e quattro gli strumenti AI di DOME. Ogni evento di governance e ogni decisione umana in un unico posto.',
-      twitterDescription: 'Audit trail in tempo reale e report di conformità per tutti e quattro gli strumenti AI di DOME.',
+      twitterDescription: 'Audit trail in tempo reale e report di conformità per gli strumenti AI di DOME.',
       imageAlt: 'DOME Governance Dashboard: audit trail e report di conformità tra gli strumenti',
       twitterImageAlt: 'DOME Governance Dashboard',
     },
@@ -199,7 +199,7 @@ openData: {
       description:
         'Perché DOME esiste e chi lo costruisce: un progetto personale di Francesco Prodomo sull’AI che resta governata dentro processi regolamentati.',
       ogDescription:
-        'Sei strumenti, quattro lingue e un solo audit trail, costruiti da una persona.',
+        'Sette strumenti, quattro lingue e un solo audit trail, costruiti da una persona.',
       imageAlt: 'Il progetto DOME',
     },
     contact: {
@@ -415,7 +415,7 @@ openData: {
       tools: {
         eyebrow: 'Gli strumenti',
         heading: 'Strumenti funzionanti, aperti a chiunque acceda.',
-        lead: 'Gli strumenti coprono il percorso dalla scoperta del processo all’esecuzione verificabile. Cinque si possono provare; Agent Flow è una demo privata.',
+        lead: 'Gli strumenti coprono il percorso dalla scoperta del processo all’esecuzione verificabile. Cinque si provano gratis dopo l’accesso, Open Data è aperto a tutti, senza accesso, e Agent Flow è una demo privata.',
         all: 'Vedi tutti gli strumenti',
       },
       run: {
@@ -426,7 +426,7 @@ openData: {
       },
       closing: {
         heading: 'Provate uno strumento, o guardate il flusso.',
-        body: 'Cinque strumenti sono aperti a chiunque acceda. Agent Flow è una demo privata: guardate come funziona, o chiedete l’accesso.',
+        body: 'Cinque strumenti sono aperti a chiunque acceda, e Open Data non richiede l’accesso. Agent Flow è una demo privata: guardate come funziona, o chiedete l’accesso.',
       },
       hire: 'Volete lavorare con Francesco? Il suo lavoro di consulenza è su',
     },
@@ -434,7 +434,7 @@ openData: {
       hero: {
         eyebrow: 'Gli strumenti',
         heading: 'Strumenti di AI funzionanti per un’automazione governata.',
-        lead: 'DOME è un insieme di strumenti che costruisco e gestisco per mostrare com’è, in pratica, l’AI governata. Cinque sono attivi; il sesto, Agent Flow, è una demo privata.',
+        lead: 'DOME è un insieme di strumenti che costruisco e gestisco per mostrare com’è, in pratica, l’AI governata. Cinque si provano dopo l’accesso, Open Data è aperto a tutti, e Agent Flow è una demo privata.',
         primary: 'Accedi per provarli',
         secondary: 'Guarda il flusso',
         note: 'Gratis. Accedete con un magic link, Google o GitHub; nessuna password da ricordare.',
@@ -467,7 +467,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Cosa si è mosso nei dati pubblici, verificato cifra per cifra.',
-        lead: 'Una dashboard pubblica accanto agli strumenti: il codice segue valute e materie prime, l’AI racconta le poche che si sono mosse, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
+        lead: 'Una dashboard pubblica: il codice segue valute e materie prime, l’AI racconta le poche che si sono mosse, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
         open: 'Apri la dashboard',
         details: 'Come funziona',
       },
@@ -503,7 +503,7 @@ openData: {
         ],
       },
       facts: [
-        { figure: '6', label: 'strumenti: cinque aperti a chiunque acceda, una demo privata' },
+        { figure: '7', label: 'strumenti: cinque aperti a chiunque acceda, uno aperto a tutti, una demo privata' },
         { figure: '4', label: 'lingue su questo sito: inglese, italiano, olandese e tedesco' },
         { figure: '1', label: 'audit trail condiviso da tutti gli strumenti' },
       ],
@@ -518,7 +518,7 @@ openData: {
       },
       closing: {
         heading: 'Provate uno strumento, o guardate il flusso.',
-        body: 'Cinque strumenti sono aperti a chiunque acceda. Agent Flow è una demo privata: guardate come funziona, o chiedete l’accesso.',
+        body: 'Cinque strumenti sono aperti a chiunque acceda, e Open Data non richiede l’accesso. Agent Flow è una demo privata: guardate come funziona, o chiedete l’accesso.',
       },
     },
     contact: {
