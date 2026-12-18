@@ -93,7 +93,7 @@ export const it: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: cosa si è mosso nei dati pubblici, verificato | DOME',
-      description: 'L’AI legge decine di migliaia di serie pubbliche di banche centrali, Banca Mondiale e ONU, racconta cosa si è mosso, e il codice verifica ogni cifra pubblicata.',
+      description: 'Il codice segue valute, materie prime e i principali dati USA per trovare cosa si è mosso, l’AI lo racconta, e il codice verifica ogni cifra pubblicata.',
       ogDescription: 'Cosa si è mosso nei dati pubblici del mondo, raccontato dall’AI e verificato dal codice cifra per cifra.',
       imageAlt: 'Gli strumenti DOME',
     },
@@ -262,7 +262,7 @@ openData: {
       steps: [
         { title: 'Arriva una fattura', body: 'Un flusso self-hosted la prende in carico e apre un’esecuzione governata che la segue dall’inizio alla fine.' },
         { title: 'Estratta e verificata sulla policy', body: 'Document Intelligence legge la fattura; un motore di regole decide il percorso di approvazione da importo, categoria, fornitore e ordine.' },
-        { title: 'Una sintesi del council, poi decide una persona', body: 'Le fatture ambigue o di importo elevato ricevono una sintesi multi-modello, e firma un approvatore nominativo.' },
+        { title: 'Una sintesi del council, poi decide una persona', body: 'Le fatture dall’estero, quelle elevate di nuovi fornitori e quelle poco chiare ricevono una sintesi multi-modello, e firma un approvatore nominativo.' },
         { title: 'Un record ricostruibile', body: 'Ogni passaggio arriva nella Governance Dashboard come un’unica sequenza.' },
       ],
     },
@@ -272,7 +272,7 @@ openData: {
       phase: 'Dati · Insight',
       badge: 'Online · gratis, senza accesso',
       tagline: 'Scopri cosa si è mosso nei dati pubblici del mondo, prima che qualcuno ne scriva.',
-      lead: 'Un collettore legge banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. L’AI analizza ogni serie dell’archivio in cerca di ciò che una persona non vedrebbe, lo mette per iscritto, e il codice verifica ogni cifra prima della pubblicazione.',
+      lead: 'Un collettore raccoglie i dati di banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. Il codice segue valute, materie prime e i principali dati USA in cerca di ciò che una persona non vedrebbe, l’AI lo mette per iscritto, e il codice verifica ogni cifra prima della pubblicazione.',
       open: 'Apri la dashboard',
       howLink: 'Come nasce un insight',
       shot: {
@@ -284,12 +284,12 @@ openData: {
         heading: 'Decine di migliaia di serie. Nessuno le legge tutte.',
         paragraphs: [
           'I dati pubblici sono gratuiti ed enormi, ed è proprio questo il problema: il movimento che conta sta in una valuta fra decine, in una materia prima fra tante, in una revisione fra centinaia. Si guardano le poche serie che si seguono già.',
-          'Open Data li legge tutti ogni volta che cambiano, e mostra solo ciò che merita uno sguardo, con le prove allegate.',
+          'Open Data li raccoglie a scadenze fisse, controlla cosa si è mosso nelle serie che segue, e mostra solo ciò che merita uno sguardo, con le prove allegate.',
         ],
         outcomes: [
           {
             title: 'Trova cosa si è mosso',
-            body: 'Record, rotture, valori anomali e revisioni, su ogni serie dell’archivio, ogni volta che una fonte pubblica.',
+            body: 'Record, rotture, valori anomali e revisioni in valute, materie prime e principali dati USA, a ogni raccolta dei dati.',
           },
           {
             title: 'Mostra i suoi calcoli',
@@ -322,8 +322,8 @@ openData: {
             who: 'Collettore',
           },
           {
-            title: 'Analizzare tutto',
-            body: 'Ogni serie è confrontata con il proprio passato e con le vicine: i movimenti più ampi, le rotture, i record, le revisioni fra versioni.',
+            title: 'Cercare cosa si è mosso',
+            body: 'Valute e materie prime sono confrontate con il proprio passato e con le serie vicine, i principali dati USA con le loro versioni precedenti: i movimenti più ampi, le rotture, i record, le revisioni.',
             who: 'Codice',
           },
           {
@@ -389,7 +389,7 @@ openData: {
       hero: {
         eyebrow: 'AI governata, nella pratica',
         heading: 'Strumenti di AI funzionanti, che potete verificare.',
-        lead: 'DOME mostra, con strumenti che funzionano, come l’AI può lavorare dentro processi regolamentati restando governata, misurabile e spiegabile.',
+        lead: 'DOME mostra, con strumenti che funzionano, come l’AI può svolgere una parte del lavoro mentre il codice, le regole o una persona con nome e cognome tengono il controllo del resto.',
         note: 'Provarli è gratis. Accedete con un magic link, Google o GitHub.',
         scrollCue: 'Scorri',
       },
@@ -415,8 +415,8 @@ openData: {
       },
       run: {
         eyebrow: 'Il flusso in azione',
-        heading: 'Una fattura dalla casella all’approvazione, tutto agli atti.',
-        lead: 'Agent Flow mette in fila gli strumenti in un unico flusso governato. Ogni esecuzione segue una fattura reale dall’arrivo alla persona nominata che la approva.',
+        heading: 'Una fattura dall’arrivo all’approvazione, tutto agli atti.',
+        lead: 'Agent Flow mette in fila gli strumenti in un unico flusso governato. Ogni esecuzione segue una fattura dall’arrivo alla decisione, presa da una persona nominata dove la policy lo richiede.',
         cta: 'Come funziona Agent Flow',
       },
       closing: {
@@ -462,7 +462,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Cosa si è mosso nei dati pubblici, verificato cifra per cifra.',
-        lead: 'Una dashboard pubblica accanto agli strumenti: l’AI analizza decine di migliaia di serie di banche centrali e organismi internazionali, racconta le poche che si sono mosse, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
+        lead: 'Una dashboard pubblica accanto agli strumenti: il codice segue valute, materie prime e i principali dati USA, l’AI racconta i pochi che si sono mossi, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
         open: 'Apri la dashboard',
         details: 'Come funziona',
       },
@@ -486,7 +486,7 @@ openData: {
       hero: {
         eyebrow: 'Il progetto DOME',
         heading: 'Un progetto personale sull’AI governata.',
-        lead: 'Costruisco DOME per mostrare che l’AI può lavorare dentro processi regolamentati e restare governata: ogni decisione tracciabile, ogni eccezione affidata a una persona e ogni modifica testata prima di andare online.',
+        lead: 'Costruisco DOME per mostrare che l’AI può lavorare dentro processi regolamentati e restare governata: ogni decisione tracciabile, una persona nominata dove la policy lo richiede e ogni modifica testata prima di andare online.',
       },
       why: {
         eyebrow: 'Il progetto',
@@ -691,7 +691,7 @@ openData: {
           ],
           outcomes: [
             { title: 'Ogni decisione tracciabile', body: 'Fino al dato di partenza, alle regole applicate, alle valutazioni dei modelli e alla persona che ha approvato.' },
-            { title: 'Una persona su ogni eccezione', body: 'È la policy a decidere quali fatture richiedono una persona, e il flusso si ferma lì per progettazione.' },
+            { title: 'Una persona dove la policy lo richiede', body: 'È la policy a decidere quali fatture richiedono una persona, e il flusso si ferma lì per progettazione. Una fattura da un paese ad alto rischio viene rifiutata subito.' },
             { title: 'Una traccia, non cinque registri', body: 'Un solo identificativo lega estrazione, regole, council e approvazione.' },
           ],
         },
@@ -700,11 +700,11 @@ openData: {
           heading: 'Cinque fasi, un solo identificativo.',
           lead: 'Ogni fattura riceve un identificativo all’arrivo, e ogni strumento che la tocca scrive nello stesso registro.',
           stages: [
-            { tool: 'Arrivo', title: 'Arriva una fattura', body: 'Un fornitore la invia alla casella della contabilità, o viene caricata da un modulo. Un flusso self-hosted la prende in carico e apre un’esecuzione governata.' },
+            { tool: 'Arrivo', title: 'Arriva una fattura', body: 'Viene caricata da un modulo. Un flusso self-hosted la prende in carico e apre un’esecuzione governata.' },
             { tool: 'Document Intelligence', title: 'Letta e valutata', body: 'Ogni campo torna con un indice di confidenza; l’estrazione esegue gli stessi 16 controlli di governance dello strumento usato da solo.' },
             { tool: 'Motore di regole', title: 'Verificata sulla policy', body: 'Fascia di importo, categoria, paese e IVA, fornitori autorizzati, corrispondenza con l’ordine, valuta e duplicati decidono il percorso di approvazione.' },
-            { tool: 'LLM Council', title: 'Una sintesi sulle eccezioni', body: 'Le fatture ambigue o di importo elevato ricevono una sintesi da più modelli, con i punti di accordo e quelli di disaccordo.' },
-            { tool: 'Approvatore nominativo', title: 'Una persona firma', body: 'L’approvatore con il ruolo richiesto dalla policy approva o rifiuta, con una nota. Le fatture a basso rischio si approvano da sole secondo la policy.' },
+            { tool: 'LLM Council', title: 'Una sintesi sulle eccezioni', body: 'Le fatture dall’estero, quelle elevate di nuovi fornitori e quelle poco chiare ricevono una sintesi da più modelli, con i punti di accordo e quelli di disaccordo.' },
+            { tool: 'Approvatore nominativo', title: 'Una persona firma', body: 'Un approvatore nominativo vede quale ruolo richiede la policy, poi approva o rifiuta, con una nota. Le fatture a basso rischio si approvano da sole secondo la policy.' },
           ],
           recorded: 'Schermate di un’esecuzione reale del 25 novembre 2026: una fattura inventata attraverso gli strumenti veri, ogni valore come l’ha registrato l’esecuzione.',
           tablist: 'Fasi dell’esecuzione',

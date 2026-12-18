@@ -95,7 +95,7 @@ export const de: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: was sich in öffentlichen Daten bewegt, geprüft | DOME',
-      description: 'KI liest Zehntausende öffentliche Datenreihen von Zentralbanken, Weltbank und UN, beschreibt, was sich bewegt hat, und Code prüft jede Zahl.',
+      description: 'Code verfolgt Währungen, Rohstoffpreise und wichtige US-Daten, KI beschreibt, was sich bewegt hat, und Code prüft jede Zahl.',
       ogDescription: 'Was sich in den öffentlichen Daten der Welt bewegt hat, beschrieben von KI und Zahl für Zahl von Code geprüft.',
       imageAlt: 'Die DOME-Tools',
     },
@@ -260,7 +260,7 @@ openData: {
       steps: [
         { title: 'Eine Rechnung geht ein', body: 'Ein selbst gehosteter Workflow nimmt sie auf und startet einen Durchlauf, der sie vom Eingang bis zur Freigabe begleitet.' },
         { title: 'Ausgelesen und gegen die Richtlinie geprüft', body: 'Document Intelligence liest die Rechnung aus; eine Regel-Engine bestimmt den Freigabeweg nach Betrag, Kategorie, Lieferant und Bestellung.' },
-        { title: 'Erst eine Empfehlung, dann entscheidet ein Mensch', body: 'Unklare Rechnungen und hohe Beträge erhalten eine Entscheidungsvorlage aus mehreren KI-Modellen, dann gibt eine namentlich benannte Person frei.' },
+        { title: 'Erst eine Empfehlung, dann entscheidet ein Mensch', body: 'Rechnungen aus dem Ausland, hohe Beträge neuer Lieferanten und unklare Rechnungen erhalten eine Entscheidungsvorlage aus mehreren KI-Modellen, dann gibt eine namentlich benannte Person frei.' },
         { title: 'Ein Nachweis, der sich rekonstruieren lässt', body: 'Jeder Schritt erscheint als eine Zeitleiste im Governance Dashboard.' },
       ],
     },
@@ -270,7 +270,7 @@ openData: {
       phase: 'Daten · Erkenntnis',
       badge: 'Live · kostenlos, ohne Anmeldung',
       tagline: 'Sehen Sie, was sich in den öffentlichen Daten der Welt bewegt hat, bevor jemand darüber schreibt.',
-      lead: 'Ein Collector liest Zentralbanken, die Weltbank, die UN und weitere Quellen nach festem Plan. KI durchsucht jede Reihe im Speicher nach dem, was ein Mensch übersehen würde, schreibt es auf, und Code prüft jede Zahl vor der Veröffentlichung.',
+      lead: 'Ein Collector sammelt Daten von Zentralbanken, der Weltbank, der UN und weiteren Quellen nach festem Plan. Code durchsucht Währungen, Rohstoffpreise und wichtige US-Daten nach dem, was ein Mensch übersehen würde, KI schreibt es auf, und Code prüft jede Zahl vor der Veröffentlichung.',
       open: 'Dashboard öffnen',
       howLink: 'So entsteht eine Erkenntnis',
       shot: {
@@ -282,12 +282,12 @@ openData: {
         heading: 'Zehntausende Reihen. Niemand liest sie alle.',
         paragraphs: [
           'Öffentliche Daten sind kostenlos und riesig, und genau das ist das Problem: Die Bewegung, die zählt, steckt in einer Währung unter Dutzenden, einem Rohstoff unter vielen, einer Revision unter Hunderten. Man prüft die wenigen Reihen, die man ohnehin verfolgt.',
-          'Open Data liest alles, jedes Mal, wenn es sich ändert, und zeigt nur, was einen Blick wert ist, mit den Belegen dazu.',
+          'Open Data sammelt sie nach festem Plan, prüft, was sich in den verfolgten Reihen bewegt hat, und zeigt nur, was einen Blick wert ist, mit den Belegen dazu.',
         ],
         outcomes: [
           {
             title: 'Es findet, was sich bewegt hat',
-            body: 'Rekorde, Brüche, Ausreißer und Revisionen, über jede Reihe im Speicher, jedes Mal, wenn eine Quelle veröffentlicht.',
+            body: 'Rekorde, Brüche, Ausreißer und Revisionen bei Währungen, Rohstoffpreisen und wichtigen US-Daten, jedes Mal, wenn die Daten gesammelt werden.',
           },
           {
             title: 'Es legt seine Arbeit offen',
@@ -320,8 +320,8 @@ openData: {
             who: 'Collector',
           },
           {
-            title: 'Alles durchsuchen',
-            body: 'Jede Reihe wird mit ihrer eigenen Vergangenheit und ihren Nachbarn verglichen: größte Bewegungen, Brüche, Rekorde, Revisionen zwischen Versionen.',
+            title: 'Suchen, was sich bewegt hat',
+            body: 'Währungen und Rohstoffpreise werden mit ihrer eigenen Vergangenheit und ihren Nachbarn verglichen, wichtige US-Daten mit ihren früheren Versionen: größte Bewegungen, Brüche, Rekorde, Revisionen.',
             who: 'Code',
           },
           {
@@ -387,7 +387,7 @@ openData: {
       hero: {
         eyebrow: 'Kontrollierte KI in der Praxis',
         heading: 'Funktionierende KI-Tools, die Sie prüfen können.',
-        lead: 'DOME zeigt mit funktionierenden Tools, wie KI in regulierten Prozessen laufen und dabei kontrolliert, messbar und erklärbar bleiben kann.',
+        lead: 'DOME zeigt mit funktionierenden Tools, wie KI einen Teil der Arbeit übernehmen kann, während Code, Regeln oder eine namentlich benannte Person den Rest unter Kontrolle behalten.',
         note: 'Kostenlos ausprobieren. Anmeldung per Magic Link, Google oder GitHub.',
         scrollCue: 'Scrollen',
       },
@@ -413,8 +413,8 @@ openData: {
       },
       run: {
         eyebrow: 'Den Ablauf ansehen',
-        heading: 'Eine Rechnung vom Posteingang bis zur Freigabe, lückenlos dokumentiert.',
-        lead: 'Agent Flow verbindet die Tools zu einem kontrollierten Workflow. Jeder Durchlauf begleitet eine echte Rechnung vom Eingang bis zu der namentlich benannten Person, die sie freigibt.',
+        heading: 'Eine Rechnung vom Eingang bis zur Freigabe, lückenlos dokumentiert.',
+        lead: 'Agent Flow verbindet die Tools zu einem kontrollierten Workflow. Jeder Durchlauf begleitet eine Rechnung vom Eingang bis zur Entscheidung, die eine namentlich benannte Person trifft, wo die Richtlinie es verlangt.',
         cta: 'So funktioniert Agent Flow',
       },
       closing: {
@@ -460,7 +460,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Was sich in öffentlichen Daten bewegt hat, Zahl für Zahl geprüft.',
-        lead: 'Ein öffentliches Dashboard neben den Tools: KI durchsucht Zehntausende Reihen von Zentralbanken und internationalen Organisationen, beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
+        lead: 'Ein öffentliches Dashboard neben den Tools: Code verfolgt Währungen, Rohstoffpreise und wichtige US-Daten, KI beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
         open: 'Dashboard öffnen',
         details: 'So funktioniert es',
       },
@@ -484,7 +484,7 @@ openData: {
       hero: {
         eyebrow: 'Über DOME',
         heading: 'Ein persönliches Projekt zu kontrollierter KI.',
-        lead: 'Ich baue DOME, um zu zeigen, dass KI in regulierten Prozessen arbeiten und kontrolliert bleiben kann: jede Entscheidung nachvollziehbar, jede Ausnahme bei einem Menschen und jede Änderung getestet, bevor sie live geht.',
+        lead: 'Ich baue DOME, um zu zeigen, dass KI in regulierten Prozessen arbeiten und kontrolliert bleiben kann: jede Entscheidung nachvollziehbar, eine namentlich benannte Person, wo die Richtlinie es verlangt, und jede Änderung getestet, bevor sie live geht.',
       },
       why: {
         eyebrow: 'Das Projekt',
@@ -689,7 +689,7 @@ openData: {
           ],
           outcomes: [
             { title: 'Jede Entscheidung nachvollziehbar', body: 'Bis zur Eingabe, den angewandten Regeln, den Bewertungen der Modelle und der Person, die freigegeben hat.' },
-            { title: 'Ein Mensch bei jeder Ausnahme', body: 'Die Richtlinie entscheidet, welche Rechnungen einen Menschen brauchen, und der Workflow hält dort an, so gebaut.' },
+            { title: 'Ein Mensch, wo die Richtlinie es verlangt', body: 'Die Richtlinie entscheidet, welche Rechnungen einen Menschen brauchen, und der Workflow hält dort an, so gebaut. Eine Rechnung aus einem Hochrisikoland wird sofort abgelehnt.' },
             { title: 'Ein Nachweis, nicht fünf Protokolle', body: 'Eine Workflow-ID verbindet Extraktion, Regeln, Council und Freigabe.' },
           ],
         },
@@ -698,11 +698,11 @@ openData: {
           heading: 'Fünf Stufen, eine Workflow-ID.',
           lead: 'Jede Rechnung erhält beim Eingang eine ID, und jedes Tool, das sie berührt, schreibt in denselben Nachweis.',
           stages: [
-            { tool: 'Eingang', title: 'Eine Rechnung geht ein', body: 'Ein Lieferant schickt sie an das Kreditoren-Postfach, oder sie wird über ein Formular hochgeladen. Ein selbst gehosteter Workflow nimmt sie auf und startet einen kontrollierten Durchlauf.' },
+            { tool: 'Eingang', title: 'Eine Rechnung geht ein', body: 'Sie wird über ein Formular hochgeladen. Ein selbst gehosteter Workflow nimmt sie auf und startet einen kontrollierten Durchlauf.' },
             { tool: 'Document Intelligence', title: 'Ausgelesen und bewertet', body: 'Jedes Feld kommt mit einem Konfidenzwert zurück; die Extraktion führt dieselben 16 Governance-Prüfungen aus wie das Tool allein.' },
             { tool: 'Regel-Engine', title: 'Gegen die Richtlinie geprüft', body: 'Betragsstufe, Kategorie, Land und Umsatzsteuer, freigegebene Lieferanten, Abgleich mit der Bestellung, Währung und Dubletten bestimmen den Freigabeweg.' },
-            { tool: 'LLM Council', title: 'Eine Vorlage zu den Ausnahmen', body: 'Unklare Rechnungen und hohe Beträge erhalten eine Entscheidungsvorlage aus mehreren Modellen, mit Übereinstimmungen und Abweichungen.' },
-            { tool: 'Benannte Freigabe', title: 'Ein Mensch gibt frei', body: 'Die Person mit der Rolle, die die Richtlinie verlangt, gibt frei oder lehnt ab, mit einer Notiz. Rechnungen mit geringem Risiko werden nach Richtlinie automatisch freigegeben.' },
+            { tool: 'LLM Council', title: 'Eine Vorlage zu den Ausnahmen', body: 'Rechnungen aus dem Ausland, hohe Beträge neuer Lieferanten und unklare Rechnungen erhalten eine Entscheidungsvorlage aus mehreren Modellen, mit Übereinstimmungen und Abweichungen.' },
+            { tool: 'Benannte Freigabe', title: 'Ein Mensch gibt frei', body: 'Eine namentlich benannte Person sieht, welche Rolle die Richtlinie verlangt, und gibt dann frei oder lehnt ab, mit einer Notiz. Rechnungen mit geringem Risiko werden nach Richtlinie automatisch freigegeben.' },
           ],
           recorded: 'Bildschirme eines echten Durchlaufs vom 25. November 2026: eine erfundene Rechnung durch die echten Tools, jeder Wert so, wie der Durchlauf ihn festgehalten hat.',
           tablist: 'Schritte des Durchlaufs',
