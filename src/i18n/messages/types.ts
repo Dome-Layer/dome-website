@@ -81,9 +81,6 @@ export interface OpenDataText {
   flagship: SectionText & {
     lead: string
     link: string
-    /** Labels for the three figures, in order: as first published, the run of releases, as it reads now. */
-    stats: readonly [string, string, string]
-    caption: string
   }
   record: SectionText & { lead: string; caption: string }
   limits: SectionText & { items: readonly ItemText[] }

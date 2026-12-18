@@ -25,25 +25,19 @@ const ACCENT = 'text-[var(--color-text-accent)]'
 const ARTICLE_URL = 'https://francescoprodomo.com/insights/what-your-model-actually-saw'
 
 /**
- * The flagship figures: US real GDP growth for Q1 2008, annualised, from ALFRED (measured
- * 2026-11-17, and recomputed by the dashboard's own story template from the same series). These
- * are 2008 figures, so they do not move with the store; the dashboard shows them live.
- */
-const FLAGSHIP = { first: 0.006, run: 15, now: -0.017 } as const
-
-/**
- * A real insight's record, field by field as the collector stores it (the US GDP revision, read
- * from production 2026-12-01). Field names and values are code, shown as they are in every language.
+ * A real insight's record, field by field as the collector stores it (the energy and ECB rate
+ * pattern, read from production 2026-12-18). Field names and values are code, shown as they are in
+ * every language.
  */
 const RECORD = [
-  ['insight', 'revision:GDPC1'],
-  ['kind', 'revision'],
-  ['read', 'fred_alfred GDPC1, vintage 2026-10-29'],
-  ['sha256', '36c42c921cec8323…'],
-  ['read', 'fred_alfred GDPC1, vintage 2026-11-25'],
-  ['sha256', '843bfdfc94862ea6…'],
+  ['insight', 'lead_lag:energy_then_ecb'],
+  ['detector', 'lead_lag'],
+  ['read', 'ecb_policy_rates, vintage 2026-10-21'],
+  ['sha256', '8d3ba9319cd6de01…'],
+  ['read', 'worldbank_pinksheet, vintage 2026-12-02'],
+  ['sha256', 'ecc4ac19218de6fc…'],
   ['written_by', 'claude-opus-5-5'],
-  ['checked', '9 of 9 figures match'],
+  ['checked', '18 of 18 figures match'],
   ['published', 'yes'],
 ] as const
 
@@ -127,8 +121,6 @@ export default function OpenDataPage() {
   const text = messages.pages.openData
   const name = messages.meta.openData.name
   const href = useToolHref(HOST)
-  const pct = new Intl.NumberFormat(locale, { style: 'percent', minimumFractionDigits: 2, signDisplay: 'always' })
-  const stats = [pct.format(FLAGSHIP.first), String(FLAGSHIP.run), pct.format(FLAGSHIP.now)]
 
   return (
     <PublicPage>
@@ -210,14 +202,10 @@ export default function OpenDataPage() {
       </section>
 
       <section aria-labelledby="flagship-heading" className="py-20 md:py-24">
-        <div className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${TOOL_CONTAINER}`}>
-          <div className="flex flex-col gap-5">
-            <ToolSectionHeading
-              id="flagship-heading"
-              eyebrow={text.flagship.eyebrow}
-              heading={text.flagship.heading}
-              lead={text.flagship.lead}
-            />
+        <div className={`grid gap-8 lg:grid-cols-2 lg:gap-16 ${TOOL_CONTAINER}`}>
+          <ToolSectionHeading id="flagship-heading" eyebrow={text.flagship.eyebrow} heading={text.flagship.heading} />
+          <div className="flex flex-col items-start gap-5">
+            <p className="text-[17px] leading-[1.75] text-[var(--color-text-secondary)]">{text.flagship.lead}</p>
             <a
               href={ARTICLE_URL}
               className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-text-accent)] underline underline-offset-[3px]"
@@ -225,22 +213,6 @@ export default function OpenDataPage() {
               {text.flagship.link}
             </a>
           </div>
-          <figure className="m-0 flex flex-col gap-3">
-            <dl className="m-0 grid grid-cols-3 gap-3">
-              {stats.map((value, i) => (
-                <div
-                  key={text.flagship.stats[i]}
-                  className="flex flex-col-reverse justify-end gap-2 rounded-[var(--radius-lg)] border border-[var(--color-border-default)] bg-[var(--color-bg-subtle)] p-4 md:p-5"
-                >
-                  <dt className="text-[13px] leading-[1.45] text-[var(--color-text-secondary)]">{text.flagship.stats[i]}</dt>
-                  <dd className={`m-0 text-[22px] font-bold leading-none tracking-[-0.02em] md:text-[30px] ${i === 1 ? '' : ACCENT}`}>
-                    {value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-            <figcaption className="text-[12px] leading-[1.5] text-[var(--color-text-tertiary)]">{text.flagship.caption}</figcaption>
-          </figure>
         </div>
       </section>
 

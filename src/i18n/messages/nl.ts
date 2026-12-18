@@ -93,7 +93,7 @@ export const nl: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: wat er bewoog in openbare data, gecontroleerd | DOME',
-      description: 'Code volgt valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers, AI beschrijft wat er bewoog, en code controleert elk gepubliceerd cijfer.',
+      description: 'Code volgt valuta’s en grondstofprijzen, AI beschrijft wat er bewoog, en code controleert elk gepubliceerd cijfer.',
       ogDescription: 'Wat er bewoog in de openbare data van de wereld, beschreven door AI en cijfer voor cijfer gecontroleerd door code.',
       imageAlt: 'De DOME-tools',
     },
@@ -268,12 +268,12 @@ openData: {
       phase: 'Data · Inzicht',
       badge: 'Live · gratis, zonder inloggen',
       tagline: 'Zie wat er bewoog in de openbare data van de wereld, voordat iemand erover schrijft.',
-      lead: 'Een collector verzamelt data van centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. Code volgt valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers en zoekt wat een mens zou missen, AI schrijft het op, en code controleert elk cijfer voordat het wordt gepubliceerd.',
+      lead: 'Een collector verzamelt data van centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. Code volgt valuta’s en grondstofprijzen en zoekt wat een mens zou missen, AI schrijft het op, en code controleert elk cijfer voordat het wordt gepubliceerd.',
       open: 'Open het dashboard',
       howLink: 'Zo ontstaat een inzicht',
       shot: {
         alt: 'Het Open Data-dashboard: kerncijfers, de nieuwste inzichten met hun grafieken en elke verzamelrun van de afgelopen 14 dagen.',
-        caption: 'Het dashboard zoals het er op 30 november 2026 uitzag. Elk cijfer komt uit de opslag.',
+        caption: 'Het dashboard zoals het er op 18 december 2026 uitzag. Elk cijfer komt uit de opslag.',
       },
       why: {
         eyebrow: 'Waarom het bestaat',
@@ -285,7 +285,7 @@ openData: {
         outcomes: [
           {
             title: 'Het vindt wat er bewoog',
-            body: 'Records, breuken, uitschieters en herzieningen in valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers, telkens als de data wordt verzameld.',
+            body: 'Records, breuken en uitschieters in valuta’s en grondstofprijzen, telkens als de data wordt verzameld.',
           },
           {
             title: 'Het laat zijn werk zien',
@@ -319,7 +319,7 @@ openData: {
           },
           {
             title: 'Zoeken wat er bewoog',
-            body: 'Valuta’s en grondstofprijzen worden vergeleken met hun eigen verleden en hun buren, belangrijke Amerikaanse cijfers met hun eerdere versies: grootste bewegingen, breuken, records, herzieningen.',
+            body: 'Valuta’s en grondstofprijzen worden vergeleken met hun eigen verleden en hun buren: grootste bewegingen, breuken, records.',
             who: 'Code',
           },
           {
@@ -340,22 +340,16 @@ openData: {
         ],
       },
       flagship: {
-        eyebrow: 'Het vlaggenschip',
+        eyebrow: 'Waarom versies ertoe doen',
         heading: 'Wat uw model echt zag.',
-        lead: 'Statistieken worden jarenlang herzien. De opslag bewaart elke versie die hij verzamelt, gedateerd en nooit overschreven, zodat het dashboard een cijfer kan tonen zoals het op elke dag was, niet alleen zoals het nu luidt. Voor een model in validatie is dat het verschil tussen bewijs en een gok.',
+        lead: 'Statistieken worden jarenlang herzien. De opslag bewaart elke versie die hij verzamelt, gedateerd en nooit overschreven, zodat na te gaan is hoe een cijfer luidde op de dag dat het werd gebruikt, niet alleen hoe het nu luidt. Voor een model in validatie is dat het verschil tussen bewijs en een gok.',
         link: 'Het volledige betoog, op francescoprodomo.com (in het Engels)',
-        stats: [
-          'zoals eerst gepubliceerd, 30 april 2008',
-          'releases op rij als groei',
-          'zoals het nu luidt',
-        ],
-        caption: 'Reële bbp-groei VS, eerste kwartaal 2008, op jaarbasis. Bron: US Bureau of Economic Analysis via ALFRED, publiek domein.',
       },
       record: {
         eyebrow: 'Wat elk inzicht meedraagt',
         heading: 'Een AI-bewering die u kunt controleren.',
         lead: 'Elk inzicht noemt de dataversies die het las en hun checksums, het model dat het schreef en de uitkomst van elke controle. Een governance-event bewaart hetzelfde verslag, zoals bij elke DOME-tool.',
-        caption: 'Het verslag van een echt inzicht, de herziening van het Amerikaanse bbp, gepubliceerd in november 2026. Checksums ingekort.',
+        caption: 'Het verslag van een echt inzicht, over energieprijzen en de ECB-depositorente, zoals gepubliceerd in december 2026. Checksums ingekort.',
       },
       limits: {
         eyebrow: 'Goed om te weten',
@@ -458,7 +452,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Wat er bewoog in openbare data, cijfer voor cijfer gecontroleerd.',
-        lead: 'Een openbaar dashboard naast de tools: code volgt valuta’s, grondstofprijzen en belangrijke Amerikaanse cijfers, AI beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
+        lead: 'Een openbaar dashboard naast de tools: code volgt valuta’s en grondstofprijzen, AI beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
         open: 'Open het dashboard',
         details: 'Zo werkt het',
       },

@@ -34,7 +34,7 @@ const LATEST: Latest = {
   series: 34578,
   insights: [
     { id: 'a', tag: 'Milestone', headline: 'EUR/USD fell to 1.0894', checked: 9, total: 9, sources: ['ECB euro reference exchange rates'] },
-    { id: 'b', tag: 'Revision', headline: 'US real GDP growth for Q3 2026 revised up', checked: 9, total: 9, sources: ['ALFRED'] },
+    { id: 'b', tag: 'Outlier', headline: 'EUR/INR changed -5.1% in five weeks', checked: 10, total: 10, sources: ['ECB euro reference exchange rates'] },
     { id: 'c', tag: 'Pattern', headline: 'ECB deposit rate rose twice', checked: 18, total: 18, sources: ['ECB key interest rates'] },
   ],
 }
@@ -82,10 +82,9 @@ describe('the Open Data tool page', () => {
     expect(document.body.textContent).not.toMatch(/34,5\d\d/)
   })
 
-  it('formats the flagship figures in the page language', () => {
-    renderPage('/it/dome/open-data')
-    // The page language comes from the path; Italian writes the decimal with a comma.
-    expect(document.body.textContent).toMatch(/\+0,60\s?%/)
-    expect(document.body.textContent).toMatch(/-1,70\s?%/)
+  it.each(['/dome/open-data', '/it/dome/open-data', '/nl/dome/open-data', '/de/dome/open-data'])('names only sources the dashboard shows: %s', (path) => {
+    renderPage(path)
+    expect(document.body.textContent).toContain('lead_lag:energy_then_ecb')
+    expect(document.body.textContent).not.toMatch(/ALFRED|GDPC1|\bGDP\b|\bPIL\b|\bbbp\b|\bBIP\b|\bUSA?\b|Amerikaanse/)
   })
 })
