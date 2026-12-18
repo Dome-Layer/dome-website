@@ -1,6 +1,8 @@
+import { readFileSync } from 'node:fs'
 import type { ReactNode } from 'react'
-import { describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { render, screen, within } from '@testing-library/react'
+import { renderToString } from 'react-dom/server'
 import { MemoryRouter } from 'react-router'
 import { AGENT_IDS, JOB_ANCHOR, JOB_STEPS, TOOLS_ANCHOR } from '../content/agents'
 import { LOCALES } from '../i18n/locales'
@@ -20,6 +22,18 @@ const mount = (id: RouteId, locale: (typeof LOCALES)[number], Page: () => ReactN
       </MemoryRouter>
     </ThemeProvider>,
   )
+
+/** jsdom has no matchMedia; this one matches only the queries that contain `matching`. */
+const stubMatchMedia = (matching?: string) =>
+  vi.stubGlobal('matchMedia', (query: string) => ({
+    matches: matching !== undefined && query.includes(matching),
+    media: query,
+    addEventListener: () => {},
+    removeEventListener: () => {},
+  }))
+
+beforeEach(() => stubMatchMedia())
+afterEach(() => vi.unstubAllGlobals())
 
 describe('the Agents page', () => {
   it.each(LOCALES)('names every agent with its job and its limit (%s)', (locale) => {
@@ -115,5 +129,41 @@ describe('ways to the Agents page', () => {
     const links = screen.getAllByRole('link', { name: MESSAGES[locale].nav.agents })
     expect(links.map((a) => a.getAttribute('href'))).toEqual([localizedHref('agents', locale), localizedHref('agents', locale)])
     expect(links[0]).toHaveAttribute('aria-current', 'page')
+  })
+})
+
+describe('motion on the Agents page', () => {
+  const steps = (root: ParentNode) => [...root.querySelectorAll<HTMLElement>(`#${JOB_ANCHOR} [data-drawn]`)]
+
+  it('is complete in the prerendered page, before any script', () => {
+    const html = document.createElement('div')
+    html.innerHTML = renderToString(
+      <ThemeProvider>
+        <MemoryRouter initialEntries={['/agents']}>
+          <AgentsPage />
+        </MemoryRouter>
+      </ThemeProvider>,
+    )
+    expect(steps(html)).toHaveLength(JOB_STEPS.length * 2)
+    for (const el of steps(html)) {
+      expect(el.style.opacity || '1').toBe('1')
+      expect(el.style.clipPath || 'none').toBe('none')
+    }
+    expect(html.querySelector('[data-reveal], canvas')).toBeNull()
+  })
+
+  it('stands still with reduced motion: no canvas, nothing held back', () => {
+    stubMatchMedia('(prefers-reduced-motion: reduce)')
+    const { container } = mount('agents', 'en', AgentsPage)
+    expect(container.querySelector('[data-reveal], [data-agent-dome] canvas')).toBeNull()
+    for (const el of steps(container)) expect(el.style.opacity || '1').toBe('1')
+  })
+
+  it('pins the timeline under the same conditions in the script and in the styles', () => {
+    const page = readFileSync('src/pages/AgentsPage.tsx', 'utf8')
+    const css = readFileSync('src/index.css', 'utf8')
+    const script = /const PINNED = '([^']+)'/.exec(page)?.[1]
+    expect(script).toBeTruthy()
+    expect(css).toContain(`@custom-variant pinned (@media ${script});`)
   })
 })

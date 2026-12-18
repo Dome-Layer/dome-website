@@ -10,6 +10,9 @@
  * in both themes.
  */
 @custom-variant dark ([data-theme="dark"] &);
+/* Where a section may hold still while you scroll: a wide and tall enough screen, with motion
+   allowed. The same query is PINNED in src/pages/AgentsPage.tsx. */
+@custom-variant pinned (@media (min-width: 1024px) and (min-height: 720px) and (prefers-reduced-motion: no-preference));
 
 @theme {
   /* ── v2.0 Colour Ramps ── */
@@ -340,6 +343,96 @@
   .error-dot,
   .error-links {
     animation: none;
+  }
+}
+
+/* ── Motion on the Agents page and in the Tools panel (DESIGN_SYSTEM v2.8, section 8) ──
+   Every timed effect is over within 600ms, delays included, and runs once. The blink is an effect of
+   its own: 200ms, after its character has arrived. */
+
+/* Fade-up (components/ui/Reveal). Neighbours follow 60ms apart on wide screens. */
+[data-reveal='wait'] {
+  opacity: 0;
+  transform: translateY(16px);
+}
+[data-reveal='in'] {
+  transition: opacity 400ms cubic-bezier(0.16, 1, 0.3, 1), transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+/* A part of the block that arrives after the rest of it: the approval under the plan. */
+[data-reveal='wait'] .reveal-last {
+  transform: translateY(100%);
+}
+[data-reveal='in'] .reveal-last {
+  transition: transform 250ms cubic-bezier(0.16, 1, 0.3, 1) 350ms;
+}
+
+/* The agents on the dome, one after another. `backwards` only: once in, the dome may move them. */
+@keyframes agent-enter {
+  from { opacity: 0; scale: 0.7; }
+}
+.agent-enter {
+  animation: agent-enter 320ms cubic-bezier(0.16, 1, 0.3, 1) calc(var(--turn) * 40ms) backwards;
+}
+
+/* The characters blink once when they arrive, and lift what they hold when their card is pointed at. */
+@keyframes cast-blink {
+  50% { transform: scaleY(0.1); }
+}
+.cast-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.agent-enter .cast-eyes {
+  animation: cast-blink 200ms ease-in-out calc(600ms + var(--turn) * 50ms);
+}
+[data-reveal='in'] .cast-eyes {
+  animation: cast-blink 200ms ease-in-out 400ms;
+}
+.cast-held {
+  transition: transform 150ms cubic-bezier(0, 0, 0.2, 1);
+}
+@media (hover: hover) {
+  .cast-card:hover .cast-held { transform: translateY(-4px); }
+}
+
+@media (min-width: 1024px) {
+  [data-reveal='in'] { transition-delay: calc(var(--turn) * 60ms); }
+  [data-reveal='in'] .cast-eyes { animation-delay: calc(400ms + var(--turn) * 60ms); }
+}
+
+/* Opened with the `hidden` attribute, so `display` has to wait for the way out. A browser without
+   discrete transitions shows and hides the panel at once, as before. */
+.panel-fade {
+  transition: opacity 180ms cubic-bezier(0, 0, 0.2, 1), display 180ms allow-discrete;
+}
+.panel-slide {
+  transition: transform 180ms cubic-bezier(0, 0, 0.2, 1);
+}
+.panel-fade[hidden] {
+  opacity: 0;
+  pointer-events: none;
+}
+.panel-fade[hidden] .panel-slide {
+  transform: translateY(-8px);
+}
+@starting-style {
+  .panel-fade:not([hidden]) { opacity: 0; }
+  .panel-fade:not([hidden]) .panel-slide { transform: translateY(-8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-enter,
+  .agent-enter .cast-eyes,
+  [data-reveal='in'] .cast-eyes {
+    animation: none;
+  }
+  .cast-card:hover .cast-held { transform: none; }
+}
+@media print {
+  [data-reveal],
+  [data-reveal] .reveal-last {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 

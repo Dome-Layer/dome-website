@@ -21,7 +21,8 @@ interface ToolsPanelProps {
  * and hands focus back, and so does a click outside, following a link or tabbing past the end.
  *
  * The header is the panel's containing block, so nothing between the two may be positioned. The
- * links are always in the document, so the prerendered page carries them.
+ * links are always in the document, so the prerendered page carries them. It opens with a quick fade
+ * while its content slides down into place, and fades out (`panel-fade`, `panel-slide` in index.css).
  */
 export function ToolsPanel({ open, onOpenChange }: ToolsPanelProps) {
   const { pathname } = useLocation()
@@ -126,7 +127,7 @@ export function ToolsPanel({ open, onOpenChange }: ToolsPanelProps) {
         hidden={!open}
         aria-hidden="true"
         onClick={() => onOpenChange(false)}
-        className="absolute inset-x-0 top-full h-dvh bg-black/50"
+        className="panel-fade absolute inset-x-0 top-full h-dvh bg-black/50"
       />
 
       {/* On the page colour, not the bar's blue: .on-page-surface restores the page tokens here. */}
@@ -134,9 +135,9 @@ export function ToolsPanel({ open, onOpenChange }: ToolsPanelProps) {
         id={panelId}
         hidden={!open}
         onClick={closeOnLink}
-        className="on-page-surface absolute inset-x-0 top-full max-h-[calc(100dvh-4rem-var(--dome-banner-h,0px))] overflow-y-auto border-b border-[var(--color-border-default)] bg-[var(--color-bg-base)] shadow-[0_24px_48px_rgba(0,0,0,0.28)]"
+        className="panel-fade on-page-surface absolute inset-x-0 top-full max-h-[calc(100dvh-4rem-var(--dome-banner-h,0px))] overflow-y-auto border-b border-[var(--color-border-default)] bg-[var(--color-bg-base)] shadow-[0_24px_48px_rgba(0,0,0,0.28)]"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,5fr)_minmax(0,3fr)_minmax(0,4fr)] gap-6 px-6 pb-8 pt-9 sm:px-8 lg:px-12 xl:gap-10">
+        <div className="panel-slide mx-auto grid max-w-7xl grid-cols-[minmax(0,5fr)_minmax(0,3fr)_minmax(0,4fr)] gap-6 px-6 pb-8 pt-9 sm:px-8 lg:px-12 xl:gap-10">
           <div className="-ml-3">{group('signIn', 'grid-cols-2')}</div>
           <div className="flex flex-col gap-5">
             {group('open')}

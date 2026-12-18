@@ -77,7 +77,7 @@ was `vercel.json` until Vercel was retired and keeps that rule syntax; `worker/r
 
 ## Design
 
-- `docs/DESIGN_SYSTEM.md` is a snapshot of the design system (v2.7). Tokens are CSS custom properties
+- `docs/DESIGN_SYSTEM.md` is a snapshot of the design system (v2.8). Tokens are CSS custom properties
   (`src/index.css`, and `@dome-layer/dome-ui`'s `tokens.css`); never hard-code a colour a token covers.
 - Dark is the default theme; the `dome-theme` cookie stores the choice.
 - **The blue surface (v2.7):** the accent is a large surface only as the top bar (every page) and as the opening

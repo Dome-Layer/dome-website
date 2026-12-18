@@ -1,4 +1,5 @@
-import type { CSSProperties } from 'react'
+import { useRef, type CSSProperties } from 'react'
+import { motion, useTransform, type MotionValue } from 'framer-motion'
 import { PublicPage } from '../layouts/PublicPage'
 import { AgentDome } from '../components/agents/AgentDome'
 import { Avatar, Character } from '../components/agents/cast'
@@ -10,11 +11,14 @@ import { ScreenPicture } from '../components/tools/ToolParts'
 import { ForwardLink } from '../components/ui/Button'
 import { Eyebrow } from '../components/ui/Eyebrow'
 import { ArrowRight } from '../components/ui/icons'
+import { Reveal } from '../components/ui/Reveal'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { AGENTS_PAGE_TOOLS, AGENT_IDS, CAST_GROUND, JOB_ANCHOR, JOB_STEPS, TOOLS_ANCHOR } from '../content/agents'
 import { TOOL_PAGES } from '../content/toolPages'
 import { OPEN_DATA_SCREEN } from '../lib/openData'
 import { useTryHref } from '../lib/project'
+import { useMediaQuery } from '../lib/useMediaQuery'
+import { useScrollProgress } from '../lib/useScrollProgress'
 import { localizedHref } from '../i18n/routes'
 import { useLocale, useMessages } from '../i18n/useLocale'
 import type { AgentsText } from '../i18n/messages/types'
@@ -95,12 +99,14 @@ function Team({ t }: { t: AgentsText }) {
       <div className={`flex flex-col gap-10 md:gap-12 ${container}`}>
         <SectionHeading {...t.team} />
         <ul role="list" className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
-          {AGENT_IDS.map((id) => {
+          {AGENT_IDS.map((id, index) => {
             const member = t.team.members[id]
             return (
-              <li
+              <Reveal
+                as="li"
                 key={id}
-                className="grid grid-cols-[116px_minmax(0,1fr)] overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-default)] bg-[var(--color-bg-base)] sm:flex sm:flex-col"
+                turn={index % 4}
+                className="cast-card grid grid-cols-[116px_minmax(0,1fr)] overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-default)] bg-[var(--color-bg-base)] sm:flex sm:flex-col"
               >
                 <div
                   className="flex items-end justify-center bg-[radial-gradient(rgba(138,210,255,0.28)_1px,transparent_1.5px)] bg-[length:14px_14px] sm:h-[164px]"
@@ -119,7 +125,7 @@ function Team({ t }: { t: AgentsText }) {
                     {member.limit}
                   </p>
                 </div>
-              </li>
+              </Reveal>
             )
           })}
         </ul>
@@ -128,72 +134,130 @@ function Team({ t }: { t: AgentsText }) {
   )
 }
 
-/** The recorded job: four steps, each as wide as the minutes it took, and what came out of it. */
+/** Where the job holds still while it plays. The same query as the `pinned:` variant in index.css. */
+const PINNED = '(min-width: 1024px) and (min-height: 720px) and (prefers-reduced-motion: no-preference)'
+const PHONE = '(max-width: 1023px) and (prefers-reduced-motion: no-preference)'
+/**
+ * The share of the scroll the four steps take; the rest lets the finished line rest a moment. The
+ * scroll is 2.2 screens (the 270vh runway less the one on screen, plus half a screen of lead), and
+ * each step takes half a screen, so the first is complete exactly when the frame pins.
+ */
+const STEPS_SHARE = (JOB_STEPS.length * 0.5) / 2.2
+
+/**
+ * The recorded job: four steps, each as wide as the minutes it took, and what came out of it.
+ *
+ * On a desktop the timeline holds still while you scroll, like "Four phases" on the home page: the
+ * line of minutes draws across and each step's words arrive with it. The first step draws on the way
+ * in, so a link to the job never lands on an empty line. Below `lg` the line draws down, step by step.
+ *
+ * The runway is plain CSS (`pinned:`), not set by a script, so the page has its final height from
+ * the start and a link to a section further down lands where it should.
+ */
 function Job({ t }: { t: AgentsText }) {
+  const pinned = useMediaQuery(PINNED)
+  const phone = useMediaQuery(PHONE)
+  const runway = useRef<HTMLDivElement>(null)
+  const along = useScrollProgress(runway, pinned ? { kind: 'runway', lead: 0.5 } : { kind: 'off' })
   return (
-    <section id={JOB_ANCHOR} className="scroll-mt-16 bg-[var(--color-bg-base)] py-20 md:py-24">
-      <div className={`flex flex-col gap-12 ${container}`}>
-        <SectionHeading {...t.job} />
-        <ol
-          className="grid lg:gap-1 lg:[grid-template-columns:var(--job-columns)]"
-          style={{ '--job-columns': JOB_STEPS.map((step) => `${step.minutes}fr`).join(' ') } as CSSProperties}
-        >
-          {JOB_STEPS.map((step, index) => {
-            const text = t.job.steps[index]
-            const human = step.who === 'human'
-            const avatar = 'h-[34px] w-[34px] xl:h-[42px] xl:w-[42px]'
-            return (
-              <li key={step.start} className="group grid grid-cols-[100px_minmax(0,1fr)] gap-x-[18px] lg:flex lg:flex-col">
-                <div
-                  className={`flex flex-col items-center justify-center gap-2 py-4 text-center group-first:rounded-t-[var(--radius-lg)] group-last:rounded-b-[var(--radius-lg)] lg:h-[132px] lg:items-start lg:px-4 lg:py-0 lg:text-left xl:h-[104px] xl:flex-row xl:items-center xl:justify-start xl:gap-3 lg:group-first:rounded-l-[var(--radius-lg)] lg:group-first:rounded-tr-none lg:group-last:rounded-r-[var(--radius-lg)] lg:group-last:rounded-bl-none ${
-                    human
-                      ? 'border-[1.5px] border-[var(--color-border-strong)] max-lg:border-t-0'
-                      : 'bg-[var(--color-accent)] text-[var(--color-text-on-accent)]'
-                  }`}
-                >
-                  {human ? (
-                    <Avatar who="human" className={avatar} />
-                  ) : (
-                    <span className="flex max-w-[76px] flex-wrap justify-center gap-1 lg:max-w-none lg:flex-nowrap lg:gap-0 lg:[&>*+*]:-ml-[10px] xl:[&>*+*]:-ml-[15px]">
-                      {step.who.map((id) => (
-                        <Avatar key={id} who={id} className={`${avatar} ring-2 ring-[var(--color-accent)]`} />
-                      ))}
-                    </span>
-                  )}
-                  <p className="whitespace-nowrap text-[24px] font-bold leading-none tracking-[-0.02em] lg:text-[26px]">
-                    {step.minutes} {t.job.minutes}
-                    <span
-                      className={`mt-1.5 block text-[12px] font-medium tracking-normal lg:text-[13px] ${human ? 'text-[var(--color-text-secondary)]' : ''}`}
-                    >
-                      {text.who}
-                    </span>
-                  </p>
-                </div>
-                <div className="flex flex-col gap-1.5 py-5 lg:pb-0 lg:pr-5 lg:pt-[18px]">
-                  <p className="text-[13px] tabular-nums text-[var(--color-text-tertiary)]">{step.start}</p>
-                  <h3 className="text-[18px] font-semibold leading-[1.35] tracking-[-0.01em]">{text.title}</h3>
-                  <p className={small}>{text.body}</p>
-                </div>
-              </li>
-            )
-          })}
-        </ol>
-        <div className="grid items-center gap-9 lg:mt-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14">
-          <div className="flex flex-col gap-7">
-            <h3 className="text-[28px] font-bold leading-[1.15] tracking-[-0.025em]">{t.job.outcome.heading}</h3>
-            <ul role="list" className="flex flex-col gap-5">
-              {t.job.outcome.items.map((item) => (
-                <li key={item.text} className="grid grid-cols-[48px_minmax(0,1fr)] gap-3">
-                  <span className="text-[40px] font-bold leading-none tracking-[-0.03em] text-[var(--color-text-accent)]">{item.figure}</span>
-                  <span className={`pt-1.5 ${small}`}>{item.text}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <DashboardHome />
+    <section id={JOB_ANCHOR} className="scroll-mt-16 bg-[var(--color-bg-base)] pb-20 pt-20 md:pb-24 md:pt-24 pinned:scroll-mt-0 pinned:pt-0">
+      <div ref={runway} className="pinned:h-[270vh]">
+        <div className={`flex flex-col gap-12 pinned:sticky pinned:top-0 pinned:h-screen pinned:justify-center pinned:pt-[calc(4rem+var(--dome-banner-h,0px))] ${container}`}>
+          <SectionHeading {...t.job} />
+          <ol
+            className="grid lg:gap-1 lg:[grid-template-columns:var(--job-columns)]"
+            style={{ '--job-columns': JOB_STEPS.map((step) => `${step.minutes}fr`).join(' ') } as CSSProperties}
+          >
+            {JOB_STEPS.map((step, index) => (
+              <Step key={step.start} t={t} index={index} along={along} phone={phone} />
+            ))}
+          </ol>
         </div>
       </div>
+      <div className={`mt-12 grid items-center gap-9 lg:mt-20 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14 pinned:mt-0 ${container}`}>
+        <Reveal className="flex flex-col gap-7">
+          <h3 className="text-[28px] font-bold leading-[1.15] tracking-[-0.025em]">{t.job.outcome.heading}</h3>
+          <ul role="list" className="flex flex-col gap-5">
+            {t.job.outcome.items.map((item) => (
+              <li key={item.text} className="grid grid-cols-[48px_minmax(0,1fr)] gap-3">
+                <span className="text-[40px] font-bold leading-none tracking-[-0.03em] text-[var(--color-text-accent)]">{item.figure}</span>
+                <span className={`pt-1.5 ${small}`}>{item.text}</span>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+        <Reveal turn={1} className="min-w-0">
+          <DashboardHome />
+        </Reveal>
+      </div>
     </section>
+  )
+}
+
+/** The line has round ends: left and right on a desktop, top and bottom on a phone. */
+const corners =
+  'group-first:rounded-t-[var(--radius-lg)] group-last:rounded-b-[var(--radius-lg)] lg:group-first:rounded-l-[var(--radius-lg)] lg:group-first:rounded-tr-none lg:group-last:rounded-r-[var(--radius-lg)] lg:group-last:rounded-bl-none'
+
+function Step({ t, index, along, phone }: { t: AgentsText; index: number; along: MotionValue<number>; phone: boolean }) {
+  const step = JOB_STEPS[index]
+  const text = t.job.steps[index]
+  const human = step.who === 'human'
+  const avatar = 'h-[34px] w-[34px] xl:h-[42px] xl:w-[42px]'
+
+  // On a desktop each step has its own slice of the runway; on a phone, its own way past the line.
+  const row = useRef<HTMLLIElement>(null)
+  const slice = STEPS_SHARE / JOB_STEPS.length
+  const across = useTransform(along, [index * slice, (index + 1) * slice], [0, 1])
+  const down = useScrollProgress(row, phone ? { kind: 'line', at: 0.75 } : { kind: 'off' })
+  const drawn = phone ? down : across
+  const line = useTransform(drawn, (v) => {
+    if (v >= 1) return 'none'
+    const rest = `${((1 - v) * 100).toFixed(2)}%`
+    return phone ? `inset(0 0 ${rest} 0)` : `inset(0 ${rest} 0 0)`
+  })
+  const opacity = useTransform(drawn, [0.1, 0.45], [0, 1])
+  const y = useTransform(drawn, [0.1, 0.45], [16, 0])
+
+  return (
+    <li ref={row} className="group grid grid-cols-[100px_minmax(0,1fr)] gap-x-[18px] lg:flex lg:flex-col">
+      {/* A faint track under the line shows where it is going. */}
+      <div className={`bg-[var(--color-bg-muted)] ${corners}`}>
+        <motion.div
+          // Remounted when the direction changes, so no half-drawn value is left behind.
+          key={phone ? 'down' : 'across'}
+          data-drawn
+          style={{ clipPath: line }}
+          className={`flex h-full flex-col items-center justify-center gap-2 py-4 text-center lg:h-[132px] lg:items-start lg:px-4 lg:py-0 lg:text-left xl:h-[104px] xl:flex-row xl:items-center xl:justify-start xl:gap-3 ${corners} ${
+            human
+              ? 'border-[1.5px] border-[var(--color-border-strong)] bg-[var(--color-bg-base)] max-lg:border-t-0'
+              : 'bg-[var(--color-accent)] text-[var(--color-text-on-accent)]'
+          }`}
+        >
+          {step.who === 'human' ? (
+            <Avatar who="human" className={avatar} />
+          ) : (
+            <span className="flex max-w-[76px] flex-wrap justify-center gap-1 lg:max-w-none lg:flex-nowrap lg:gap-0 lg:[&>*+*]:-ml-[10px] xl:[&>*+*]:-ml-[15px]">
+              {step.who.map((id) => (
+                <Avatar key={id} who={id} className={`${avatar} ring-2 ring-[var(--color-accent)]`} />
+              ))}
+            </span>
+          )}
+          <p className="whitespace-nowrap text-[24px] font-bold leading-none tracking-[-0.02em] lg:text-[26px]">
+            {step.minutes} {t.job.minutes}
+            <span
+              className={`mt-1.5 block text-[12px] font-medium tracking-normal lg:text-[13px] ${human ? 'text-[var(--color-text-secondary)]' : ''}`}
+            >
+              {text.who}
+            </span>
+          </p>
+        </motion.div>
+      </div>
+      <motion.div data-drawn style={{ opacity, y }} className="flex flex-col gap-1.5 py-5 lg:pb-0 lg:pr-5 lg:pt-[18px]">
+        <p className="text-[13px] tabular-nums text-[var(--color-text-tertiary)]">{step.start}</p>
+        <h3 className="text-[18px] font-semibold leading-[1.35] tracking-[-0.01em]">{text.title}</h3>
+        <p className={small}>{text.body}</p>
+      </motion.div>
+    </li>
   )
 }
 
@@ -211,7 +275,7 @@ function Control({ t }: { t: AgentsText }) {
   return (
     <FullBleedSection media="textureNetwork" className="border-y border-[var(--color-border-subtle)]">
       <div className="grid items-center gap-12 py-20 md:py-24 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
-        <figure className="m-0 max-lg:order-last">
+        <Reveal as="figure" className="m-0 max-lg:order-last">
           <div className="overflow-hidden rounded-[var(--radius-xl)] border border-[var(--color-border-strong)] bg-[var(--color-bg-base)]">
             <div className={part}>
               <p className={label}>{plan.label}</p>
@@ -233,7 +297,7 @@ function Control({ t }: { t: AgentsText }) {
                 ))}
               </ul>
             </div>
-            <div className="flex items-center gap-3.5 bg-[var(--color-accent)] px-6 py-5 text-[var(--color-text-on-accent)]">
+            <div className="reveal-last flex items-center gap-3.5 bg-[var(--color-accent)] px-6 py-5 text-[var(--color-text-on-accent)]">
               <Avatar who="human" ground="#0B4F96" className="h-12 w-12" />
               <p className="text-[13px] leading-[1.45]">
                 <span className="block text-[16px] font-semibold">{plan.approved}</span>
@@ -245,7 +309,7 @@ function Control({ t }: { t: AgentsText }) {
             </div>
           </div>
           <figcaption className="mt-2.5 text-[12px] leading-[1.5] text-[var(--color-text-secondary)]">{plan.caption}</figcaption>
-        </figure>
+        </Reveal>
         <div className="flex flex-col gap-9">
           <SectionHeading eyebrow={t.control.eyebrow} heading={t.control.heading} />
           <ol className="grid gap-7 sm:grid-cols-2">
@@ -290,11 +354,13 @@ function InsideTheTools({ t }: { t: AgentsText }) {
       <div className={`flex flex-col gap-12 ${container}`}>
         <SectionHeading {...t.tools} />
         <ul role="list" className="grid gap-6 lg:grid-cols-3">
-          {AGENTS_PAGE_TOOLS.map((id) => {
+          {AGENTS_PAGE_TOOLS.map((id, index) => {
             const item = t.tools.items[id]
             return (
-              <li
+              <Reveal
+                as="li"
                 key={id}
+                turn={index}
                 className="flex flex-col overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border-default)] bg-[var(--color-bg-base)]"
               >
                 <div className="aspect-[16/9.4] overflow-hidden border-b border-[var(--color-border-default)]">
@@ -317,7 +383,7 @@ function InsideTheTools({ t }: { t: AgentsText }) {
                   </dl>
                   <ForwardLink to={localizedHref(id, locale)}>{item.link}</ForwardLink>
                 </div>
-              </li>
+              </Reveal>
             )
           })}
         </ul>

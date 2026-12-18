@@ -2,9 +2,9 @@
 working in this repo alone can read it. The canonical copy lives in the private dome-docs repo; when the
 two differ, dome-docs wins. Dashes were replaced by colons, commas or 'to' in this copy (house style). -->
 
-# DOME Design System v2.7
+# DOME Design System v2.8
 **Governance-Driven Operational AI**
-Last updated: October 2026
+Last updated: December 2026
 
 > This file is the single source of truth for all DOME brand and UI decisions.
 > It supersedes DOME_Design_System_v1.0.md and the original extracted system from domelayer.com.
@@ -74,6 +74,12 @@ Last updated: October 2026
 > you like to do?" with one action tile per tool). The home hero's motion exception (v2.3) is
 > unchanged and still covers the home hero only. Rationale in `DOME_DECISIONS.md`, 2026-10-28,
 > "The blue surface as a rule".
+
+> **v2.8 (2026-12-18): motion on the Agents page.** Section 8 gains "Motion on the Agents page
+> (v2.8)". The opening of domelayer.com's Agents page is the second place, after the home hero,
+> where a scene may answer the pointer; scroll never moves it. The page also sets how the fade-up,
+> the pinned timeline, the characters and the Tools panel move. Approved by Francesco with the plan
+> for the page. Rationale in `DOME_DECISIONS.md`, 2026-12-18.
 
 ---
 
@@ -1287,7 +1293,8 @@ npm install lucide-react
 
 > Maximum animation duration: 600ms. Never exceed this in any UI component.
 > (v2.3: scroll-linked and pointer-linked motion in the home hero has no fixed duration, so the
-> ceiling does not apply to it; see "Input-driven motion" below. Its timed parts still keep it.)
+> ceiling does not apply to it; see "Input-driven motion" below. Its timed parts still keep it.
+> v2.8: the same holds for the opening of the Agents page, pointer only.)
 
 ### Easing Tokens
 
@@ -1347,7 +1354,7 @@ export const modalEntrance = {
 The home hero on domelayer.com is the one place where motion leads instead of following a state
 change: a generative particle scene that answers scroll and pointer. The exception covers that
 component only, and only under the conditions below. Anything else that wants the same freedom needs
-its own decision.
+its own decision. One has been made since: the opening of the Agents page (v2.8, below).
 
 - **Two scenes, one breakpoint.** "The dome opens" at 768px and up: a dotted hemisphere, the DOME
   mark, that parts to the left and right on scroll. "Signal to record" below 768px: scattered raw
@@ -1376,6 +1383,26 @@ its own decision.
 - **Cost.** Canvas 2D without a library (framer-motion stays the library for everything else). The
   loop pauses when the hero is off screen or the tab is hidden; device pixel ratio is capped at 2;
   glow comes from pre-rendered sprites, never `shadowBlur`.
+
+### Motion on the Agents page (v2.8)
+
+- **The opening answers the pointer.** With a mouse over it, the dome turns a few degrees as the
+  pointer moves, the agents travel with it, and the dots near the pointer gather and brighten. It does not
+  react to scroll and does not split open: it carries the team. Nothing moves on touch screens.
+- **No cost at rest.** The dome at rest is an SVG in the prerendered HTML. The canvas draws only while
+  the pointer moves, and stops by itself once everything has settled.
+- **The agents arrive one after another**, within 600ms in all, then blink once (200ms each). In CSS,
+  so it starts with the first paint.
+- **Fade-up (`Reveal`).** A block rises 16px as it first comes on screen: 400ms, neighbours 60ms
+  apart, so a row of four is done within 600ms. A block already on screen never moves. In the approved
+  plan, the approval itself arrives last.
+- **The pinned timeline.** Like the method on the home page: it holds still while the line draws
+  across a faint track with the scroll. Only from 1024px wide and 720px high. Below 1024px the line draws down.
+  The extra height is plain CSS, so links to later sections land where they should.
+- **The characters** lift what they hold by 4px when their card is pointed at (150ms).
+- **The Tools panel** fades in and its content slides 8px into place (180ms), and fades out.
+- **Readable without motion.** The prerendered page shows everything. Content is only held back by a
+  script that has already started, only below the screen, and never with reduced motion.
 
 ### Reduced Motion
 
@@ -1792,7 +1819,7 @@ Each product uses the same `app.css` token definitions. Copy the Tailwind v4 con
 - Do not place two primary buttons side by side
 - Do not use drop shadows on flat page surfaces: only floating elements
 - Do not use status colours (success/warning/error) for brand decoration
-- Do not exceed 600ms for any animation duration
+- Do not exceed 600ms for any animation duration (scroll- and pointer-linked motion: section 8)
 - Do not hardcode hex values in component styles: always reference semantic tokens
 - Do not use the old token names (`--bg-primary`, `--accent-cyan`, etc.) in any new code
 
