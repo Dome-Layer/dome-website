@@ -82,9 +82,11 @@ describe('the Open Data tool page', () => {
     expect(document.body.textContent).not.toMatch(/34,5\d\d/)
   })
 
-  it.each(['/dome/open-data', '/it/dome/open-data', '/nl/dome/open-data', '/de/dome/open-data'])('names only sources the dashboard shows: %s', (path) => {
+  it.each(['/dome/open-data', '/it/dome/open-data', '/nl/dome/open-data', '/de/dome/open-data'])('names only sources the dashboard shows, and code as the writer: %s', (path) => {
     renderPage(path)
     expect(document.body.textContent).toContain('lead_lag:energy_then_ecb')
+    expect(document.body.textContent).toContain('written_bycode')
+    expect(document.body.textContent).not.toMatch(/Claude|claude-/) // code writes the insights since 2026-12-18
     expect(document.body.textContent).not.toMatch(/ALFRED|GDPC1|\bGDP\b|\bPIL\b|\bbbp\b|\bBIP\b|\bUSA?\b|Amerikaanse/)
   })
 })

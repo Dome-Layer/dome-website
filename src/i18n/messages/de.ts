@@ -107,8 +107,8 @@ export const de: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: was sich in öffentlichen Daten bewegt, geprüft | DOME',
-      description: 'Code verfolgt Währungen und Rohstoffpreise, KI beschreibt, was sich bewegt hat, und Code prüft jede Zahl.',
-      ogDescription: 'Was sich in den öffentlichen Daten der Welt bewegt hat, beschrieben von KI und Zahl für Zahl von Code geprüft.',
+      description: 'Code verfolgt Währungen und Rohstoffpreise, beschreibt, was sich bewegt hat, und prüft jede Zahl vor der Veröffentlichung.',
+      ogDescription: 'Was sich in den öffentlichen Daten der Welt bewegt hat, von Code beschrieben und Zahl für Zahl geprüft.',
       imageAlt: 'Die DOME-Tools',
     },
     home: {
@@ -291,7 +291,7 @@ openData: {
       phase: 'Daten · Erkenntnis',
       badge: 'Live · kostenlos, ohne Anmeldung',
       tagline: 'Sehen Sie, was sich in den öffentlichen Daten der Welt bewegt hat, bevor jemand darüber schreibt.',
-      lead: 'Ein Collector sammelt Daten von Zentralbanken, der Weltbank, der UN und weiteren Quellen nach festem Plan. Code durchsucht Währungen und Rohstoffpreise nach dem, was ein Mensch übersehen würde, KI schreibt es auf, und Code prüft jede Zahl vor der Veröffentlichung.',
+      lead: 'Ein Collector sammelt Daten von Zentralbanken, der Weltbank, der UN und weiteren Quellen nach festem Plan. Code durchsucht Währungen und Rohstoffpreise nach dem, was ein Mensch übersehen würde, schreibt es in festen Sätzen auf und prüft jede Zahl vor der Veröffentlichung.',
       open: 'Dashboard öffnen',
       howLink: 'So entsteht eine Erkenntnis',
       shot: {
@@ -332,8 +332,8 @@ openData: {
       },
       how: {
         eyebrow: 'So entsteht eine Erkenntnis',
-        heading: 'Die KI schreibt. Der Code prüft.',
-        lead: 'Ein Modell ist gut im Bemerken und Erklären, und schlecht in Rechnungen, die es nicht sieht. Deshalb rechnet es nie selbst, und nichts, was es schreibt, wird veröffentlicht, bevor die Zahlen belegt sind.',
+        heading: 'Code schreibt es. Code prüft es.',
+        lead: 'Jede Erkenntnis ist ein fester Satz, gefüllt mit Zahlen aus den Daten. Keine KI schreibt daran mit, und nichts wird veröffentlicht, bevor eine getrennte Prüfung jede Zahl belegt hat.',
         stages: [
           {
             title: 'Sammeln',
@@ -347,8 +347,8 @@ openData: {
           },
           {
             title: 'Die wenigen aufschreiben, die zählen',
-            body: 'Das Modell sieht nur die Vorauswahl und ihre Zahlen und beschreibt jede in einfachen Worten, auch wenn ein Muster keinen Beweis für eine Ursache liefert.',
-            who: 'Claude',
+            body: 'Jede Art von Fund hat eigene Sätze, gefüllt mit den eigenen Zahlen. Bei einem Muster steht immer dabei, dass es kein Beweis für eine Ursache ist.',
+            who: 'Code',
           },
           {
             title: 'Jede Zahl belegen',
@@ -370,8 +370,8 @@ openData: {
       },
       record: {
         eyebrow: 'Was jede Erkenntnis mitbringt',
-        heading: 'Eine KI-Aussage, die Sie prüfen können.',
-        lead: 'Jede Erkenntnis nennt die Datenversionen, die sie gelesen hat, und ihre Prüfsummen, das Modell, das sie geschrieben hat, und das Ergebnis jeder Prüfung. Ein Governance-Ereignis bewahrt denselben Eintrag, wie bei jedem DOME-Tool.',
+        heading: 'Eine Aussage, die Sie prüfen können.',
+        lead: 'Jede Erkenntnis nennt die Datenversionen, die sie gelesen hat, und ihre Prüfsummen, dass Code sie geschrieben hat, und das Ergebnis jeder Prüfung. Ein Governance-Ereignis bewahrt denselben Eintrag, wie bei jedem DOME-Tool.',
         caption: 'Der Eintrag einer echten Erkenntnis zu Energiepreisen und EZB-Einlagensatz, wie im Dezember 2026 veröffentlicht. Prüfsummen gekürzt.',
       },
       limits: {
@@ -481,7 +481,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Was sich in öffentlichen Daten bewegt hat, Zahl für Zahl geprüft.',
-        lead: 'Ein öffentliches Dashboard: Code verfolgt Währungen und Rohstoffpreise, KI beschreibt die wenigen, die sich bewegt haben, und Code belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
+        lead: 'Ein öffentliches Dashboard: Code verfolgt Währungen und Rohstoffpreise, beschreibt die wenigen, die sich bewegt haben, und belegt jede Zahl, bevor sie online geht. Kostenlos, ohne Anmeldung.',
         open: 'Dashboard öffnen',
         details: 'So funktioniert es',
       },
