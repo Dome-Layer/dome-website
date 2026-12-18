@@ -104,8 +104,8 @@ export const nl: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: wat er bewoog in openbare data, gecontroleerd | DOME',
-      description: 'Code volgt valuta’s en grondstofprijzen, AI beschrijft wat er bewoog, en code controleert elk gepubliceerd cijfer.',
-      ogDescription: 'Wat er bewoog in de openbare data van de wereld, beschreven door AI en cijfer voor cijfer gecontroleerd door code.',
+      description: 'Code volgt valuta’s en grondstofprijzen, beschrijft wat er bewoog en controleert elk cijfer vóór publicatie.',
+      ogDescription: 'Wat er bewoog in de openbare data van de wereld, beschreven door code en cijfer voor cijfer gecontroleerd.',
       imageAlt: 'De DOME-tools',
     },
     home: {
@@ -279,7 +279,7 @@ openData: {
       phase: 'Data · Inzicht',
       badge: 'Live · gratis, zonder inloggen',
       tagline: 'Zie wat er bewoog in de openbare data van de wereld, voordat iemand erover schrijft.',
-      lead: 'Een collector verzamelt data van centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. Code volgt valuta’s en grondstofprijzen en zoekt wat een mens zou missen, AI schrijft het op, en code controleert elk cijfer voordat het wordt gepubliceerd.',
+      lead: 'Een collector verzamelt data van centrale banken, de Wereldbank, de VN en anderen volgens een vast schema. Code volgt valuta’s en grondstofprijzen en zoekt wat een mens zou missen, schrijft het op in vaste zinnen en controleert elk cijfer voordat het wordt gepubliceerd.',
       open: 'Open het dashboard',
       howLink: 'Zo ontstaat een inzicht',
       shot: {
@@ -320,8 +320,8 @@ openData: {
       },
       how: {
         eyebrow: 'Zo ontstaat een inzicht',
-        heading: 'De AI schrijft. De code controleert.',
-        lead: 'Een model is goed in opmerken en uitleggen, en slecht in rekenwerk dat het niet ziet. Dus rekent het nooit zelf, en niets wat het schrijft wordt gepubliceerd voordat de getallen bewezen zijn.',
+        heading: 'Code schrijft het. Code controleert het.',
+        lead: 'Elk inzicht is een vaste zin, ingevuld met cijfers uit de data. Er schrijft geen AI aan mee, en niets wordt gepubliceerd voordat een aparte controle elk getal heeft bewezen.',
         stages: [
           {
             title: 'Verzamelen',
@@ -335,8 +335,8 @@ openData: {
           },
           {
             title: 'De paar die ertoe doen opschrijven',
-            body: 'Het model ziet alleen de shortlist en de cijfers ervan, en beschrijft elk in gewone taal, met de vermelding wanneer een patroon geen bewijs van oorzaak is.',
-            who: 'Claude',
+            body: 'Elk soort vondst heeft eigen zinnen, ingevuld met de eigen cijfers. Bij een patroon staat altijd dat het geen bewijs van een oorzaak is.',
+            who: 'Code',
           },
           {
             title: 'Elk getal bewijzen',
@@ -358,8 +358,8 @@ openData: {
       },
       record: {
         eyebrow: 'Wat elk inzicht meedraagt',
-        heading: 'Een AI-bewering die u kunt controleren.',
-        lead: 'Elk inzicht noemt de dataversies die het las en hun checksums, het model dat het schreef en de uitkomst van elke controle. Een governance-event bewaart hetzelfde verslag, zoals bij elke DOME-tool.',
+        heading: 'Een bewering die u kunt controleren.',
+        lead: 'Elk inzicht noemt de dataversies die het las en hun checksums, dat code het schreef en de uitkomst van elke controle. Een governance-event bewaart hetzelfde verslag, zoals bij elke DOME-tool.',
         caption: 'Het verslag van een echt inzicht, over energieprijzen en de ECB-depositorente, zoals gepubliceerd in december 2026. Checksums ingekort.',
       },
       limits: {
@@ -463,7 +463,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Wat er bewoog in openbare data, cijfer voor cijfer gecontroleerd.',
-        lead: 'Een openbaar dashboard: code volgt valuta’s en grondstofprijzen, AI beschrijft de paar die bewogen, en code bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
+        lead: 'Een openbaar dashboard: code volgt valuta’s en grondstofprijzen, beschrijft de paar die bewogen en bewijst elk getal voordat het online gaat. Gratis, zonder inloggen.',
         open: 'Open het dashboard',
         details: 'Zo werkt het',
       },
