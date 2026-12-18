@@ -33,6 +33,7 @@ export const nl: Messages = {
     toolsTogether: 'Hoe de tools samenwerken',
     featured: { title: 'Zie wat er deze week bewoog', body: 'Open Data staat live, inloggen is niet nodig.' },
     dome: 'DOME',
+    agents: 'Agents',
     about: 'Over DOME',
     contact: 'Contact',
     signIn: 'Inloggen',
@@ -189,6 +190,15 @@ openData: {
       twitterDescription: 'Van factuur tot goedkeuring, met een menselijke goedkeuring en een volledige audittrail.',
       imageAlt: 'DOME Agent Flow: gecontroleerde workflow van factuur tot goedkeuring',
       twitterImageAlt: 'DOME Agent Flow',
+    },
+    agents: {
+      name: 'Agents',
+      title: 'De AI-agents die DOME helpen bouwen | DOME',
+      description:
+        'Acht AI-agents, elk met één taak, helpen DOME bouwen. Lees wie wat doet, hoe één echte klus 21 minuten duurde en waar een mens ja moet zeggen.',
+      ogDescription:
+        'Acht AI-agents plannen, bouwen en controleren. Een mens keurt elk plan en elke release goed. Bekijk één echte klus, van verzoek tot klaar in 21 minuten.',
+      imageAlt: 'De AI-agents die DOME helpen bouwen',
     },
     about: {
       name: 'Over DOME',
@@ -420,6 +430,12 @@ openData: {
         lead: 'Agent Flow koppelt de tools tot één gecontroleerde workflow. Elke run volgt een factuur van binnenkomst tot de beslissing, genomen door een medewerker op naam waar het beleid dat vraagt.',
         cta: 'Zo werkt Agent Flow',
       },
+      agents: {
+        eyebrow: 'Het agentteam',
+        heading: 'Gebouwd met AI-agents, goedgekeurd door een mens.',
+        lead: 'Acht AI-agents, elk met één taak, zijn begonnen DOME mee te bouwen. Een human in the loop (HITL) keurt elk plan en elke release goed.',
+        cta: 'Maak kennis met de agents',
+      },
       closing: {
         heading: 'Probeer een tool, of bekijk de doorloop.',
         body: 'Vijf tools staan open voor iedereen die inlogt, en voor Open Data is inloggen niet nodig. Agent Flow draait als besloten demo: bekijk hoe het werkt, of vraag toegang aan.',
@@ -483,6 +499,109 @@ openData: {
       },
       hire: 'Wilt u een rondleiding met uw eigen proces? Dat hoort bij de automatiseringsreview op',
     },
+    agents: {
+      hero: {
+        eyebrow: 'Het agentteam',
+        heading: 'De agents die DOME helpen bouwen.',
+        lead: 'Acht AI-agents, elk met één taak. Ze plannen, ontwerpen, bouwen, testen en beoordelen. Een human in the loop (HITL) start het werk, keurt het plan goed en beslist wat live gaat.',
+        seeJob: 'Bekijk een echte klus',
+        toolsUse: 'AI in de tools',
+        note: 'Een vroege pilot: tot nu toe één klus afgerond, in één tool.',
+        human: 'Human in the loop',
+        humanRole: 'keurt elk plan en elke release goed',
+      },
+      team: {
+        eyebrow: 'Wie doet wat',
+        heading: 'Elk één taak, en een duidelijke grens.',
+        lead: 'Geen enkele agent doet alles. De agents die het werk controleren, kunnen het niet wijzigen.',
+        members: {
+          productManager: { phase: 'Plannen', name: 'Productmanager', body: 'Zet een verzoek om in een kort plan met duidelijke, toetsbare doelen.', limit: 'Leest alleen' },
+          architect: { phase: 'Plannen', name: 'Architect', body: 'Kiest de aanpak en gaat na wat de wijziging nog meer kan raken.', limit: 'Schrijft alleen ontwerpnotities' },
+          designer: { phase: 'Plannen en bouwen', name: 'Designer', body: 'Geeft de schermen en de teksten vorm, in vier talen, voor elke lezer.', limit: 'Schrijft schermen en tekst' },
+          developer: { phase: 'Bouwen', name: 'Ontwikkelaar', body: 'Schrijft de wijziging volgens het goedgekeurde plan.', limit: 'Schrijft code' },
+          tester: { phase: 'Controleren', name: 'Tester', body: 'Maakt van elk doel een test en probeert het resultaat daarna stuk te krijgen.', limit: 'Schrijft alleen tests' },
+          reviewer: { phase: 'Controleren', name: 'Reviewer', body: 'Leest de afgeronde wijziging met een frisse blik, vóór een mens dat doet.', limit: 'Leest alleen' },
+          security: { phase: 'Controleren', name: 'Beveiligingsspecialist', body: 'Zoekt naar alles wat gegevens kan blootleggen of het inloggen kan verzwakken.', limit: 'Leest alleen' },
+          docsWriter: { phase: 'Vastleggen', name: 'Technisch schrijver', body: 'Legt vast wat er is veranderd, zodat de volgende klus goed geïnformeerd begint.', limit: 'Schrijft documenten' },
+        },
+      },
+      job: {
+        eyebrow: 'Een echte klus, 15 december 2026',
+        heading: 'Van verzoek tot klaar in 21 minuten.',
+        lead: 'Het Governance Dashboard had een pagina die u makkelijk over het hoofd zag. De agents losten dat op in 9 minuten. De human in the loop had er 12 nodig.',
+        minutes: 'min',
+        steps: [
+          { who: '3 agents', title: 'Ze schrijven het plan', body: 'Productmanager, architect en designer toetsen het verzoek aan de echte code.' },
+          { who: 'HITL', title: 'Een mens keurt het goed', body: 'De agents kregen de opdracht te beginnen voordat de goedkeuring was vastgelegd. Ze weigerden tot dat was gebeurd.' },
+          { who: '4 agents', title: 'Ze bouwen en controleren', body: 'De ontwikkelaar bouwt, de tester test, de reviewer en de beveiligingsspecialist lezen mee.' },
+          { who: 'HITL', title: 'Een mens zegt ja', body: 'Eerst volgt een aparte controle. Daarna wordt de wijziging met de hand geaccepteerd, om 10:06.' },
+        ],
+        outcome: {
+          heading: 'Wat het opleverde',
+          items: [
+            { figure: '1', text: 'nieuwe kaart op de startpagina, zodat niemand de workflowruns mist' },
+            { figure: '4', text: 'talen, tegelijk met de wijziging geschreven' },
+            { figure: '6', text: 'bestanden gewijzigd, allemaal genoemd in het goedgekeurde plan' },
+          ],
+        },
+        screen: {
+          intro: 'Audittrail en compliancerapportage voor alle AI-tools van DOME.',
+          cards: {
+            events: { title: 'Gebeurtenissenlog', body: 'Bekijk en filter alle governancegebeurtenissen van elke tool.' },
+            workflow: { title: 'Workflowruns', body: 'Volg elke Agent Flow-run stap voor stap over meerdere tools.' },
+            compliance: { title: 'Compliance', body: 'Geactiveerde regels, beslissingen met menselijke controle en de verdeling van betrouwbaarheid.' },
+            export: { title: 'PDF-export', body: 'Maak een downloadbaar auditrapport voor elke periode.' },
+          },
+          built: 'Gebouwd door de agents',
+          caption: 'De startpagina van het dashboard na de wijziging, hier nagetekend. De echte staat live.',
+        },
+      },
+      control: {
+        eyebrow: 'Human in the loop (HITL)',
+        heading: 'Niets begint en niets gaat live zonder een mens.',
+        gates: [
+          { title: 'Eerste ja: het plan', body: 'Er wordt geen code geschreven voordat een mens het plan heeft gelezen en goedgekeurd.' },
+          { title: 'Tweede ja: het resultaat', body: 'De agents stoppen bij een afgerond voorstel. Alleen een mens kan het accepteren.' },
+        ],
+        neverHeading: 'Wat ze nooit uit zichzelf doen',
+        never: { live: 'Een wijziging live zetten', database: 'Een database wijzigen', limits: 'Hun eigen grenzen versoepelen', money: 'Geld uitgeven' },
+        plan: {
+          label: 'Het plan in het kort',
+          title: 'De ontbrekende Workflow-kaart toevoegen aan de startpagina',
+          by: 'Geschreven door de productmanager, de architect en de designer',
+          decideLabel: 'Wat de mens moest beslissen',
+          decide: 'De kaart “Workflow” of “Workflowruns” noemen? De agents raadden het tweede aan.',
+          touchLabel: 'Raakt de wijziging aan',
+          touches: [
+            'De database',
+            'Het inloggen',
+            'Persoonsgegevens',
+            'Betaalde diensten',
+          ],
+          no: 'Nee',
+          approved: 'Goedgekeurd door de human in the loop',
+          approvedWhen: '15 december 2026, voordat er code was geschreven',
+          caption: 'Uit het echte plan voor de klus hierboven.',
+        },
+      },
+      tools: {
+        eyebrow: 'In de tools',
+        heading: 'In de tools volgt AI vaste stappen.',
+        lead: 'Een agent krijgt een doel en kiest zelf de volgende stap. Zo werken de tools niet: AI doet zijn deel, daarna nemen code, regels of een mens het over.',
+        aiLabel: 'Wat AI doet',
+        controlLabel: 'Wat de controle houdt',
+        items: {
+          agentFlow: { ai: 'Leest de factuur en schrijft het advies.', control: 'Geschreven regels kiezen de route. Een medewerker op naam tekent waar het beleid dat vraagt.', link: 'Zo werkt Agent Flow' },
+          llmCouncil: { ai: 'Drie modellen antwoorden en toetsen daarna elkaars standpunten.', control: 'Altijd twee rondes en één oordeel, waarin de onenigheid bewaard blijft. De beslissing is aan u.', link: 'Zo werkt LLM Council' },
+          dataIntelligence: { ai: 'Bepaalt wat er in elke kolom van een spreadsheet staat.', control: 'Vaste regels kiezen elke grafiek, en elke grafiek vermeldt haar regel.', link: 'Zo werkt Data Intelligence' },
+        },
+      },
+      closing: {
+        heading: 'Probeer nu waar ze aan werken.',
+        body: 'Vijf tools zijn na het inloggen gratis te proberen. Voor Open Data hoeft u niet eens in te loggen.',
+      },
+      ask: 'Stel een vraag',
+    },
     about: {
       hero: {
         eyebrow: 'Over DOME',
@@ -505,12 +624,16 @@ openData: {
       ],
       builder: {
         eyebrow: 'Wie het bouwt',
-        heading: 'Eén persoon, van begin tot eind.',
+        heading: 'Eén persoon bouwt het.',
         name: 'Francesco Prodomo',
         bio: 'Bouwt en beheert DOME: de tools, het designsysteem en de site. Tien jaar ervaring in productontwerp voor enterprise-software en inkoopsystemen.',
         workWith: 'Werk met mij via francescoprodomo.com',
         github: 'DOME op GitHub',
         linkedin: 'LinkedIn',
+        team: {
+          text: 'Sinds december 2026 helpt een team van AI-agents bij een van de tools, het Governance Dashboard. Ik keur elk plan goed voordat het werk begint en elke wijziging voordat die live gaat.',
+          link: 'Maak kennis met de agents',
+        },
       },
       closing: {
         heading: 'Probeer een tool, of bekijk de doorloop.',
@@ -683,6 +806,10 @@ openData: {
         openQueue: 'Open de goedkeuringswachtrij',
         askDemo: 'Vraag demotoegang aan',
         demoNote: 'Een besloten demo op verzonnen facturen. Vraag het aan, dan regel ik toegang.',
+        notAgent: {
+          text: 'Ondanks de naam is Agent Flow geen agent. Het is een workflow: de stappen liggen vooraf vast, en geschreven regels kiezen de route.',
+          link: 'Wat ik onder een agent versta',
+        },
         why: {
           eyebrow: 'Waarom het bestaat',
           heading: 'Snelheid zonder het spoor kwijt te raken.',

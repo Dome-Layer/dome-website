@@ -48,6 +48,7 @@ describe('the footer', () => {
       '/it/dome/governance-dashboard',
       '/it/dome/open-data',
       '/it/dome/agent-flow',
+      '/it/agenti',
       '/it/chi-siamo',
       '/it/contatti',
       'https://francescoprodomo.com',

@@ -33,6 +33,7 @@ export const it: Messages = {
     toolsTogether: 'Come lavorano insieme gli strumenti',
     featured: { title: 'Scopri cosa si è mosso questa settimana', body: 'Open Data è online, senza bisogno di accedere.' },
     dome: 'DOME',
+    agents: 'Agenti',
     about: 'Il progetto',
     contact: 'Contatti',
     signIn: 'Accedi',
@@ -192,6 +193,15 @@ openData: {
       twitterDescription: 'Flusso governato dalla fattura all’approvazione, con approvazione umana e audit trail completo.',
       imageAlt: 'DOME Agent Flow: flusso governato dalla fattura all’approvazione',
       twitterImageAlt: 'DOME Agent Flow',
+    },
+    agents: {
+      name: 'Agenti',
+      title: 'Gli agenti AI che aiutano a costruire DOME | DOME',
+      description:
+        'Otto agenti AI, ciascuno con un solo compito, aiutano a costruire DOME. Chi fa cosa, un lavoro vero in 21 minuti e i due momenti in cui decide una persona.',
+      ogDescription:
+        'Otto agenti AI pianificano, costruiscono e controllano. Una persona approva ogni piano e ogni rilascio. Un lavoro vero, dalla richiesta alla fine, in 21 minuti.',
+      imageAlt: 'Gli agenti AI che aiutano a costruire DOME',
     },
     about: {
       name: 'Il progetto',
@@ -424,6 +434,12 @@ openData: {
         lead: 'Agent Flow mette in fila gli strumenti in un unico flusso governato. Ogni esecuzione segue una fattura dall’arrivo alla decisione, presa da una persona nominata dove la policy lo richiede.',
         cta: 'Come funziona Agent Flow',
       },
+      agents: {
+        eyebrow: 'Il team di agenti',
+        heading: 'Costruito con agenti AI, approvato da una persona.',
+        lead: 'Otto agenti AI, ciascuno con un solo compito, hanno iniziato ad aiutare a costruire DOME. Una persona, lo human in the loop (HITL), approva ogni piano e ogni rilascio.',
+        cta: 'Conoscete gli agenti',
+      },
       closing: {
         heading: 'Provate uno strumento, o guardate il flusso.',
         body: 'Cinque strumenti sono aperti a chiunque acceda, e Open Data non richiede l’accesso. Agent Flow è una demo privata: guardate come funziona, o chiedete l’accesso.',
@@ -487,6 +503,109 @@ openData: {
       },
       hire: 'Volete una dimostrazione sul vostro processo? Fa parte della revisione dell’automazione su',
     },
+    agents: {
+      hero: {
+        eyebrow: 'Il team di agenti',
+        heading: 'Gli agenti che aiutano a costruire DOME.',
+        lead: 'Otto agenti AI, ciascuno con un solo compito. Pianificano, progettano, costruiscono, testano e revisionano. Una persona, lo human in the loop (HITL), avvia il lavoro, approva il piano e decide che cosa va online.',
+        seeJob: 'Un lavoro vero',
+        toolsUse: 'L’AI negli strumenti',
+        note: 'Un progetto pilota agli inizi: un solo lavoro concluso finora, su uno strumento.',
+        human: 'Human in the loop',
+        humanRole: 'approva ogni piano e ogni rilascio',
+      },
+      team: {
+        eyebrow: 'Chi fa cosa',
+        heading: 'Un compito ciascuno, e un limite chiaro.',
+        lead: 'Nessun agente fa tutto. Quelli che controllano il lavoro non possono modificarlo.',
+        members: {
+          productManager: { phase: 'Pianifica', name: 'Product manager', body: 'Trasforma una richiesta in un piano breve, con obiettivi chiari e verificabili.', limit: 'Solo lettura' },
+          architect: { phase: 'Pianifica', name: 'Architetto', body: 'Sceglie l’approccio e controlla che cos’altro potrebbe toccare la modifica.', limit: 'Scrive solo note di progetto' },
+          designer: { phase: 'Pianifica e costruisce', name: 'Designer', body: 'Dà forma alle schermate e ai testi, in quattro lingue, per ogni lettore.', limit: 'Scrive schermate e testi' },
+          developer: { phase: 'Costruisce', name: 'Sviluppatore', body: 'Scrive la modifica, seguendo il piano approvato.', limit: 'Scrive codice' },
+          tester: { phase: 'Controlla', name: 'Tester', body: 'Trasforma ogni obiettivo in un test, poi prova a rompere il risultato.', limit: 'Scrive solo test' },
+          reviewer: { phase: 'Controlla', name: 'Revisore', body: 'Legge la modifica finita con occhi nuovi, prima che lo faccia una persona.', limit: 'Solo lettura' },
+          security: { phase: 'Controlla', name: 'Specialista di sicurezza', body: 'Cerca tutto ciò che potrebbe esporre dati o indebolire l’accesso.', limit: 'Solo lettura' },
+          docsWriter: { phase: 'Documenta', name: 'Redattore tecnico', body: 'Annota che cosa è cambiato, così il lavoro successivo parte informato.', limit: 'Scrive documenti' },
+        },
+      },
+      job: {
+        eyebrow: 'Un lavoro vero, 15 dicembre 2026',
+        heading: 'Dalla richiesta alla fine in 21 minuti.',
+        lead: 'La Governance Dashboard aveva una pagina facile da non vedere. Agli agenti sono serviti 9 minuti per rimediare. Allo human in the loop, 12.',
+        minutes: 'min',
+        steps: [
+          { who: '3 agenti', title: 'Scrivono il piano', body: 'Product manager, architetto e designer confrontano la richiesta con il codice reale.' },
+          { who: 'HITL', title: 'Una persona lo approva', body: 'Agli agenti era stato detto di iniziare prima che l’approvazione fosse registrata. Si sono rifiutati finché non lo è stata.' },
+          { who: '4 agenti', title: 'Costruiscono e controllano', body: 'Lo sviluppatore costruisce, il tester prova, il revisore e lo specialista di sicurezza leggono.' },
+          { who: 'HITL', title: 'Una persona dice sì', body: 'Prima c’è un controllo separato. Poi la modifica viene accettata a mano, alle 10:06.' },
+        ],
+        outcome: {
+          heading: 'Che cosa ne è uscito',
+          items: [
+            { figure: '1', text: 'nuova scheda nella pagina iniziale, così nessuno si perde le esecuzioni del workflow' },
+            { figure: '4', text: 'lingue, scritte insieme alla modifica' },
+            { figure: '6', text: 'file modificati, tutti indicati nel piano approvato' },
+          ],
+        },
+        screen: {
+          intro: 'Traccia di audit e reportistica di conformità per tutti gli strumenti AI di DOME.',
+          cards: {
+            events: { title: 'Registro eventi', body: 'Consultate e filtrate tutti gli eventi di governance di ogni strumento.' },
+            workflow: { title: 'Esecuzioni del workflow', body: 'Seguite ogni esecuzione di Agent Flow passo dopo passo, tra più strumenti.' },
+            compliance: { title: 'Conformità', body: 'Regole attivate, decisioni con revisione umana e distribuzione dell’affidabilità.' },
+            export: { title: 'Esportazione PDF', body: 'Generate un report di audit scaricabile per qualsiasi periodo.' },
+          },
+          built: 'Fatta dagli agenti',
+          caption: 'La pagina iniziale della dashboard dopo la modifica, ridisegnata qui. Quella vera è online.',
+        },
+      },
+      control: {
+        eyebrow: 'Human in the loop (HITL)',
+        heading: 'Niente parte, e niente va online, senza una persona.',
+        gates: [
+          { title: 'Primo sì: il piano', body: 'Non si scrive codice finché una persona non ha letto e approvato il piano.' },
+          { title: 'Secondo sì: il risultato', body: 'Gli agenti si fermano a una proposta finita. Solo una persona può accettarla.' },
+        ],
+        neverHeading: 'Che cosa non fanno mai da soli',
+        never: { live: 'Mettere online una modifica', database: 'Modificare un database', limits: 'Allentare i propri limiti', money: 'Spendere denaro' },
+        plan: {
+          label: 'Il piano, in breve',
+          title: 'Aggiungere alla pagina iniziale la scheda Workflow mancante',
+          by: 'Scritto da product manager, architetto e designer',
+          decideLabel: 'Che cosa doveva decidere la persona',
+          decide: 'Chiamare la scheda “Workflow” o “Esecuzioni del workflow”? Gli agenti hanno consigliato la seconda.',
+          touchLabel: 'La modifica tocca',
+          touches: [
+            'Il database',
+            'L’accesso',
+            'Dati personali',
+            'Servizi a pagamento',
+          ],
+          no: 'No',
+          approved: 'Approvato dallo human in the loop',
+          approvedWhen: '15 dicembre 2026, prima di scrivere codice',
+          caption: 'Dal piano reale del lavoro qui sopra.',
+        },
+      },
+      tools: {
+        eyebrow: 'Dentro gli strumenti',
+        heading: 'Negli strumenti, l’AI segue passaggi stabiliti.',
+        lead: 'Un agente riceve un obiettivo e sceglie da solo il passo successivo. Gli strumenti non funzionano così: l’AI fa la sua parte, poi subentrano il codice, le regole o una persona.',
+        aiLabel: 'Che cosa fa l’AI',
+        controlLabel: 'Che cosa mantiene il controllo',
+        items: {
+          agentFlow: { ai: 'Legge la fattura e scrive il parere.', control: 'Regole scritte scelgono il percorso. Una persona nominata firma dove la policy lo richiede.', link: 'Come funziona Agent Flow' },
+          llmCouncil: { ai: 'Tre modelli rispondono, poi si mettono in discussione.', control: 'Sempre due giri e un verdetto, con il disaccordo conservato. La decisione è vostra.', link: 'Come funziona LLM Council' },
+          dataIntelligence: { ai: 'Capisce che cosa contiene ogni colonna di un foglio di calcolo.', control: 'Regole fisse scelgono ogni grafico, e ogni grafico riporta la sua regola.', link: 'Come funziona Data Intelligence' },
+        },
+      },
+      closing: {
+        heading: 'Ora provate ciò su cui lavorano.',
+        body: 'Cinque strumenti si provano gratis dopo l’accesso. Per Open Data non serve nemmeno accedere.',
+      },
+      ask: 'Fate una domanda',
+    },
     about: {
       hero: {
         eyebrow: 'Il progetto DOME',
@@ -509,12 +628,16 @@ openData: {
       ],
       builder: {
         eyebrow: 'Chi lo costruisce',
-        heading: 'Una persona, dall’inizio alla fine.',
+        heading: 'Lo costruisce una persona.',
         name: 'Francesco Prodomo',
         bio: 'Costruisce e gestisce DOME: gli strumenti, il design system e il sito. Dieci anni di product design enterprise e sistemi di procurement.',
         workWith: 'Lavora con me su francescoprodomo.com',
         github: 'DOME su GitHub',
         linkedin: 'LinkedIn',
+        team: {
+          text: 'Da dicembre 2026 un team di agenti AI aiuta su uno degli strumenti, la Governance Dashboard. Approvo ogni piano prima che il lavoro inizi e ogni modifica prima che vada online.',
+          link: 'Conoscete gli agenti',
+        },
       },
       closing: {
         heading: 'Provate uno strumento, o guardate il flusso.',
@@ -687,6 +810,10 @@ openData: {
         openQueue: 'Apri la coda di approvazione',
         askDemo: 'Chiedi l’accesso alla demo',
         demoNote: 'Una demo privata su fatture inventate. Chiedetela e vi preparo l’accesso.',
+        notAgent: {
+          text: 'Nonostante il nome, Agent Flow non è un agente. È un flusso di lavoro: i passaggi sono stabiliti in anticipo, e sono regole scritte a scegliere il percorso.',
+          link: 'Che cosa intendo per agente',
+        },
         why: {
           eyebrow: 'Perché esiste',
           heading: 'Velocità senza perdere la traccia.',
