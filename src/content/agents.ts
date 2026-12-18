@@ -51,8 +51,11 @@ export const JOB_STEPS = [
   { start: '09:59', minutes: 7, who: 'human' },
 ] as const satisfies readonly JobStep[]
 
-/** The tools the page uses to show what "agent" does not mean here. */
-export const AGENTS_PAGE_TOOLS = ['agentFlow', 'llmCouncil', 'openData'] as const
+/**
+ * The tools the page uses to show what "agent" does not mean here. Open Data cannot be one of them:
+ * since 2026-12-18 code writes its insights, without an AI model.
+ */
+export const AGENTS_PAGE_TOOLS = ['agentFlow', 'llmCouncil', 'dataIntelligence'] as const
 export type AgentsPageTool = (typeof AGENTS_PAGE_TOOLS)[number]
 
 /** Sections other pages and the hero link to. Not translated: they are addresses, not words. */

@@ -34,7 +34,7 @@ const RECORD = [
   ['sha256', '8d3ba9319cd6de01…'],
   ['read', 'worldbank_pinksheet, vintage 2026-12-02'],
   ['sha256', 'ecc4ac19218de6fc…'],
-  ['written_by', 'claude-opus-5-5'],
+  ['written_by', 'code'],
   ['checked', '18 of 18 figures match'],
   ['published', 'yes'],
 ] as const

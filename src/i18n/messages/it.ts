@@ -105,8 +105,8 @@ export const it: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: cosa si è mosso nei dati pubblici, verificato | DOME',
-      description: 'Il codice segue valute e materie prime per trovare cosa si è mosso, l’AI lo racconta, e il codice verifica ogni cifra pubblicata.',
-      ogDescription: 'Cosa si è mosso nei dati pubblici del mondo, raccontato dall’AI e verificato dal codice cifra per cifra.',
+      description: 'Il codice segue valute e materie prime, racconta cosa si è mosso e verifica ogni cifra prima della pubblicazione.',
+      ogDescription: 'Cosa si è mosso nei dati pubblici del mondo, raccontato dal codice e verificato cifra per cifra.',
       imageAlt: 'Gli strumenti DOME',
     },
     home: {
@@ -293,7 +293,7 @@ openData: {
       phase: 'Dati · Insight',
       badge: 'Online · gratis, senza accesso',
       tagline: 'Scopri cosa si è mosso nei dati pubblici del mondo, prima che qualcuno ne scriva.',
-      lead: 'Un collettore raccoglie i dati di banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. Il codice segue valute e materie prime in cerca di ciò che una persona non vedrebbe, l’AI lo mette per iscritto, e il codice verifica ogni cifra prima della pubblicazione.',
+      lead: 'Un collettore raccoglie i dati di banche centrali, Banca Mondiale, ONU e altri a scadenze fisse. Il codice segue valute e materie prime in cerca di ciò che una persona non vedrebbe, lo mette per iscritto con frasi fisse e verifica ogni cifra prima della pubblicazione.',
       open: 'Apri la dashboard',
       howLink: 'Come nasce un insight',
       shot: {
@@ -334,8 +334,8 @@ openData: {
       },
       how: {
         eyebrow: 'Come nasce un insight',
-        heading: 'L’AI scrive. Il codice verifica.',
-        lead: 'Un modello è bravo a notare e spiegare, e scarso con l’aritmetica che non vede. Quindi non fa mai i conti, e nulla di ciò che scrive viene pubblicato finché i numeri non sono dimostrati.',
+        heading: 'Lo scrive il codice. Lo verifica il codice.',
+        lead: 'Ogni insight è una frase fissa, riempita con le cifre dei dati. Nessuna AI lo scrive, e nulla viene pubblicato finché un controllo separato non ha dimostrato ogni numero.',
         stages: [
           {
             title: 'Raccogliere',
@@ -349,8 +349,8 @@ openData: {
           },
           {
             title: 'Scrivere le poche che contano',
-            body: 'Il modello vede solo la rosa ristretta e le sue cifre, e racconta ciascuna in parole semplici, dicendo quando un andamento non prova una causa.',
-            who: 'Claude',
+            body: 'Ogni tipo di scoperta ha le sue frasi, riempite con le sue cifre. Un andamento porta sempre la nota che non prova una causa.',
+            who: 'Codice',
           },
           {
             title: 'Dimostrare ogni numero',
@@ -372,8 +372,8 @@ openData: {
       },
       record: {
         eyebrow: 'Cosa porta con sé ogni insight',
-        heading: 'Un’affermazione dell’AI che potete verificare.',
-        lead: 'Ogni insight indica le versioni dei dati che ha letto e i loro checksum, il modello che l’ha scritto e l’esito di ogni controllo. Un evento di governance conserva lo stesso registro, come per ogni strumento DOME.',
+        heading: 'Un’affermazione che potete verificare.',
+        lead: 'Ogni insight indica le versioni dei dati che ha letto e i loro checksum, il fatto che l’ha scritto il codice e l’esito di ogni controllo. Un evento di governance conserva lo stesso registro, come per ogni strumento DOME.',
         caption: 'Il registro di un insight reale, su prezzi dell’energia e tasso sui depositi BCE, come pubblicato a dicembre 2026. Checksum abbreviati.',
       },
       limits: {
@@ -483,7 +483,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'Cosa si è mosso nei dati pubblici, verificato cifra per cifra.',
-        lead: 'Una dashboard pubblica: il codice segue valute e materie prime, l’AI racconta le poche che si sono mosse, e il codice dimostra ogni numero prima che vada online. Gratis, senza accesso.',
+        lead: 'Una dashboard pubblica: il codice segue valute e materie prime, racconta le poche che si sono mosse e dimostra ogni numero prima che vada online. Gratis, senza accesso.',
         open: 'Apri la dashboard',
         details: 'Come funziona',
       },
@@ -597,7 +597,7 @@ openData: {
         items: {
           agentFlow: { ai: 'Legge la fattura e scrive il parere.', control: 'Regole scritte scelgono il percorso. Una persona nominata firma dove la policy lo richiede.', link: 'Come funziona Agent Flow' },
           llmCouncil: { ai: 'Tre modelli rispondono, poi si mettono in discussione.', control: 'Sempre due giri e un verdetto, con il disaccordo conservato. La decisione è vostra.', link: 'Come funziona LLM Council' },
-          openData: { ai: 'Racconta che cosa si è mosso nei dati pubblici.', control: 'Il codice sceglie i temi e controlla ogni numero prima della pubblicazione.', link: 'Come funziona Open Data' },
+          dataIntelligence: { ai: 'Capisce che cosa contiene ogni colonna di un foglio di calcolo.', control: 'Regole fisse scelgono ogni grafico, e ogni grafico riporta la sua regola.', link: 'Come funziona Data Intelligence' },
         },
       },
       closing: {

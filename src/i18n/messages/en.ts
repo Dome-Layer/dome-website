@@ -93,8 +93,8 @@ export const en: Messages = {
 openData: {
       name: 'Open Data',
       title: 'Open Data: what moved in public data, checked | DOME',
-      description: 'Code watches currencies and commodity prices for what moved, AI writes it up, and code checks every figure before it is published.',
-      ogDescription: 'What moved in the world\'s public data, written up by AI and checked figure by figure by code.',
+      description: 'Code watches currencies and commodity prices, writes up what moved, and checks every figure before it is published.',
+      ogDescription: 'What moved in the world\'s public data, written up by code and checked figure by figure.',
       imageAlt: 'The DOME tools',
     },
     home: {
@@ -279,7 +279,7 @@ openData: {
       phase: 'Data · Insight',
       badge: 'Live · free, no sign-in',
       tagline: 'See what moved in the world\'s public data, before anyone writes about it.',
-      lead: 'A collector gathers data from central banks, the World Bank, the UN and others on a schedule. Code watches currencies and commodity prices for what a person would miss, AI writes it up, and code checks every figure before it is published.',
+      lead: 'A collector gathers data from central banks, the World Bank, the UN and others on a schedule. Code watches currencies and commodity prices for what a person would miss, writes it up in fixed sentences, and checks every figure before it is published.',
       open: 'Open the dashboard',
       howLink: 'How an insight is made',
       shot: {
@@ -319,8 +319,8 @@ openData: {
       },
       how: {
         eyebrow: 'How an insight is made',
-        heading: 'The AI writes. The code checks.',
-        lead: 'A model is good at noticing and explaining, and bad at arithmetic it cannot see. So it never does the sums, and nothing it writes is published until the numbers are proved.',
+        heading: 'Code writes it. Code checks it.',
+        lead: 'Every insight is a fixed sentence, filled with figures from the data. No AI writes it, and nothing is published until a separate check has proved every number.',
         stages: [
           {
             title: 'Collect',
@@ -334,8 +334,8 @@ openData: {
           },
           {
             title: 'Write the few that matter',
-            body: 'The model sees only the shortlist and its figures, and writes each one up in plain words, saying when a pattern is not proof of cause.',
-            who: 'Claude',
+            body: 'Each kind of finding has its own sentences, filled with its own figures. A pattern always carries the note that it is not proof of cause.',
+            who: 'Code',
           },
           {
             title: 'Prove every number',
@@ -357,8 +357,8 @@ openData: {
       },
       record: {
         eyebrow: 'What every insight carries',
-        heading: 'An AI claim you can check.',
-        lead: 'Each insight names the data versions it read and their checksums, the model that wrote it, and the result of every check. A governance event keeps the same record, as every DOME tool does.',
+        heading: 'A claim you can check.',
+        lead: 'Each insight names the data versions it read and their checksums, that code wrote it, and the result of every check. A governance event keeps the same record, as every DOME tool does.',
         caption: 'The record of a real insight, on energy prices and the ECB deposit rate, as published in December 2026. Checksums shortened.',
       },
       limits: {
@@ -468,7 +468,7 @@ openData: {
       openData: {
         eyebrow: 'Open Data',
         heading: 'What moved in public data, checked figure by figure.',
-        lead: 'A public dashboard: code watches currencies and commodity prices, AI writes up the few that moved, and code proves every number before it goes live. Free, no sign-in.',
+        lead: 'A public dashboard: code watches currencies and commodity prices, writes up the few that moved, and proves every number before it goes live. Free, no sign-in.',
         open: 'Open the dashboard',
         details: 'How it works',
       },
@@ -582,7 +582,7 @@ openData: {
         items: {
           agentFlow: { ai: 'Reads the invoice and writes the advice.', control: 'Written rules choose the route. A named person signs where the policy asks.', link: 'How Agent Flow works' },
           llmCouncil: { ai: 'Three models answer, then challenge each other.', control: 'Always two rounds and one verdict, with the disagreement kept. The decision is yours.', link: 'How LLM Council works' },
-          openData: { ai: 'Writes up what moved in public data.', control: 'Code picks the topics and checks every number before it is published.', link: 'How Open Data works' },
+          dataIntelligence: { ai: 'Works out what each column of a spreadsheet holds.', control: 'Fixed rules pick every chart, and each chart names its rule.', link: 'How Data Intelligence works' },
         },
       },
       closing: {
