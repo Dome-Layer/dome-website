@@ -593,7 +593,7 @@ openData: {
         items: {
           agentFlow: { ai: 'Leest de factuur en schrijft het advies.', control: 'Geschreven regels kiezen de route. Een medewerker op naam tekent waar het beleid dat vraagt.', link: 'Zo werkt Agent Flow' },
           llmCouncil: { ai: 'Drie modellen antwoorden en toetsen daarna elkaars standpunten.', control: 'Altijd twee rondes en één oordeel, waarin de onenigheid bewaard blijft. De beslissing is aan u.', link: 'Zo werkt LLM Council' },
-          openData: { ai: 'Beschrijft wat er bewoog in openbare data.', control: 'Code kiest de onderwerpen en controleert elk getal voordat het wordt gepubliceerd.', link: 'Zo werkt Open Data' },
+          dataIntelligence: { ai: 'Bepaalt wat er in elke kolom van een spreadsheet staat.', control: 'Vaste regels kiezen elke grafiek, en elke grafiek vermeldt haar regel.', link: 'Zo werkt Data Intelligence' },
         },
       },
       closing: {

@@ -57,7 +57,7 @@ describe('the Agents page', () => {
   it.each(LOCALES)('links each tool to its page, and the buttons to sections that exist (%s)', (locale) => {
     const { container } = mount('agents', locale, AgentsPage)
     const { tools, hero } = MESSAGES[locale].pages.agents
-    for (const id of ['agentFlow', 'llmCouncil', 'openData'] as const) {
+    for (const id of ['agentFlow', 'llmCouncil', 'dataIntelligence'] as const) {
       expect(screen.getByRole('link', { name: tools.items[id].link })).toHaveAttribute('href', localizedHref(id, locale))
     }
     expect(screen.getByRole('link', { name: hero.seeJob })).toHaveAttribute('href', `#${JOB_ANCHOR}`)

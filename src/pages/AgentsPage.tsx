@@ -13,7 +13,6 @@ import { ArrowRight } from '../components/ui/icons'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { AGENTS_PAGE_TOOLS, AGENT_IDS, CAST_GROUND, JOB_ANCHOR, JOB_STEPS, TOOLS_ANCHOR } from '../content/agents'
 import { TOOL_PAGES } from '../content/toolPages'
-import { OPEN_DATA_SCREEN } from '../lib/openData'
 import { useTryHref } from '../lib/project'
 import { localizedHref } from '../i18n/routes'
 import { useLocale, useMessages } from '../i18n/useLocale'
@@ -283,7 +282,7 @@ function InsideTheTools({ t }: { t: AgentsText }) {
   const shots = {
     agentFlow: { screen: TOOL_PAGES.agentFlow.screen, alt: tools.agentFlow.shot.alt },
     llmCouncil: { screen: TOOL_PAGES.llmCouncil.screen, alt: tools.llmCouncil.shot.alt },
-    openData: { screen: OPEN_DATA_SCREEN, alt: messages.pages.openData.shot.alt },
+    dataIntelligence: { screen: TOOL_PAGES.dataIntelligence.screen, alt: tools.dataIntelligence.shot.alt },
   }
   return (
     <section id={TOOLS_ANCHOR} className="scroll-mt-16 bg-[var(--color-bg-base)] py-20 md:py-24">

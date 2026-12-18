@@ -582,7 +582,7 @@ openData: {
         items: {
           agentFlow: { ai: 'Reads the invoice and writes the advice.', control: 'Written rules choose the route. A named person signs where the policy asks.', link: 'How Agent Flow works' },
           llmCouncil: { ai: 'Three models answer, then challenge each other.', control: 'Always two rounds and one verdict, with the disagreement kept. The decision is yours.', link: 'How LLM Council works' },
-          openData: { ai: 'Writes up what moved in public data.', control: 'Code picks the topics and checks every number before it is published.', link: 'How Open Data works' },
+          dataIntelligence: { ai: 'Works out what each column of a spreadsheet holds.', control: 'Fixed rules pick every chart, and each chart names its rule.', link: 'How Data Intelligence works' },
         },
       },
       closing: {

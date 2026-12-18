@@ -597,7 +597,7 @@ openData: {
         items: {
           agentFlow: { ai: 'Legge la fattura e scrive il parere.', control: 'Regole scritte scelgono il percorso. Una persona nominata firma dove la policy lo richiede.', link: 'Come funziona Agent Flow' },
           llmCouncil: { ai: 'Tre modelli rispondono, poi si mettono in discussione.', control: 'Sempre due giri e un verdetto, con il disaccordo conservato. La decisione è vostra.', link: 'Come funziona LLM Council' },
-          openData: { ai: 'Racconta che cosa si è mosso nei dati pubblici.', control: 'Il codice sceglie i temi e controlla ogni numero prima della pubblicazione.', link: 'Come funziona Open Data' },
+          dataIntelligence: { ai: 'Capisce che cosa contiene ogni colonna di un foglio di calcolo.', control: 'Regole fisse scelgono ogni grafico, e ogni grafico riporta la sua regola.', link: 'Come funziona Data Intelligence' },
         },
       },
       closing: {
